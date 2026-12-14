@@ -5,7 +5,7 @@ The shared tests for the twin reference apps: the same REST Countries app built 
 This repository holds:
 
 - the shared end-to-end suite, tagged by phase and feature
-- the page spec both apps are built from
+- the [page spec](docs/page-spec.md) both apps are built from
 - the fake REST Countries API and its recorded responses
 - the k6 load-test scripts
 
