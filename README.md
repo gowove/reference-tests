@@ -13,6 +13,19 @@ Both apps run a pinned, tagged release of this repository through a reusable wor
 
 The design behind it is in [`gowove/framework-design`](https://github.com/gowove/framework-design): decisions [0008](https://github.com/gowove/framework-design/blob/main/decisions/0008-test-projects.md), [0026](https://github.com/gowove/framework-design/blob/main/decisions/0026-shared-test-repository.md), [0045](https://github.com/gowove/framework-design/blob/main/decisions/0045-shared-suite-tags-markup-and-pinning.md) and [0049](https://github.com/gowove/framework-design/blob/main/decisions/0049-countries-data-and-api.md). Decisions for this repository go through an RFC there ([decision 0047](https://github.com/gowove/framework-design/blob/main/decisions/0047-decisions-for-code-repositories.md)).
 
+## The countries API
+
+The reference apps get their data from the countries API, served from the pre-built files in [`data/`](data/):
+
+```sh
+pnpm install
+pnpm countries-api        # listens on http://localhost:4000
+```
+
+`PORT` changes the port, and `COUNTRIES_API_URL` sets the public address used in flag URLs. The requests and answers are listed in the [page spec](docs/page-spec.md#the-countries-api).
+
+To update the data, change the commit and hash in [`countries-api/source.ts`](countries-api/source.ts), run `pnpm build:data`, and commit the result. CI checks that `data/` matches the pinned dataset.
+
 ## License
 
-[MIT](LICENSE)
+The code is under the [MIT](LICENSE) license. The country data in `data/` is under the [Open Database License](data/LICENSE), from [mledoze/countries](https://github.com/mledoze/countries).

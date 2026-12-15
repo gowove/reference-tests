@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "mmr",
+    "name": "Myanmar",
+    "officialName": "Republic of the Union of Myanmar",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/mmr.svg",
+      "alt": "Flag of Myanmar"
+    },
+    "capital": [
+      "Naypyidaw"
+    ],
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "area": 676578,
+    "languages": [
+      "Burmese"
+    ],
+    "currencies": [
+      {
+        "code": "MMK",
+        "name": "Burmese kyat"
+      }
+    ],
+    "borders": [
+      "bgd",
+      "chn",
+      "ind",
+      "lao",
+      "tha"
+    ]
+  }
+}

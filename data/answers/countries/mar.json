@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "mar",
+    "name": "Morocco",
+    "officialName": "Kingdom of Morocco",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/mar.svg",
+      "alt": "Flag of Morocco"
+    },
+    "capital": [
+      "Rabat"
+    ],
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "area": 446550,
+    "languages": [
+      "Arabic",
+      "Berber"
+    ],
+    "currencies": [
+      {
+        "code": "MAD",
+        "name": "Moroccan dirham"
+      }
+    ],
+    "borders": [
+      "dza",
+      "esh",
+      "esp"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "blz",
+    "name": "Belize",
+    "officialName": "Belize",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/blz.svg",
+      "alt": "Flag of Belize"
+    },
+    "capital": [
+      "Belmopan"
+    ],
+    "region": "Americas",
+    "subregion": "Central America",
+    "area": 22966,
+    "languages": [
+      "Belizean Creole",
+      "English",
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "BZD",
+        "name": "Belize dollar"
+      }
+    ],
+    "borders": [
+      "gtm",
+      "mex"
+    ]
+  }
+}

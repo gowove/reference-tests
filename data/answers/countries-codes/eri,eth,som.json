@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "eri",
+      "name": "Eritrea",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/eri.svg",
+        "alt": "Flag of Eritrea"
+      },
+      "region": "Africa",
+      "area": 117600
+    },
+    {
+      "code": "eth",
+      "name": "Ethiopia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/eth.svg",
+        "alt": "Flag of Ethiopia"
+      },
+      "region": "Africa",
+      "area": 1104300
+    },
+    {
+      "code": "som",
+      "name": "Somalia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/som.svg",
+        "alt": "Flag of Somalia"
+      },
+      "region": "Africa",
+      "area": 637657
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "code": "gmb",
+    "name": "Gambia",
+    "officialName": "Republic of the Gambia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/gmb.svg",
+      "alt": "Flag of Gambia"
+    },
+    "capital": [
+      "Banjul"
+    ],
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "area": 10689,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "GMD",
+        "name": "dalasi"
+      }
+    ],
+    "borders": [
+      "sen"
+    ]
+  }
+}

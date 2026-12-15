@@ -1,0 +1,36 @@
+{
+  "status": 200,
+  "body": {
+    "code": "caf",
+    "name": "Central African Republic",
+    "officialName": "Central African Republic",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/caf.svg",
+      "alt": "Flag of Central African Republic"
+    },
+    "capital": [
+      "Bangui"
+    ],
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "area": 622984,
+    "languages": [
+      "French",
+      "Sango"
+    ],
+    "currencies": [
+      {
+        "code": "XAF",
+        "name": "Central African CFA franc"
+      }
+    ],
+    "borders": [
+      "cmr",
+      "cod",
+      "cog",
+      "sdn",
+      "ssd",
+      "tcd"
+    ]
+  }
+}

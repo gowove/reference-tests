@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "body": {
+    "code": "ind",
+    "name": "India",
+    "officialName": "Republic of India",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/ind.svg",
+      "alt": "Flag of India"
+    },
+    "capital": [
+      "New Delhi"
+    ],
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "area": 3287590,
+    "languages": [
+      "English",
+      "Hindi",
+      "Tamil"
+    ],
+    "currencies": [
+      {
+        "code": "INR",
+        "name": "Indian rupee"
+      }
+    ],
+    "borders": [
+      "bgd",
+      "btn",
+      "chn",
+      "mmr",
+      "npl",
+      "pak"
+    ]
+  }
+}

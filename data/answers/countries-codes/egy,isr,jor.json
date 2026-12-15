@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "egy",
+      "name": "Egypt",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/egy.svg",
+        "alt": "Flag of Egypt"
+      },
+      "region": "Africa",
+      "area": 1002450
+    },
+    {
+      "code": "isr",
+      "name": "Israel",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/isr.svg",
+        "alt": "Flag of Israel"
+      },
+      "region": "Asia",
+      "area": 20770
+    },
+    {
+      "code": "jor",
+      "name": "Jordan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/jor.svg",
+        "alt": "Flag of Jordan"
+      },
+      "region": "Asia",
+      "area": 89342
+    }
+  ]
+}

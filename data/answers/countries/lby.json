@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": {
+    "code": "lby",
+    "name": "Libya",
+    "officialName": "State of Libya",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/lby.svg",
+      "alt": "Flag of Libya"
+    },
+    "capital": [
+      "Tripoli"
+    ],
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "area": 1759540,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "LYD",
+        "name": "Libyan dinar"
+      }
+    ],
+    "borders": [
+      "dza",
+      "egy",
+      "ner",
+      "sdn",
+      "tcd",
+      "tun"
+    ]
+  }
+}

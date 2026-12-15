@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "msr",
+    "name": "Montserrat",
+    "officialName": "Montserrat",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/msr.svg",
+      "alt": "Flag of Montserrat"
+    },
+    "capital": [
+      "Plymouth"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 102,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "XCD",
+        "name": "Eastern Caribbean dollar"
+      }
+    ],
+    "borders": []
+  }
+}

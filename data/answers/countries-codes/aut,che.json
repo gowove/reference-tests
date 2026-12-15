@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "aut",
+      "name": "Austria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/aut.svg",
+        "alt": "Flag of Austria"
+      },
+      "region": "Europe",
+      "area": 83871
+    },
+    {
+      "code": "che",
+      "name": "Switzerland",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/che.svg",
+        "alt": "Flag of Switzerland"
+      },
+      "region": "Europe",
+      "area": 41284
+    }
+  ]
+}

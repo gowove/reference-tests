@@ -1,0 +1,65 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "aut",
+      "name": "Austria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/aut.svg",
+        "alt": "Flag of Austria"
+      },
+      "region": "Europe",
+      "area": 83871
+    },
+    {
+      "code": "che",
+      "name": "Switzerland",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/che.svg",
+        "alt": "Flag of Switzerland"
+      },
+      "region": "Europe",
+      "area": 41284
+    },
+    {
+      "code": "fra",
+      "name": "France",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/fra.svg",
+        "alt": "Flag of France"
+      },
+      "region": "Europe",
+      "area": 551695
+    },
+    {
+      "code": "smr",
+      "name": "San Marino",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/smr.svg",
+        "alt": "Flag of San Marino"
+      },
+      "region": "Europe",
+      "area": 61
+    },
+    {
+      "code": "svn",
+      "name": "Slovenia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/svn.svg",
+        "alt": "Flag of Slovenia"
+      },
+      "region": "Europe",
+      "area": 20273
+    },
+    {
+      "code": "vat",
+      "name": "Vatican City",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/vat.svg",
+        "alt": "Flag of Vatican City"
+      },
+      "region": "Europe",
+      "area": 0.44
+    }
+  ]
+}

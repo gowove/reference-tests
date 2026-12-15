@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "sgs",
+    "name": "South Georgia",
+    "officialName": "South Georgia and the South Sandwich Islands",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/sgs.svg",
+      "alt": "Flag of South Georgia"
+    },
+    "capital": [
+      "King Edward Point"
+    ],
+    "region": "Antarctic",
+    "subregion": null,
+    "area": 3903,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "SHP",
+        "name": "Saint Helena pound"
+      }
+    ],
+    "borders": []
+  }
+}

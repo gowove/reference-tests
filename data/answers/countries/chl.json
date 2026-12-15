@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "body": {
+    "code": "chl",
+    "name": "Chile",
+    "officialName": "Republic of Chile",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/chl.svg",
+      "alt": "Flag of Chile"
+    },
+    "capital": [
+      "Santiago"
+    ],
+    "region": "Americas",
+    "subregion": "South America",
+    "area": 756102,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "CLP",
+        "name": "Chilean peso"
+      }
+    ],
+    "borders": [
+      "arg",
+      "bol",
+      "per"
+    ]
+  }
+}

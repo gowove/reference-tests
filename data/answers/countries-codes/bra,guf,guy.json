@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "bra",
+      "name": "Brazil",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bra.svg",
+        "alt": "Flag of Brazil"
+      },
+      "region": "Americas",
+      "area": 8515767
+    },
+    {
+      "code": "guf",
+      "name": "French Guiana",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/guf.svg",
+        "alt": "Flag of French Guiana"
+      },
+      "region": "Americas",
+      "area": 83534
+    },
+    {
+      "code": "guy",
+      "name": "Guyana",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/guy.svg",
+        "alt": "Flag of Guyana"
+      },
+      "region": "Americas",
+      "area": 214969
+    }
+  ]
+}

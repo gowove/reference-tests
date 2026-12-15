@@ -1,0 +1,45 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "nam",
+      "name": "Namibia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/nam.svg",
+        "alt": "Flag of Namibia"
+      },
+      "region": "Africa",
+      "area": 825615
+    },
+    {
+      "code": "zaf",
+      "name": "South Africa",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/zaf.svg",
+        "alt": "Flag of South Africa"
+      },
+      "region": "Africa",
+      "area": 1221037
+    },
+    {
+      "code": "zmb",
+      "name": "Zambia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/zmb.svg",
+        "alt": "Flag of Zambia"
+      },
+      "region": "Africa",
+      "area": 752612
+    },
+    {
+      "code": "zwe",
+      "name": "Zimbabwe",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/zwe.svg",
+        "alt": "Flag of Zimbabwe"
+      },
+      "region": "Africa",
+      "area": 390757
+    }
+  ]
+}

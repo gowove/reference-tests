@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "body": {
+    "code": "tgo",
+    "name": "Togo",
+    "officialName": "Togolese Republic",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/tgo.svg",
+      "alt": "Flag of Togo"
+    },
+    "capital": [
+      "Lomé"
+    ],
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "area": 56785,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "XOF",
+        "name": "West African CFA franc"
+      }
+    ],
+    "borders": [
+      "ben",
+      "bfa",
+      "gha"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "body": {
+    "code": "srb",
+    "name": "Serbia",
+    "officialName": "Republic of Serbia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/srb.svg",
+      "alt": "Flag of Serbia"
+    },
+    "capital": [
+      "Belgrade"
+    ],
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "area": 88361,
+    "languages": [
+      "Serbian"
+    ],
+    "currencies": [
+      {
+        "code": "RSD",
+        "name": "Serbian dinar"
+      }
+    ],
+    "borders": [
+      "bgr",
+      "bih",
+      "hrv",
+      "hun",
+      "mkd",
+      "mne",
+      "rou",
+      "unk"
+    ]
+  }
+}

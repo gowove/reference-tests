@@ -1,0 +1,45 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "aut",
+      "name": "Austria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/aut.svg",
+        "alt": "Flag of Austria"
+      },
+      "region": "Europe",
+      "area": 83871
+    },
+    {
+      "code": "deu",
+      "name": "Germany",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/deu.svg",
+        "alt": "Flag of Germany"
+      },
+      "region": "Europe",
+      "area": 357114
+    },
+    {
+      "code": "pol",
+      "name": "Poland",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/pol.svg",
+        "alt": "Flag of Poland"
+      },
+      "region": "Europe",
+      "area": 312679
+    },
+    {
+      "code": "svk",
+      "name": "Slovakia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/svk.svg",
+        "alt": "Flag of Slovakia"
+      },
+      "region": "Europe",
+      "area": 49037
+    }
+  ]
+}

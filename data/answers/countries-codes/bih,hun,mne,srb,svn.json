@@ -1,0 +1,55 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "bih",
+      "name": "Bosnia and Herzegovina",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bih.svg",
+        "alt": "Flag of Bosnia and Herzegovina"
+      },
+      "region": "Europe",
+      "area": 51209
+    },
+    {
+      "code": "hun",
+      "name": "Hungary",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/hun.svg",
+        "alt": "Flag of Hungary"
+      },
+      "region": "Europe",
+      "area": 93028
+    },
+    {
+      "code": "mne",
+      "name": "Montenegro",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mne.svg",
+        "alt": "Flag of Montenegro"
+      },
+      "region": "Europe",
+      "area": 13812
+    },
+    {
+      "code": "srb",
+      "name": "Serbia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/srb.svg",
+        "alt": "Flag of Serbia"
+      },
+      "region": "Europe",
+      "area": 88361
+    },
+    {
+      "code": "svn",
+      "name": "Slovenia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/svn.svg",
+        "alt": "Flag of Slovenia"
+      },
+      "region": "Europe",
+      "area": 20273
+    }
+  ]
+}

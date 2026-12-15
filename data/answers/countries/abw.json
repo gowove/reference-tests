@@ -1,0 +1,29 @@
+{
+  "status": 200,
+  "body": {
+    "code": "abw",
+    "name": "Aruba",
+    "officialName": "Aruba",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/abw.svg",
+      "alt": "Flag of Aruba"
+    },
+    "capital": [
+      "Oranjestad"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 180,
+    "languages": [
+      "Dutch",
+      "Papiamento"
+    ],
+    "currencies": [
+      {
+        "code": "AWG",
+        "name": "Aruban florin"
+      }
+    ],
+    "borders": []
+  }
+}

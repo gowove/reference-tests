@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "bra",
+      "name": "Brazil",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bra.svg",
+        "alt": "Flag of Brazil"
+      },
+      "region": "Americas",
+      "area": 8515767
+    },
+    {
+      "code": "col",
+      "name": "Colombia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/col.svg",
+        "alt": "Flag of Colombia"
+      },
+      "region": "Americas",
+      "area": 1141748
+    },
+    {
+      "code": "guy",
+      "name": "Guyana",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/guy.svg",
+        "alt": "Flag of Guyana"
+      },
+      "region": "Americas",
+      "area": 214969
+    }
+  ]
+}

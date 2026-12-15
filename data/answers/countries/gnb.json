@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "body": {
+    "code": "gnb",
+    "name": "Guinea-Bissau",
+    "officialName": "Republic of Guinea-Bissau",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/gnb.svg",
+      "alt": "Flag of Guinea-Bissau"
+    },
+    "capital": [
+      "Bissau"
+    ],
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "area": 36125,
+    "languages": [
+      "Portuguese",
+      "Upper Guinea Creole"
+    ],
+    "currencies": [
+      {
+        "code": "XOF",
+        "name": "West African CFA franc"
+      }
+    ],
+    "borders": [
+      "gin",
+      "sen"
+    ]
+  }
+}

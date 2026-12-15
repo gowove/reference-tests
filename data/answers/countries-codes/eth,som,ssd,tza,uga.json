@@ -1,0 +1,55 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "eth",
+      "name": "Ethiopia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/eth.svg",
+        "alt": "Flag of Ethiopia"
+      },
+      "region": "Africa",
+      "area": 1104300
+    },
+    {
+      "code": "som",
+      "name": "Somalia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/som.svg",
+        "alt": "Flag of Somalia"
+      },
+      "region": "Africa",
+      "area": 637657
+    },
+    {
+      "code": "ssd",
+      "name": "South Sudan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ssd.svg",
+        "alt": "Flag of South Sudan"
+      },
+      "region": "Africa",
+      "area": 619745
+    },
+    {
+      "code": "tza",
+      "name": "Tanzania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tza.svg",
+        "alt": "Flag of Tanzania"
+      },
+      "region": "Africa",
+      "area": 945087
+    },
+    {
+      "code": "uga",
+      "name": "Uganda",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/uga.svg",
+        "alt": "Flag of Uganda"
+      },
+      "region": "Africa",
+      "area": 241550
+    }
+  ]
+}

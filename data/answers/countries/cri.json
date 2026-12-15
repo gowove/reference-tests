@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "cri",
+    "name": "Costa Rica",
+    "officialName": "Republic of Costa Rica",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/cri.svg",
+      "alt": "Flag of Costa Rica"
+    },
+    "capital": [
+      "San José"
+    ],
+    "region": "Americas",
+    "subregion": "Central America",
+    "area": 51100,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "CRC",
+        "name": "Costa Rican colón"
+      }
+    ],
+    "borders": [
+      "nic",
+      "pan"
+    ]
+  }
+}

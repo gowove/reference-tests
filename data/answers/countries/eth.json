@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": {
+    "code": "eth",
+    "name": "Ethiopia",
+    "officialName": "Federal Democratic Republic of Ethiopia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/eth.svg",
+      "alt": "Flag of Ethiopia"
+    },
+    "capital": [
+      "Addis Ababa"
+    ],
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "area": 1104300,
+    "languages": [
+      "Amharic"
+    ],
+    "currencies": [
+      {
+        "code": "ETB",
+        "name": "Ethiopian birr"
+      }
+    ],
+    "borders": [
+      "dji",
+      "eri",
+      "ken",
+      "sdn",
+      "som",
+      "ssd"
+    ]
+  }
+}

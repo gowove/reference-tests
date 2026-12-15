@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "tun",
+    "name": "Tunisia",
+    "officialName": "Tunisian Republic",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/tun.svg",
+      "alt": "Flag of Tunisia"
+    },
+    "capital": [
+      "Tunis"
+    ],
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "area": 163610,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "TND",
+        "name": "Tunisian dinar"
+      }
+    ],
+    "borders": [
+      "dza",
+      "lby"
+    ]
+  }
+}

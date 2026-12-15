@@ -1,0 +1,75 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "bfa",
+      "name": "Burkina Faso",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bfa.svg",
+        "alt": "Flag of Burkina Faso"
+      },
+      "region": "Africa",
+      "area": 272967
+    },
+    {
+      "code": "civ",
+      "name": "Ivory Coast",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/civ.svg",
+        "alt": "Flag of Ivory Coast"
+      },
+      "region": "Africa",
+      "area": 322463
+    },
+    {
+      "code": "dza",
+      "name": "Algeria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/dza.svg",
+        "alt": "Flag of Algeria"
+      },
+      "region": "Africa",
+      "area": 2381741
+    },
+    {
+      "code": "gin",
+      "name": "Guinea",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gin.svg",
+        "alt": "Flag of Guinea"
+      },
+      "region": "Africa",
+      "area": 245857
+    },
+    {
+      "code": "mrt",
+      "name": "Mauritania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mrt.svg",
+        "alt": "Flag of Mauritania"
+      },
+      "region": "Africa",
+      "area": 1030700
+    },
+    {
+      "code": "ner",
+      "name": "Niger",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ner.svg",
+        "alt": "Flag of Niger"
+      },
+      "region": "Africa",
+      "area": 1267000
+    },
+    {
+      "code": "sen",
+      "name": "Senegal",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sen.svg",
+        "alt": "Flag of Senegal"
+      },
+      "region": "Africa",
+      "area": 196722
+    }
+  ]
+}

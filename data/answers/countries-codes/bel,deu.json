@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "bel",
+      "name": "Belgium",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bel.svg",
+        "alt": "Flag of Belgium"
+      },
+      "region": "Europe",
+      "area": 30528
+    },
+    {
+      "code": "deu",
+      "name": "Germany",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/deu.svg",
+        "alt": "Flag of Germany"
+      },
+      "region": "Europe",
+      "area": 357114
+    }
+  ]
+}

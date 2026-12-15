@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": {
+    "code": "bel",
+    "name": "Belgium",
+    "officialName": "Kingdom of Belgium",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/bel.svg",
+      "alt": "Flag of Belgium"
+    },
+    "capital": [
+      "Brussels"
+    ],
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "area": 30528,
+    "languages": [
+      "Dutch",
+      "French",
+      "German"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "deu",
+      "fra",
+      "lux",
+      "nld"
+    ]
+  }
+}

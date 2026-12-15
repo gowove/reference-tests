@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "chn",
+      "name": "China",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/chn.svg",
+        "alt": "Flag of China"
+      },
+      "region": "Asia",
+      "area": 9706961
+    }
+  ]
+}

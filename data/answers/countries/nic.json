@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "nic",
+    "name": "Nicaragua",
+    "officialName": "Republic of Nicaragua",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/nic.svg",
+      "alt": "Flag of Nicaragua"
+    },
+    "capital": [
+      "Managua"
+    ],
+    "region": "Americas",
+    "subregion": "Central America",
+    "area": 130373,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "NIO",
+        "name": "Nicaraguan córdoba"
+      }
+    ],
+    "borders": [
+      "cri",
+      "hnd"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "mys",
+      "name": "Malaysia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mys.svg",
+        "alt": "Flag of Malaysia"
+      },
+      "region": "Asia",
+      "area": 330803
+    },
+    {
+      "code": "png",
+      "name": "Papua New Guinea",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/png.svg",
+        "alt": "Flag of Papua New Guinea"
+      },
+      "region": "Oceania",
+      "area": 462840
+    },
+    {
+      "code": "tls",
+      "name": "Timor-Leste",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tls.svg",
+        "alt": "Flag of Timor-Leste"
+      },
+      "region": "Asia",
+      "area": 14874
+    }
+  ]
+}

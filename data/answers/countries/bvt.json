@@ -1,0 +1,21 @@
+{
+  "status": 200,
+  "body": {
+    "code": "bvt",
+    "name": "Bouvet Island",
+    "officialName": "Bouvet Island",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/bvt.svg",
+      "alt": "Flag of Bouvet Island"
+    },
+    "capital": [],
+    "region": "Antarctic",
+    "subregion": null,
+    "area": 49,
+    "languages": [
+      "Norwegian"
+    ],
+    "currencies": [],
+    "borders": []
+  }
+}

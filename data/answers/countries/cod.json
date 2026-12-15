@@ -1,0 +1,42 @@
+{
+  "status": 200,
+  "body": {
+    "code": "cod",
+    "name": "DR Congo",
+    "officialName": "Democratic Republic of the Congo",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/cod.svg",
+      "alt": "Flag of DR Congo"
+    },
+    "capital": [
+      "Kinshasa"
+    ],
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "area": 2344858,
+    "languages": [
+      "French",
+      "Kikongo",
+      "Lingala",
+      "Swahili",
+      "Tshiluba"
+    ],
+    "currencies": [
+      {
+        "code": "CDF",
+        "name": "Congolese franc"
+      }
+    ],
+    "borders": [
+      "ago",
+      "bdi",
+      "caf",
+      "cog",
+      "rwa",
+      "ssd",
+      "tza",
+      "uga",
+      "zmb"
+    ]
+  }
+}

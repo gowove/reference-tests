@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "grc",
+    "name": "Greece",
+    "officialName": "Hellenic Republic",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/grc.svg",
+      "alt": "Flag of Greece"
+    },
+    "capital": [
+      "Athens"
+    ],
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "area": 131990,
+    "languages": [
+      "Greek"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "alb",
+      "bgr",
+      "mkd",
+      "tur"
+    ]
+  }
+}

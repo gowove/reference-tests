@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "hkg",
+    "name": "Hong Kong",
+    "officialName": "Hong Kong Special Administrative Region of the People's Republic of China",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/hkg.svg",
+      "alt": "Flag of Hong Kong"
+    },
+    "capital": [
+      "City of Victoria"
+    ],
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "area": 1104,
+    "languages": [
+      "Chinese",
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "HKD",
+        "name": "Hong Kong dollar"
+      }
+    ],
+    "borders": [
+      "chn"
+    ]
+  }
+}

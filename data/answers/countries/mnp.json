@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "code": "mnp",
+    "name": "Northern Mariana Islands",
+    "officialName": "Commonwealth of the Northern Mariana Islands",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/mnp.svg",
+      "alt": "Flag of Northern Mariana Islands"
+    },
+    "capital": [
+      "Saipan"
+    ],
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "area": 464,
+    "languages": [
+      "Carolinian",
+      "Chamorro",
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar"
+      }
+    ],
+    "borders": []
+  }
+}

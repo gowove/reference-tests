@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "mys",
+    "name": "Malaysia",
+    "officialName": "Malaysia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/mys.svg",
+      "alt": "Flag of Malaysia"
+    },
+    "capital": [
+      "Kuala Lumpur"
+    ],
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "area": 330803,
+    "languages": [
+      "English",
+      "Malay"
+    ],
+    "currencies": [
+      {
+        "code": "MYR",
+        "name": "Malaysian ringgit"
+      }
+    ],
+    "borders": [
+      "brn",
+      "idn",
+      "tha"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "code": "com",
+    "name": "Comoros",
+    "officialName": "Union of the Comoros",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/com.svg",
+      "alt": "Flag of Comoros"
+    },
+    "capital": [
+      "Moroni"
+    ],
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "area": 1862,
+    "languages": [
+      "Arabic",
+      "Comorian",
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "KMF",
+        "name": "Comorian franc"
+      }
+    ],
+    "borders": []
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "bih",
+    "name": "Bosnia and Herzegovina",
+    "officialName": "Bosnia and Herzegovina",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/bih.svg",
+      "alt": "Flag of Bosnia and Herzegovina"
+    },
+    "capital": [
+      "Sarajevo"
+    ],
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "area": 51209,
+    "languages": [
+      "Bosnian",
+      "Croatian",
+      "Serbian"
+    ],
+    "currencies": [
+      {
+        "code": "BAM",
+        "name": "Bosnia and Herzegovina convertible mark"
+      }
+    ],
+    "borders": [
+      "hrv",
+      "mne",
+      "srb"
+    ]
+  }
+}

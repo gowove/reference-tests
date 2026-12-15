@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "gnq",
+    "name": "Equatorial Guinea",
+    "officialName": "Republic of Equatorial Guinea",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/gnq.svg",
+      "alt": "Flag of Equatorial Guinea"
+    },
+    "capital": [
+      "Ciudad de la Paz"
+    ],
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "area": 28051,
+    "languages": [
+      "French",
+      "Portuguese",
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "XAF",
+        "name": "Central African CFA franc"
+      }
+    ],
+    "borders": [
+      "cmr",
+      "gab"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "myt",
+    "name": "Mayotte",
+    "officialName": "Department of Mayotte",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/myt.svg",
+      "alt": "Flag of Mayotte"
+    },
+    "capital": [
+      "Mamoudzou"
+    ],
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "area": 374,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": []
+  }
+}

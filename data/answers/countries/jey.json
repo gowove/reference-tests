@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "jey",
+    "name": "Jersey",
+    "officialName": "Bailiwick of Jersey",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/jey.svg",
+      "alt": "Flag of Jersey"
+    },
+    "capital": [
+      "Saint Helier"
+    ],
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "area": 116,
+    "languages": [
+      "English",
+      "French",
+      "Jèrriais"
+    ],
+    "currencies": [
+      {
+        "code": "GBP",
+        "name": "British pound"
+      },
+      {
+        "code": "JEP",
+        "name": "Jersey pound"
+      }
+    ],
+    "borders": []
+  }
+}

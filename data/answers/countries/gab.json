@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "body": {
+    "code": "gab",
+    "name": "Gabon",
+    "officialName": "Gabonese Republic",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/gab.svg",
+      "alt": "Flag of Gabon"
+    },
+    "capital": [
+      "Libreville"
+    ],
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "area": 267668,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "XAF",
+        "name": "Central African CFA franc"
+      }
+    ],
+    "borders": [
+      "cmr",
+      "cog",
+      "gnq"
+    ]
+  }
+}

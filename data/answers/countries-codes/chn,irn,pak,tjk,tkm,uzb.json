@@ -1,0 +1,65 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "chn",
+      "name": "China",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/chn.svg",
+        "alt": "Flag of China"
+      },
+      "region": "Asia",
+      "area": 9706961
+    },
+    {
+      "code": "irn",
+      "name": "Iran",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/irn.svg",
+        "alt": "Flag of Iran"
+      },
+      "region": "Asia",
+      "area": 1648195
+    },
+    {
+      "code": "pak",
+      "name": "Pakistan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/pak.svg",
+        "alt": "Flag of Pakistan"
+      },
+      "region": "Asia",
+      "area": 881912
+    },
+    {
+      "code": "tjk",
+      "name": "Tajikistan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tjk.svg",
+        "alt": "Flag of Tajikistan"
+      },
+      "region": "Asia",
+      "area": 143100
+    },
+    {
+      "code": "tkm",
+      "name": "Turkmenistan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tkm.svg",
+        "alt": "Flag of Turkmenistan"
+      },
+      "region": "Asia",
+      "area": 488100
+    },
+    {
+      "code": "uzb",
+      "name": "Uzbekistan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/uzb.svg",
+        "alt": "Flag of Uzbekistan"
+      },
+      "region": "Asia",
+      "area": 447400
+    }
+  ]
+}

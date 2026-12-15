@@ -1,0 +1,29 @@
+{
+  "status": 200,
+  "body": {
+    "code": "cyp",
+    "name": "Cyprus",
+    "officialName": "Republic of Cyprus",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/cyp.svg",
+      "alt": "Flag of Cyprus"
+    },
+    "capital": [
+      "Nicosia"
+    ],
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "area": 9251,
+    "languages": [
+      "Greek",
+      "Turkish"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": []
+  }
+}

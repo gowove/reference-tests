@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "gin",
+      "name": "Guinea",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gin.svg",
+        "alt": "Flag of Guinea"
+      },
+      "region": "Africa",
+      "area": 245857
+    },
+    {
+      "code": "lbr",
+      "name": "Liberia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lbr.svg",
+        "alt": "Flag of Liberia"
+      },
+      "region": "Africa",
+      "area": 111369
+    }
+  ]
+}

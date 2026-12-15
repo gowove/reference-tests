@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "guf",
+    "name": "French Guiana",
+    "officialName": "Guiana",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/guf.svg",
+      "alt": "Flag of French Guiana"
+    },
+    "capital": [
+      "Cayenne"
+    ],
+    "region": "Americas",
+    "subregion": "South America",
+    "area": 83534,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "bra",
+      "sur"
+    ]
+  }
+}

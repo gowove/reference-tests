@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "body": {
+    "code": "sxm",
+    "name": "Sint Maarten",
+    "officialName": "Sint Maarten",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/sxm.svg",
+      "alt": "Flag of Sint Maarten"
+    },
+    "capital": [
+      "Philipsburg"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 34,
+    "languages": [
+      "Dutch",
+      "English",
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "XCG",
+        "name": "Caribbean guilder"
+      }
+    ],
+    "borders": [
+      "maf"
+    ]
+  }
+}

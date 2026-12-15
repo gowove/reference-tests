@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "irl",
+    "name": "Ireland",
+    "officialName": "Republic of Ireland",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/irl.svg",
+      "alt": "Flag of Ireland"
+    },
+    "capital": [
+      "Dublin"
+    ],
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "area": 70273,
+    "languages": [
+      "English",
+      "Irish"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "gbr"
+    ]
+  }
+}

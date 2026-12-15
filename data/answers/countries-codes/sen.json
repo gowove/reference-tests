@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "sen",
+      "name": "Senegal",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sen.svg",
+        "alt": "Flag of Senegal"
+      },
+      "region": "Africa",
+      "area": 196722
+    }
+  ]
+}

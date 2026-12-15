@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "body": {
+    "code": "mex",
+    "name": "Mexico",
+    "officialName": "United Mexican States",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/mex.svg",
+      "alt": "Flag of Mexico"
+    },
+    "capital": [
+      "Mexico City"
+    ],
+    "region": "Americas",
+    "subregion": "North America",
+    "area": 1964375,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "MXN",
+        "name": "Mexican peso"
+      }
+    ],
+    "borders": [
+      "blz",
+      "gtm",
+      "usa"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "status": 200,
+  "body": {
+    "code": "dza",
+    "name": "Algeria",
+    "officialName": "People's Democratic Republic of Algeria",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/dza.svg",
+      "alt": "Flag of Algeria"
+    },
+    "capital": [
+      "Algiers"
+    ],
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "area": 2381741,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "DZD",
+        "name": "Algerian dinar"
+      }
+    ],
+    "borders": [
+      "esh",
+      "lby",
+      "mar",
+      "mli",
+      "mrt",
+      "ner",
+      "tun"
+    ]
+  }
+}

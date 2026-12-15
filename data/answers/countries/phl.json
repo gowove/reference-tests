@@ -1,0 +1,29 @@
+{
+  "status": 200,
+  "body": {
+    "code": "phl",
+    "name": "Philippines",
+    "officialName": "Republic of the Philippines",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/phl.svg",
+      "alt": "Flag of Philippines"
+    },
+    "capital": [
+      "Manila"
+    ],
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "area": 342353,
+    "languages": [
+      "English",
+      "Filipino"
+    ],
+    "currencies": [
+      {
+        "code": "PHP",
+        "name": "Philippine peso"
+      }
+    ],
+    "borders": []
+  }
+}

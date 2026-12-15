@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "cym",
+    "name": "Cayman Islands",
+    "officialName": "Cayman Islands",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/cym.svg",
+      "alt": "Flag of Cayman Islands"
+    },
+    "capital": [
+      "George Town"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 264,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "KYD",
+        "name": "Cayman Islands dollar"
+      }
+    ],
+    "borders": []
+  }
+}

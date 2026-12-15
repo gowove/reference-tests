@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "tls",
+    "name": "Timor-Leste",
+    "officialName": "Democratic Republic of Timor-Leste",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/tls.svg",
+      "alt": "Flag of Timor-Leste"
+    },
+    "capital": [
+      "Dili"
+    ],
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "area": 14874,
+    "languages": [
+      "Portuguese",
+      "Tetum"
+    ],
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar"
+      }
+    ],
+    "borders": [
+      "idn"
+    ]
+  }
+}

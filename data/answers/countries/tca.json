@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "tca",
+    "name": "Turks and Caicos Islands",
+    "officialName": "Turks and Caicos Islands",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/tca.svg",
+      "alt": "Flag of Turks and Caicos Islands"
+    },
+    "capital": [
+      "Cockburn Town"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 948,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar"
+      }
+    ],
+    "borders": []
+  }
+}

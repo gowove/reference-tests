@@ -1,0 +1,65 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "dji",
+      "name": "Djibouti",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/dji.svg",
+        "alt": "Flag of Djibouti"
+      },
+      "region": "Africa",
+      "area": 23200
+    },
+    {
+      "code": "eri",
+      "name": "Eritrea",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/eri.svg",
+        "alt": "Flag of Eritrea"
+      },
+      "region": "Africa",
+      "area": 117600
+    },
+    {
+      "code": "ken",
+      "name": "Kenya",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ken.svg",
+        "alt": "Flag of Kenya"
+      },
+      "region": "Africa",
+      "area": 580367
+    },
+    {
+      "code": "sdn",
+      "name": "Sudan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sdn.svg",
+        "alt": "Flag of Sudan"
+      },
+      "region": "Africa",
+      "area": 1886068
+    },
+    {
+      "code": "som",
+      "name": "Somalia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/som.svg",
+        "alt": "Flag of Somalia"
+      },
+      "region": "Africa",
+      "area": 637657
+    },
+    {
+      "code": "ssd",
+      "name": "South Sudan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ssd.svg",
+        "alt": "Flag of South Sudan"
+      },
+      "region": "Africa",
+      "area": 619745
+    }
+  ]
+}

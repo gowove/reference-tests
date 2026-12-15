@@ -1,0 +1,85 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "arm",
+      "name": "Armenia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/arm.svg",
+        "alt": "Flag of Armenia"
+      },
+      "region": "Asia",
+      "area": 29743
+    },
+    {
+      "code": "aze",
+      "name": "Azerbaijan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/aze.svg",
+        "alt": "Flag of Azerbaijan"
+      },
+      "region": "Asia",
+      "area": 86600
+    },
+    {
+      "code": "bgr",
+      "name": "Bulgaria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bgr.svg",
+        "alt": "Flag of Bulgaria"
+      },
+      "region": "Europe",
+      "area": 110879
+    },
+    {
+      "code": "geo",
+      "name": "Georgia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/geo.svg",
+        "alt": "Flag of Georgia"
+      },
+      "region": "Asia",
+      "area": 69700
+    },
+    {
+      "code": "grc",
+      "name": "Greece",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/grc.svg",
+        "alt": "Flag of Greece"
+      },
+      "region": "Europe",
+      "area": 131990
+    },
+    {
+      "code": "irn",
+      "name": "Iran",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/irn.svg",
+        "alt": "Flag of Iran"
+      },
+      "region": "Asia",
+      "area": 1648195
+    },
+    {
+      "code": "irq",
+      "name": "Iraq",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/irq.svg",
+        "alt": "Flag of Iraq"
+      },
+      "region": "Asia",
+      "area": 438317
+    },
+    {
+      "code": "syr",
+      "name": "Syria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/syr.svg",
+        "alt": "Flag of Syria"
+      },
+      "region": "Asia",
+      "area": 185180
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "status": 200,
+  "body": {
+    "code": "per",
+    "name": "Peru",
+    "officialName": "Republic of Peru",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/per.svg",
+      "alt": "Flag of Peru"
+    },
+    "capital": [
+      "Lima"
+    ],
+    "region": "Americas",
+    "subregion": "South America",
+    "area": 1285216,
+    "languages": [
+      "Aymara",
+      "Quechua",
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "PEN",
+        "name": "Peruvian sol"
+      }
+    ],
+    "borders": [
+      "bol",
+      "bra",
+      "chl",
+      "col",
+      "ecu"
+    ]
+  }
+}

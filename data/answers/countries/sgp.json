@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "sgp",
+    "name": "Singapore",
+    "officialName": "Republic of Singapore",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/sgp.svg",
+      "alt": "Flag of Singapore"
+    },
+    "capital": [
+      "Singapore"
+    ],
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "area": 710,
+    "languages": [
+      "Chinese",
+      "English",
+      "Malay",
+      "Tamil"
+    ],
+    "currencies": [
+      {
+        "code": "SGD",
+        "name": "Singapore dollar"
+      }
+    ],
+    "borders": []
+  }
+}

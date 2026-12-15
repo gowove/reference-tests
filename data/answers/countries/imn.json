@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "imn",
+    "name": "Isle of Man",
+    "officialName": "Isle of Man",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/imn.svg",
+      "alt": "Flag of Isle of Man"
+    },
+    "capital": [
+      "Douglas"
+    ],
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "area": 572,
+    "languages": [
+      "English",
+      "Manx"
+    ],
+    "currencies": [
+      {
+        "code": "GBP",
+        "name": "British pound"
+      },
+      {
+        "code": "IMP",
+        "name": "Manx pound"
+      }
+    ],
+    "borders": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "body": {
+    "code": "bhs",
+    "name": "Bahamas",
+    "officialName": "Commonwealth of the Bahamas",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/bhs.svg",
+      "alt": "Flag of Bahamas"
+    },
+    "capital": [
+      "Nassau"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 13943,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "BSD",
+        "name": "Bahamian dollar"
+      },
+      {
+        "code": "USD",
+        "name": "United States dollar"
+      }
+    ],
+    "borders": []
+  }
+}

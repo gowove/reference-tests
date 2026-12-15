@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "isl",
+    "name": "Iceland",
+    "officialName": "Iceland",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/isl.svg",
+      "alt": "Flag of Iceland"
+    },
+    "capital": [
+      "Reykjavik"
+    ],
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "area": 103000,
+    "languages": [
+      "Icelandic"
+    ],
+    "currencies": [
+      {
+        "code": "ISK",
+        "name": "Icelandic króna"
+      }
+    ],
+    "borders": []
+  }
+}

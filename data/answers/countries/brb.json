@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "brb",
+    "name": "Barbados",
+    "officialName": "Barbados",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/brb.svg",
+      "alt": "Flag of Barbados"
+    },
+    "capital": [
+      "Bridgetown"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 430,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "BBD",
+        "name": "Barbadian dollar"
+      }
+    ],
+    "borders": []
+  }
+}

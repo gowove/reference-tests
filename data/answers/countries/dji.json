@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "dji",
+    "name": "Djibouti",
+    "officialName": "Republic of Djibouti",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/dji.svg",
+      "alt": "Flag of Djibouti"
+    },
+    "capital": [
+      "Djibouti"
+    ],
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "area": 23200,
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "DJF",
+        "name": "Djiboutian franc"
+      }
+    ],
+    "borders": [
+      "eri",
+      "eth",
+      "som"
+    ]
+  }
+}

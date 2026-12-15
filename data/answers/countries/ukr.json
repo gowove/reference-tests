@@ -1,0 +1,36 @@
+{
+  "status": 200,
+  "body": {
+    "code": "ukr",
+    "name": "Ukraine",
+    "officialName": "Ukraine",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/ukr.svg",
+      "alt": "Flag of Ukraine"
+    },
+    "capital": [
+      "Kyiv"
+    ],
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "area": 603500,
+    "languages": [
+      "Ukrainian"
+    ],
+    "currencies": [
+      {
+        "code": "UAH",
+        "name": "Ukrainian hryvnia"
+      }
+    ],
+    "borders": [
+      "blr",
+      "hun",
+      "mda",
+      "pol",
+      "rou",
+      "rus",
+      "svk"
+    ]
+  }
+}

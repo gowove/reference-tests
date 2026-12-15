@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "cub",
+    "name": "Cuba",
+    "officialName": "Republic of Cuba",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/cub.svg",
+      "alt": "Flag of Cuba"
+    },
+    "capital": [
+      "Havana"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 109884,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "CUP",
+        "name": "Cuban peso"
+      }
+    ],
+    "borders": []
+  }
+}

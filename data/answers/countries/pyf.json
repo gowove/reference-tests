@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "pyf",
+    "name": "French Polynesia",
+    "officialName": "French Polynesia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/pyf.svg",
+      "alt": "Flag of French Polynesia"
+    },
+    "capital": [
+      "Papeetē"
+    ],
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "area": 4167,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "XPF",
+        "name": "CFP franc"
+      }
+    ],
+    "borders": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "dza",
+      "name": "Algeria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/dza.svg",
+        "alt": "Flag of Algeria"
+      },
+      "region": "Africa",
+      "area": 2381741
+    },
+    {
+      "code": "lby",
+      "name": "Libya",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lby.svg",
+        "alt": "Flag of Libya"
+      },
+      "region": "Africa",
+      "area": 1759540
+    }
+  ]
+}

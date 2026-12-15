@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "est",
+    "name": "Estonia",
+    "officialName": "Republic of Estonia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/est.svg",
+      "alt": "Flag of Estonia"
+    },
+    "capital": [
+      "Tallinn"
+    ],
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "area": 45227,
+    "languages": [
+      "Estonian"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "lva",
+      "rus"
+    ]
+  }
+}

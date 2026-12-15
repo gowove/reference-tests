@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "fin",
+    "name": "Finland",
+    "officialName": "Republic of Finland",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/fin.svg",
+      "alt": "Flag of Finland"
+    },
+    "capital": [
+      "Helsinki"
+    ],
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "area": 338424,
+    "languages": [
+      "Finnish",
+      "Swedish"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "nor",
+      "rus",
+      "swe"
+    ]
+  }
+}

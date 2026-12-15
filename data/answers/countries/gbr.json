@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "code": "gbr",
+    "name": "United Kingdom",
+    "officialName": "United Kingdom of Great Britain and Northern Ireland",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/gbr.svg",
+      "alt": "Flag of United Kingdom"
+    },
+    "capital": [
+      "London"
+    ],
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "area": 242900,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "GBP",
+        "name": "British pound"
+      }
+    ],
+    "borders": [
+      "irl"
+    ]
+  }
+}

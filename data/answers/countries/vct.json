@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "vct",
+    "name": "Saint Vincent and the Grenadines",
+    "officialName": "Saint Vincent and the Grenadines",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/vct.svg",
+      "alt": "Flag of Saint Vincent and the Grenadines"
+    },
+    "capital": [
+      "Kingstown"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 389,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "XCD",
+        "name": "Eastern Caribbean dollar"
+      }
+    ],
+    "borders": []
+  }
+}

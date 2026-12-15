@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "ggy",
+    "name": "Guernsey",
+    "officialName": "Bailiwick of Guernsey",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/ggy.svg",
+      "alt": "Flag of Guernsey"
+    },
+    "capital": [
+      "St. Peter Port"
+    ],
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "area": 78,
+    "languages": [
+      "English",
+      "French",
+      "Guernésiais"
+    ],
+    "currencies": [
+      {
+        "code": "GBP",
+        "name": "British pound"
+      },
+      {
+        "code": "GGP",
+        "name": "Guernsey pound"
+      }
+    ],
+    "borders": []
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "deu",
+      "name": "Germany",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/deu.svg",
+        "alt": "Flag of Germany"
+      },
+      "region": "Europe",
+      "area": 357114
+    }
+  ]
+}

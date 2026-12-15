@@ -1,0 +1,55 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "irq",
+      "name": "Iraq",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/irq.svg",
+        "alt": "Flag of Iraq"
+      },
+      "region": "Asia",
+      "area": 438317
+    },
+    {
+      "code": "isr",
+      "name": "Israel",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/isr.svg",
+        "alt": "Flag of Israel"
+      },
+      "region": "Asia",
+      "area": 20770
+    },
+    {
+      "code": "jor",
+      "name": "Jordan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/jor.svg",
+        "alt": "Flag of Jordan"
+      },
+      "region": "Asia",
+      "area": 89342
+    },
+    {
+      "code": "lbn",
+      "name": "Lebanon",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lbn.svg",
+        "alt": "Flag of Lebanon"
+      },
+      "region": "Asia",
+      "area": 10452
+    },
+    {
+      "code": "tur",
+      "name": "Türkiye",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tur.svg",
+        "alt": "Flag of Türkiye"
+      },
+      "region": "Asia",
+      "area": 783562
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": {
+    "code": "lso",
+    "name": "Lesotho",
+    "officialName": "Kingdom of Lesotho",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/lso.svg",
+      "alt": "Flag of Lesotho"
+    },
+    "capital": [
+      "Maseru"
+    ],
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "area": 30355,
+    "languages": [
+      "English",
+      "Sotho"
+    ],
+    "currencies": [
+      {
+        "code": "LSL",
+        "name": "Lesotho loti"
+      },
+      {
+        "code": "ZAR",
+        "name": "South African rand"
+      }
+    ],
+    "borders": [
+      "zaf"
+    ]
+  }
+}

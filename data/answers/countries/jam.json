@@ -1,0 +1,29 @@
+{
+  "status": 200,
+  "body": {
+    "code": "jam",
+    "name": "Jamaica",
+    "officialName": "Jamaica",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/jam.svg",
+      "alt": "Flag of Jamaica"
+    },
+    "capital": [
+      "Kingston"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 10991,
+    "languages": [
+      "English",
+      "Jamaican Patois"
+    ],
+    "currencies": [
+      {
+        "code": "JMD",
+        "name": "Jamaican dollar"
+      }
+    ],
+    "borders": []
+  }
+}

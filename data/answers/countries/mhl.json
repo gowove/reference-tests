@@ -1,0 +1,29 @@
+{
+  "status": 200,
+  "body": {
+    "code": "mhl",
+    "name": "Marshall Islands",
+    "officialName": "Republic of the Marshall Islands",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/mhl.svg",
+      "alt": "Flag of Marshall Islands"
+    },
+    "capital": [
+      "Majuro"
+    ],
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "area": 181,
+    "languages": [
+      "English",
+      "Marshallese"
+    ],
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar"
+      }
+    ],
+    "borders": []
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": {
+    "code": "gin",
+    "name": "Guinea",
+    "officialName": "Republic of Guinea",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/gin.svg",
+      "alt": "Flag of Guinea"
+    },
+    "capital": [
+      "Conakry"
+    ],
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "area": 245857,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "GNF",
+        "name": "Guinean franc"
+      }
+    ],
+    "borders": [
+      "civ",
+      "gnb",
+      "lbr",
+      "mli",
+      "sen",
+      "sle"
+    ]
+  }
+}

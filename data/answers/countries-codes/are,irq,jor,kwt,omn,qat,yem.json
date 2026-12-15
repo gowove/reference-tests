@@ -1,0 +1,75 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "are",
+      "name": "United Arab Emirates",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/are.svg",
+        "alt": "Flag of United Arab Emirates"
+      },
+      "region": "Asia",
+      "area": 83600
+    },
+    {
+      "code": "irq",
+      "name": "Iraq",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/irq.svg",
+        "alt": "Flag of Iraq"
+      },
+      "region": "Asia",
+      "area": 438317
+    },
+    {
+      "code": "jor",
+      "name": "Jordan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/jor.svg",
+        "alt": "Flag of Jordan"
+      },
+      "region": "Asia",
+      "area": 89342
+    },
+    {
+      "code": "kwt",
+      "name": "Kuwait",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/kwt.svg",
+        "alt": "Flag of Kuwait"
+      },
+      "region": "Asia",
+      "area": 17818
+    },
+    {
+      "code": "omn",
+      "name": "Oman",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/omn.svg",
+        "alt": "Flag of Oman"
+      },
+      "region": "Asia",
+      "area": 309500
+    },
+    {
+      "code": "qat",
+      "name": "Qatar",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/qat.svg",
+        "alt": "Flag of Qatar"
+      },
+      "region": "Asia",
+      "area": 11586
+    },
+    {
+      "code": "yem",
+      "name": "Yemen",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/yem.svg",
+        "alt": "Flag of Yemen"
+      },
+      "region": "Asia",
+      "area": 527968
+    }
+  ]
+}

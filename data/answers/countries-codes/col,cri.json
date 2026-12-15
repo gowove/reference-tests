@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "col",
+      "name": "Colombia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/col.svg",
+        "alt": "Flag of Colombia"
+      },
+      "region": "Americas",
+      "area": 1141748
+    },
+    {
+      "code": "cri",
+      "name": "Costa Rica",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cri.svg",
+        "alt": "Flag of Costa Rica"
+      },
+      "region": "Americas",
+      "area": 51100
+    }
+  ]
+}

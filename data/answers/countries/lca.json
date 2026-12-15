@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "lca",
+    "name": "Saint Lucia",
+    "officialName": "Saint Lucia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/lca.svg",
+      "alt": "Flag of Saint Lucia"
+    },
+    "capital": [
+      "Castries"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 616,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "XCD",
+        "name": "Eastern Caribbean dollar"
+      }
+    ],
+    "borders": []
+  }
+}

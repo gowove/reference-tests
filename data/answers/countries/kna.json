@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "kna",
+    "name": "Saint Kitts and Nevis",
+    "officialName": "Federation of Saint Christopher and Nevis",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/kna.svg",
+      "alt": "Flag of Saint Kitts and Nevis"
+    },
+    "capital": [
+      "Basseterre"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 261,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "XCD",
+        "name": "Eastern Caribbean dollar"
+      }
+    ],
+    "borders": []
+  }
+}

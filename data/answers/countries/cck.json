@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "cck",
+    "name": "Cocos (Keeling) Islands",
+    "officialName": "Territory of the Cocos (Keeling) Islands",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/cck.svg",
+      "alt": "Flag of Cocos (Keeling) Islands"
+    },
+    "capital": [
+      "West Island"
+    ],
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "area": 14,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "AUD",
+        "name": "Australian dollar"
+      }
+    ],
+    "borders": []
+  }
+}

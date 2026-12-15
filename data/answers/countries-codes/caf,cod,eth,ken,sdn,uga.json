@@ -1,0 +1,65 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "caf",
+      "name": "Central African Republic",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/caf.svg",
+        "alt": "Flag of Central African Republic"
+      },
+      "region": "Africa",
+      "area": 622984
+    },
+    {
+      "code": "cod",
+      "name": "DR Congo",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cod.svg",
+        "alt": "Flag of DR Congo"
+      },
+      "region": "Africa",
+      "area": 2344858
+    },
+    {
+      "code": "eth",
+      "name": "Ethiopia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/eth.svg",
+        "alt": "Flag of Ethiopia"
+      },
+      "region": "Africa",
+      "area": 1104300
+    },
+    {
+      "code": "ken",
+      "name": "Kenya",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ken.svg",
+        "alt": "Flag of Kenya"
+      },
+      "region": "Africa",
+      "area": 580367
+    },
+    {
+      "code": "sdn",
+      "name": "Sudan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sdn.svg",
+        "alt": "Flag of Sudan"
+      },
+      "region": "Africa",
+      "area": 1886068
+    },
+    {
+      "code": "uga",
+      "name": "Uganda",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/uga.svg",
+        "alt": "Flag of Uganda"
+      },
+      "region": "Africa",
+      "area": 241550
+    }
+  ]
+}

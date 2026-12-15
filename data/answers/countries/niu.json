@@ -1,0 +1,29 @@
+{
+  "status": 200,
+  "body": {
+    "code": "niu",
+    "name": "Niue",
+    "officialName": "Niue",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/niu.svg",
+      "alt": "Flag of Niue"
+    },
+    "capital": [
+      "Alofi"
+    ],
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "area": 260,
+    "languages": [
+      "English",
+      "Niuean"
+    ],
+    "currencies": [
+      {
+        "code": "NZD",
+        "name": "New Zealand dollar"
+      }
+    ],
+    "borders": []
+  }
+}

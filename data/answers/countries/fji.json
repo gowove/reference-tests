@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "code": "fji",
+    "name": "Fiji",
+    "officialName": "Republic of Fiji",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/fji.svg",
+      "alt": "Flag of Fiji"
+    },
+    "capital": [
+      "Suva"
+    ],
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "area": 18272,
+    "languages": [
+      "English",
+      "Fiji Hindi",
+      "Fijian"
+    ],
+    "currencies": [
+      {
+        "code": "FJD",
+        "name": "Fijian dollar"
+      }
+    ],
+    "borders": []
+  }
+}

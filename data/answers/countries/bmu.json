@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "bmu",
+    "name": "Bermuda",
+    "officialName": "Bermuda",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/bmu.svg",
+      "alt": "Flag of Bermuda"
+    },
+    "capital": [
+      "Hamilton"
+    ],
+    "region": "Americas",
+    "subregion": "North America",
+    "area": 54,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "BMD",
+        "name": "Bermudian dollar"
+      }
+    ],
+    "borders": []
+  }
+}

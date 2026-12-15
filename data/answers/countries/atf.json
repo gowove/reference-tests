@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "atf",
+    "name": "French Southern and Antarctic Lands",
+    "officialName": "Territory of the French Southern and Antarctic Lands",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/atf.svg",
+      "alt": "Flag of French Southern and Antarctic Lands"
+    },
+    "capital": [
+      "Port-aux-Français"
+    ],
+    "region": "Antarctic",
+    "subregion": null,
+    "area": 7747,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": []
+  }
+}

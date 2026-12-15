@@ -23,3 +23,7 @@ jobs:
       - run: pnpm format:check
       - run: pnpm lint
       - run: pnpm typecheck
+      - run: pnpm test:api
+      # data/ must be exactly what the pinned dataset builds.
+      - run: pnpm build:data
+      - run: git diff --exit-code --stat -- data

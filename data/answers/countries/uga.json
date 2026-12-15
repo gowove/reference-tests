@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": {
+    "code": "uga",
+    "name": "Uganda",
+    "officialName": "Republic of Uganda",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/uga.svg",
+      "alt": "Flag of Uganda"
+    },
+    "capital": [
+      "Kampala"
+    ],
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "area": 241550,
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "currencies": [
+      {
+        "code": "UGX",
+        "name": "Ugandan shilling"
+      }
+    ],
+    "borders": [
+      "cod",
+      "ken",
+      "rwa",
+      "ssd",
+      "tza"
+    ]
+  }
+}

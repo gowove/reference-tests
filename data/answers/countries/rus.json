@@ -1,0 +1,43 @@
+{
+  "status": 200,
+  "body": {
+    "code": "rus",
+    "name": "Russia",
+    "officialName": "Russian Federation",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/rus.svg",
+      "alt": "Flag of Russia"
+    },
+    "capital": [
+      "Moscow"
+    ],
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "area": 17098242,
+    "languages": [
+      "Russian"
+    ],
+    "currencies": [
+      {
+        "code": "RUB",
+        "name": "Russian ruble"
+      }
+    ],
+    "borders": [
+      "aze",
+      "blr",
+      "chn",
+      "est",
+      "fin",
+      "geo",
+      "kaz",
+      "ltu",
+      "lva",
+      "mng",
+      "nor",
+      "pol",
+      "prk",
+      "ukr"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "irq",
+      "name": "Iraq",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/irq.svg",
+        "alt": "Flag of Iraq"
+      },
+      "region": "Asia",
+      "area": 438317
+    },
+    {
+      "code": "isr",
+      "name": "Israel",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/isr.svg",
+        "alt": "Flag of Israel"
+      },
+      "region": "Asia",
+      "area": 20770
+    },
+    {
+      "code": "pse",
+      "name": "Palestine",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/pse.svg",
+        "alt": "Flag of Palestine"
+      },
+      "region": "Asia",
+      "area": 6220
+    },
+    {
+      "code": "sau",
+      "name": "Saudi Arabia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sau.svg",
+        "alt": "Flag of Saudi Arabia"
+      },
+      "region": "Asia",
+      "area": 2149690
+    },
+    {
+      "code": "syr",
+      "name": "Syria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/syr.svg",
+        "alt": "Flag of Syria"
+      },
+      "region": "Asia",
+      "area": 185180
+    }
+  ]
+}

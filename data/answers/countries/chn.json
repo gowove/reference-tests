@@ -1,0 +1,45 @@
+{
+  "status": 200,
+  "body": {
+    "code": "chn",
+    "name": "China",
+    "officialName": "People's Republic of China",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/chn.svg",
+      "alt": "Flag of China"
+    },
+    "capital": [
+      "Beijing"
+    ],
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "area": 9706961,
+    "languages": [
+      "Chinese"
+    ],
+    "currencies": [
+      {
+        "code": "CNY",
+        "name": "Chinese yuan"
+      }
+    ],
+    "borders": [
+      "afg",
+      "btn",
+      "hkg",
+      "ind",
+      "kaz",
+      "kgz",
+      "lao",
+      "mac",
+      "mmr",
+      "mng",
+      "npl",
+      "pak",
+      "prk",
+      "rus",
+      "tjk",
+      "vnm"
+    ]
+  }
+}

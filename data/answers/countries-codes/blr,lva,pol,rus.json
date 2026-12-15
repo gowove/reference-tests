@@ -1,0 +1,45 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "blr",
+      "name": "Belarus",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/blr.svg",
+        "alt": "Flag of Belarus"
+      },
+      "region": "Europe",
+      "area": 207600
+    },
+    {
+      "code": "lva",
+      "name": "Latvia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lva.svg",
+        "alt": "Flag of Latvia"
+      },
+      "region": "Europe",
+      "area": 64559
+    },
+    {
+      "code": "pol",
+      "name": "Poland",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/pol.svg",
+        "alt": "Flag of Poland"
+      },
+      "region": "Europe",
+      "area": 312679
+    },
+    {
+      "code": "rus",
+      "name": "Russia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/rus.svg",
+        "alt": "Flag of Russia"
+      },
+      "region": "Europe",
+      "area": 17098242
+    }
+  ]
+}

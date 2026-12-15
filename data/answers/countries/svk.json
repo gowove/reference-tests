@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "svk",
+    "name": "Slovakia",
+    "officialName": "Slovak Republic",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/svk.svg",
+      "alt": "Flag of Slovakia"
+    },
+    "capital": [
+      "Bratislava"
+    ],
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "area": 49037,
+    "languages": [
+      "Slovak"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "aut",
+      "cze",
+      "hun",
+      "pol",
+      "ukr"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "body": {
+    "code": "sur",
+    "name": "Suriname",
+    "officialName": "Republic of Suriname",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/sur.svg",
+      "alt": "Flag of Suriname"
+    },
+    "capital": [
+      "Paramaribo"
+    ],
+    "region": "Americas",
+    "subregion": "South America",
+    "area": 163820,
+    "languages": [
+      "Dutch"
+    ],
+    "currencies": [
+      {
+        "code": "SRD",
+        "name": "Surinamese dollar"
+      }
+    ],
+    "borders": [
+      "bra",
+      "guf",
+      "guy"
+    ]
+  }
+}

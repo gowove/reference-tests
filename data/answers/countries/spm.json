@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "spm",
+    "name": "Saint Pierre and Miquelon",
+    "officialName": "Saint Pierre and Miquelon",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/spm.svg",
+      "alt": "Flag of Saint Pierre and Miquelon"
+    },
+    "capital": [
+      "Saint-Pierre"
+    ],
+    "region": "Americas",
+    "subregion": "North America",
+    "area": 242,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": []
+  }
+}

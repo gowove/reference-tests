@@ -1,0 +1,95 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "ago",
+      "name": "Angola",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ago.svg",
+        "alt": "Flag of Angola"
+      },
+      "region": "Africa",
+      "area": 1246700
+    },
+    {
+      "code": "bdi",
+      "name": "Burundi",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bdi.svg",
+        "alt": "Flag of Burundi"
+      },
+      "region": "Africa",
+      "area": 27834
+    },
+    {
+      "code": "caf",
+      "name": "Central African Republic",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/caf.svg",
+        "alt": "Flag of Central African Republic"
+      },
+      "region": "Africa",
+      "area": 622984
+    },
+    {
+      "code": "cog",
+      "name": "Congo",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cog.svg",
+        "alt": "Flag of Congo"
+      },
+      "region": "Africa",
+      "area": 342000
+    },
+    {
+      "code": "rwa",
+      "name": "Rwanda",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/rwa.svg",
+        "alt": "Flag of Rwanda"
+      },
+      "region": "Africa",
+      "area": 26338
+    },
+    {
+      "code": "ssd",
+      "name": "South Sudan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ssd.svg",
+        "alt": "Flag of South Sudan"
+      },
+      "region": "Africa",
+      "area": 619745
+    },
+    {
+      "code": "tza",
+      "name": "Tanzania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tza.svg",
+        "alt": "Flag of Tanzania"
+      },
+      "region": "Africa",
+      "area": 945087
+    },
+    {
+      "code": "uga",
+      "name": "Uganda",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/uga.svg",
+        "alt": "Flag of Uganda"
+      },
+      "region": "Africa",
+      "area": 241550
+    },
+    {
+      "code": "zmb",
+      "name": "Zambia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/zmb.svg",
+        "alt": "Flag of Zambia"
+      },
+      "region": "Africa",
+      "area": 752612
+    }
+  ]
+}

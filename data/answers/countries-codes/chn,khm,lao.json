@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "chn",
+      "name": "China",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/chn.svg",
+        "alt": "Flag of China"
+      },
+      "region": "Asia",
+      "area": 9706961
+    },
+    {
+      "code": "khm",
+      "name": "Cambodia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/khm.svg",
+        "alt": "Flag of Cambodia"
+      },
+      "region": "Asia",
+      "area": 181035
+    },
+    {
+      "code": "lao",
+      "name": "Laos",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lao.svg",
+        "alt": "Flag of Laos"
+      },
+      "region": "Asia",
+      "area": 236800
+    }
+  ]
+}

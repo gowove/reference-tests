@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "body": {
+    "code": "idn",
+    "name": "Indonesia",
+    "officialName": "Republic of Indonesia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/idn.svg",
+      "alt": "Flag of Indonesia"
+    },
+    "capital": [
+      "Jakarta"
+    ],
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "area": 1904569,
+    "languages": [
+      "Indonesian"
+    ],
+    "currencies": [
+      {
+        "code": "IDR",
+        "name": "Indonesian rupiah"
+      }
+    ],
+    "borders": [
+      "mys",
+      "png",
+      "tls"
+    ]
+  }
+}

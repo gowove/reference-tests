@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "are",
+    "name": "United Arab Emirates",
+    "officialName": "United Arab Emirates",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/are.svg",
+      "alt": "Flag of United Arab Emirates"
+    },
+    "capital": [
+      "Abu Dhabi"
+    ],
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "area": 83600,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "AED",
+        "name": "United Arab Emirates dirham"
+      }
+    ],
+    "borders": [
+      "omn",
+      "sau"
+    ]
+  }
+}

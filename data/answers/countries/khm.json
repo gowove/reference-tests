@@ -1,0 +1,36 @@
+{
+  "status": 200,
+  "body": {
+    "code": "khm",
+    "name": "Cambodia",
+    "officialName": "Kingdom of Cambodia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/khm.svg",
+      "alt": "Flag of Cambodia"
+    },
+    "capital": [
+      "Phnom Penh"
+    ],
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "area": 181035,
+    "languages": [
+      "Khmer"
+    ],
+    "currencies": [
+      {
+        "code": "KHR",
+        "name": "Cambodian riel"
+      },
+      {
+        "code": "USD",
+        "name": "United States dollar"
+      }
+    ],
+    "borders": [
+      "lao",
+      "tha",
+      "vnm"
+    ]
+  }
+}

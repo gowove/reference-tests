@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "blz",
+      "name": "Belize",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/blz.svg",
+        "alt": "Flag of Belize"
+      },
+      "region": "Americas",
+      "area": 22966
+    },
+    {
+      "code": "gtm",
+      "name": "Guatemala",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gtm.svg",
+        "alt": "Flag of Guatemala"
+      },
+      "region": "Americas",
+      "area": 108889
+    },
+    {
+      "code": "usa",
+      "name": "United States",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/usa.svg",
+        "alt": "Flag of United States"
+      },
+      "region": "Americas",
+      "area": 9372610
+    }
+  ]
+}

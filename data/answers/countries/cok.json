@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "cok",
+    "name": "Cook Islands",
+    "officialName": "Cook Islands",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/cok.svg",
+      "alt": "Flag of Cook Islands"
+    },
+    "capital": [
+      "Avarua"
+    ],
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "area": 236,
+    "languages": [
+      "Cook Islands Māori",
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "CKD",
+        "name": "Cook Islands dollar"
+      },
+      {
+        "code": "NZD",
+        "name": "New Zealand dollar"
+      }
+    ],
+    "borders": []
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "bgd",
+      "name": "Bangladesh",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bgd.svg",
+        "alt": "Flag of Bangladesh"
+      },
+      "region": "Asia",
+      "area": 147570
+    },
+    {
+      "code": "btn",
+      "name": "Bhutan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/btn.svg",
+        "alt": "Flag of Bhutan"
+      },
+      "region": "Asia",
+      "area": 38394
+    },
+    {
+      "code": "chn",
+      "name": "China",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/chn.svg",
+        "alt": "Flag of China"
+      },
+      "region": "Asia",
+      "area": 9706961
+    },
+    {
+      "code": "mmr",
+      "name": "Myanmar",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mmr.svg",
+        "alt": "Flag of Myanmar"
+      },
+      "region": "Asia",
+      "area": 676578
+    },
+    {
+      "code": "npl",
+      "name": "Nepal",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/npl.svg",
+        "alt": "Flag of Nepal"
+      },
+      "region": "Asia",
+      "area": 147181
+    },
+    {
+      "code": "pak",
+      "name": "Pakistan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/pak.svg",
+        "alt": "Flag of Pakistan"
+      },
+      "region": "Asia",
+      "area": 881912
+    }
+  ]
+}

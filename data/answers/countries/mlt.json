@@ -1,0 +1,29 @@
+{
+  "status": 200,
+  "body": {
+    "code": "mlt",
+    "name": "Malta",
+    "officialName": "Republic of Malta",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/mlt.svg",
+      "alt": "Flag of Malta"
+    },
+    "capital": [
+      "Valletta"
+    ],
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "area": 316,
+    "languages": [
+      "English",
+      "Maltese"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": []
+  }
+}

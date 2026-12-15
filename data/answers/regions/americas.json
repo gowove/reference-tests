@@ -1,0 +1,568 @@
+{
+  "status": 200,
+  "body": {
+    "name": "Americas",
+    "countries": [
+      {
+        "code": "aia",
+        "name": "Anguilla",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/aia.svg",
+          "alt": "Flag of Anguilla"
+        },
+        "region": "Americas",
+        "area": 91
+      },
+      {
+        "code": "atg",
+        "name": "Antigua and Barbuda",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/atg.svg",
+          "alt": "Flag of Antigua and Barbuda"
+        },
+        "region": "Americas",
+        "area": 442
+      },
+      {
+        "code": "arg",
+        "name": "Argentina",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/arg.svg",
+          "alt": "Flag of Argentina"
+        },
+        "region": "Americas",
+        "area": 2780400
+      },
+      {
+        "code": "abw",
+        "name": "Aruba",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/abw.svg",
+          "alt": "Flag of Aruba"
+        },
+        "region": "Americas",
+        "area": 180
+      },
+      {
+        "code": "bhs",
+        "name": "Bahamas",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/bhs.svg",
+          "alt": "Flag of Bahamas"
+        },
+        "region": "Americas",
+        "area": 13943
+      },
+      {
+        "code": "brb",
+        "name": "Barbados",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/brb.svg",
+          "alt": "Flag of Barbados"
+        },
+        "region": "Americas",
+        "area": 430
+      },
+      {
+        "code": "blz",
+        "name": "Belize",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/blz.svg",
+          "alt": "Flag of Belize"
+        },
+        "region": "Americas",
+        "area": 22966
+      },
+      {
+        "code": "bmu",
+        "name": "Bermuda",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/bmu.svg",
+          "alt": "Flag of Bermuda"
+        },
+        "region": "Americas",
+        "area": 54
+      },
+      {
+        "code": "bol",
+        "name": "Bolivia",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/bol.svg",
+          "alt": "Flag of Bolivia"
+        },
+        "region": "Americas",
+        "area": 1098581
+      },
+      {
+        "code": "bra",
+        "name": "Brazil",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/bra.svg",
+          "alt": "Flag of Brazil"
+        },
+        "region": "Americas",
+        "area": 8515767
+      },
+      {
+        "code": "vgb",
+        "name": "British Virgin Islands",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/vgb.svg",
+          "alt": "Flag of British Virgin Islands"
+        },
+        "region": "Americas",
+        "area": 151
+      },
+      {
+        "code": "can",
+        "name": "Canada",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/can.svg",
+          "alt": "Flag of Canada"
+        },
+        "region": "Americas",
+        "area": 9984670
+      },
+      {
+        "code": "bes",
+        "name": "Caribbean Netherlands",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/bes.svg",
+          "alt": "Flag of Caribbean Netherlands"
+        },
+        "region": "Americas",
+        "area": 328
+      },
+      {
+        "code": "cym",
+        "name": "Cayman Islands",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/cym.svg",
+          "alt": "Flag of Cayman Islands"
+        },
+        "region": "Americas",
+        "area": 264
+      },
+      {
+        "code": "chl",
+        "name": "Chile",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/chl.svg",
+          "alt": "Flag of Chile"
+        },
+        "region": "Americas",
+        "area": 756102
+      },
+      {
+        "code": "col",
+        "name": "Colombia",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/col.svg",
+          "alt": "Flag of Colombia"
+        },
+        "region": "Americas",
+        "area": 1141748
+      },
+      {
+        "code": "cri",
+        "name": "Costa Rica",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/cri.svg",
+          "alt": "Flag of Costa Rica"
+        },
+        "region": "Americas",
+        "area": 51100
+      },
+      {
+        "code": "cub",
+        "name": "Cuba",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/cub.svg",
+          "alt": "Flag of Cuba"
+        },
+        "region": "Americas",
+        "area": 109884
+      },
+      {
+        "code": "cuw",
+        "name": "Curaçao",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/cuw.svg",
+          "alt": "Flag of Curaçao"
+        },
+        "region": "Americas",
+        "area": 444
+      },
+      {
+        "code": "dma",
+        "name": "Dominica",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/dma.svg",
+          "alt": "Flag of Dominica"
+        },
+        "region": "Americas",
+        "area": 751
+      },
+      {
+        "code": "dom",
+        "name": "Dominican Republic",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/dom.svg",
+          "alt": "Flag of Dominican Republic"
+        },
+        "region": "Americas",
+        "area": 48671
+      },
+      {
+        "code": "ecu",
+        "name": "Ecuador",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/ecu.svg",
+          "alt": "Flag of Ecuador"
+        },
+        "region": "Americas",
+        "area": 276841
+      },
+      {
+        "code": "slv",
+        "name": "El Salvador",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/slv.svg",
+          "alt": "Flag of El Salvador"
+        },
+        "region": "Americas",
+        "area": 21041
+      },
+      {
+        "code": "flk",
+        "name": "Falkland Islands",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/flk.svg",
+          "alt": "Flag of Falkland Islands"
+        },
+        "region": "Americas",
+        "area": 12173
+      },
+      {
+        "code": "guf",
+        "name": "French Guiana",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/guf.svg",
+          "alt": "Flag of French Guiana"
+        },
+        "region": "Americas",
+        "area": 83534
+      },
+      {
+        "code": "grl",
+        "name": "Greenland",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/grl.svg",
+          "alt": "Flag of Greenland"
+        },
+        "region": "Americas",
+        "area": 2166086
+      },
+      {
+        "code": "grd",
+        "name": "Grenada",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/grd.svg",
+          "alt": "Flag of Grenada"
+        },
+        "region": "Americas",
+        "area": 344
+      },
+      {
+        "code": "glp",
+        "name": "Guadeloupe",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/glp.svg",
+          "alt": "Flag of Guadeloupe"
+        },
+        "region": "Americas",
+        "area": 1628
+      },
+      {
+        "code": "gtm",
+        "name": "Guatemala",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/gtm.svg",
+          "alt": "Flag of Guatemala"
+        },
+        "region": "Americas",
+        "area": 108889
+      },
+      {
+        "code": "guy",
+        "name": "Guyana",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/guy.svg",
+          "alt": "Flag of Guyana"
+        },
+        "region": "Americas",
+        "area": 214969
+      },
+      {
+        "code": "hti",
+        "name": "Haiti",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/hti.svg",
+          "alt": "Flag of Haiti"
+        },
+        "region": "Americas",
+        "area": 27750
+      },
+      {
+        "code": "hnd",
+        "name": "Honduras",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/hnd.svg",
+          "alt": "Flag of Honduras"
+        },
+        "region": "Americas",
+        "area": 112492
+      },
+      {
+        "code": "jam",
+        "name": "Jamaica",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/jam.svg",
+          "alt": "Flag of Jamaica"
+        },
+        "region": "Americas",
+        "area": 10991
+      },
+      {
+        "code": "mtq",
+        "name": "Martinique",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/mtq.svg",
+          "alt": "Flag of Martinique"
+        },
+        "region": "Americas",
+        "area": 1128
+      },
+      {
+        "code": "mex",
+        "name": "Mexico",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/mex.svg",
+          "alt": "Flag of Mexico"
+        },
+        "region": "Americas",
+        "area": 1964375
+      },
+      {
+        "code": "msr",
+        "name": "Montserrat",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/msr.svg",
+          "alt": "Flag of Montserrat"
+        },
+        "region": "Americas",
+        "area": 102
+      },
+      {
+        "code": "nic",
+        "name": "Nicaragua",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/nic.svg",
+          "alt": "Flag of Nicaragua"
+        },
+        "region": "Americas",
+        "area": 130373
+      },
+      {
+        "code": "pan",
+        "name": "Panama",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/pan.svg",
+          "alt": "Flag of Panama"
+        },
+        "region": "Americas",
+        "area": 75417
+      },
+      {
+        "code": "pry",
+        "name": "Paraguay",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/pry.svg",
+          "alt": "Flag of Paraguay"
+        },
+        "region": "Americas",
+        "area": 406752
+      },
+      {
+        "code": "per",
+        "name": "Peru",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/per.svg",
+          "alt": "Flag of Peru"
+        },
+        "region": "Americas",
+        "area": 1285216
+      },
+      {
+        "code": "pri",
+        "name": "Puerto Rico",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/pri.svg",
+          "alt": "Flag of Puerto Rico"
+        },
+        "region": "Americas",
+        "area": 8870
+      },
+      {
+        "code": "blm",
+        "name": "Saint Barthélemy",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/blm.svg",
+          "alt": "Flag of Saint Barthélemy"
+        },
+        "region": "Americas",
+        "area": 21
+      },
+      {
+        "code": "kna",
+        "name": "Saint Kitts and Nevis",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/kna.svg",
+          "alt": "Flag of Saint Kitts and Nevis"
+        },
+        "region": "Americas",
+        "area": 261
+      },
+      {
+        "code": "lca",
+        "name": "Saint Lucia",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/lca.svg",
+          "alt": "Flag of Saint Lucia"
+        },
+        "region": "Americas",
+        "area": 616
+      },
+      {
+        "code": "maf",
+        "name": "Saint Martin",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/maf.svg",
+          "alt": "Flag of Saint Martin"
+        },
+        "region": "Americas",
+        "area": 53
+      },
+      {
+        "code": "spm",
+        "name": "Saint Pierre and Miquelon",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/spm.svg",
+          "alt": "Flag of Saint Pierre and Miquelon"
+        },
+        "region": "Americas",
+        "area": 242
+      },
+      {
+        "code": "vct",
+        "name": "Saint Vincent and the Grenadines",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/vct.svg",
+          "alt": "Flag of Saint Vincent and the Grenadines"
+        },
+        "region": "Americas",
+        "area": 389
+      },
+      {
+        "code": "sxm",
+        "name": "Sint Maarten",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/sxm.svg",
+          "alt": "Flag of Sint Maarten"
+        },
+        "region": "Americas",
+        "area": 34
+      },
+      {
+        "code": "sur",
+        "name": "Suriname",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/sur.svg",
+          "alt": "Flag of Suriname"
+        },
+        "region": "Americas",
+        "area": 163820
+      },
+      {
+        "code": "tto",
+        "name": "Trinidad and Tobago",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/tto.svg",
+          "alt": "Flag of Trinidad and Tobago"
+        },
+        "region": "Americas",
+        "area": 5130
+      },
+      {
+        "code": "tca",
+        "name": "Turks and Caicos Islands",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/tca.svg",
+          "alt": "Flag of Turks and Caicos Islands"
+        },
+        "region": "Americas",
+        "area": 948
+      },
+      {
+        "code": "usa",
+        "name": "United States",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/usa.svg",
+          "alt": "Flag of United States"
+        },
+        "region": "Americas",
+        "area": 9372610
+      },
+      {
+        "code": "umi",
+        "name": "United States Minor Outlying Islands",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/umi.svg",
+          "alt": "Flag of United States Minor Outlying Islands"
+        },
+        "region": "Americas",
+        "area": 34.2
+      },
+      {
+        "code": "vir",
+        "name": "United States Virgin Islands",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/vir.svg",
+          "alt": "Flag of United States Virgin Islands"
+        },
+        "region": "Americas",
+        "area": 347
+      },
+      {
+        "code": "ury",
+        "name": "Uruguay",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/ury.svg",
+          "alt": "Flag of Uruguay"
+        },
+        "region": "Americas",
+        "area": 181034
+      },
+      {
+        "code": "ven",
+        "name": "Venezuela",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/ven.svg",
+          "alt": "Flag of Venezuela"
+        },
+        "region": "Americas",
+        "area": 916445
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "status": 200,
+  "body": {
+    "code": "pol",
+    "name": "Poland",
+    "officialName": "Republic of Poland",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/pol.svg",
+      "alt": "Flag of Poland"
+    },
+    "capital": [
+      "Warsaw"
+    ],
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "area": 312679,
+    "languages": [
+      "Polish"
+    ],
+    "currencies": [
+      {
+        "code": "PLN",
+        "name": "Polish złoty"
+      }
+    ],
+    "borders": [
+      "blr",
+      "cze",
+      "deu",
+      "ltu",
+      "rus",
+      "svk",
+      "ukr"
+    ]
+  }
+}

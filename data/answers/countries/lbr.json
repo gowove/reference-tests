@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "body": {
+    "code": "lbr",
+    "name": "Liberia",
+    "officialName": "Republic of Liberia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/lbr.svg",
+      "alt": "Flag of Liberia"
+    },
+    "capital": [
+      "Monrovia"
+    ],
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "area": 111369,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "LRD",
+        "name": "Liberian dollar"
+      }
+    ],
+    "borders": [
+      "civ",
+      "gin",
+      "sle"
+    ]
+  }
+}

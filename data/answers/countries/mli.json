@@ -1,0 +1,36 @@
+{
+  "status": 200,
+  "body": {
+    "code": "mli",
+    "name": "Mali",
+    "officialName": "Republic of Mali",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/mli.svg",
+      "alt": "Flag of Mali"
+    },
+    "capital": [
+      "Bamako"
+    ],
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "area": 1240192,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "XOF",
+        "name": "West African CFA franc"
+      }
+    ],
+    "borders": [
+      "bfa",
+      "civ",
+      "dza",
+      "gin",
+      "mrt",
+      "ner",
+      "sen"
+    ]
+  }
+}

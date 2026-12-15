@@ -1,0 +1,36 @@
+{
+  "status": 200,
+  "body": {
+    "code": "swz",
+    "name": "Eswatini",
+    "officialName": "Kingdom of Eswatini",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/swz.svg",
+      "alt": "Flag of Eswatini"
+    },
+    "capital": [
+      "Lobamba"
+    ],
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "area": 17364,
+    "languages": [
+      "English",
+      "Swazi"
+    ],
+    "currencies": [
+      {
+        "code": "SZL",
+        "name": "Swazi lilangeni"
+      },
+      {
+        "code": "ZAR",
+        "name": "South African rand"
+      }
+    ],
+    "borders": [
+      "moz",
+      "zaf"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "hrv",
+    "name": "Croatia",
+    "officialName": "Republic of Croatia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/hrv.svg",
+      "alt": "Flag of Croatia"
+    },
+    "capital": [
+      "Zagreb"
+    ],
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "area": 56594,
+    "languages": [
+      "Croatian"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "bih",
+      "hun",
+      "mne",
+      "srb",
+      "svn"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "ury",
+    "name": "Uruguay",
+    "officialName": "Oriental Republic of Uruguay",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/ury.svg",
+      "alt": "Flag of Uruguay"
+    },
+    "capital": [
+      "Montevideo"
+    ],
+    "region": "Americas",
+    "subregion": "South America",
+    "area": 181034,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "UYU",
+        "name": "Uruguayan peso"
+      }
+    ],
+    "borders": [
+      "arg",
+      "bra"
+    ]
+  }
+}

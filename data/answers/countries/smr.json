@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "code": "smr",
+    "name": "San Marino",
+    "officialName": "Most Serene Republic of San Marino",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/smr.svg",
+      "alt": "Flag of San Marino"
+    },
+    "capital": [
+      "City of San Marino"
+    ],
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "area": 61,
+    "languages": [
+      "Italian"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "ita"
+    ]
+  }
+}

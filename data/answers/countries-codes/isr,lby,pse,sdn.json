@@ -1,0 +1,45 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "isr",
+      "name": "Israel",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/isr.svg",
+        "alt": "Flag of Israel"
+      },
+      "region": "Asia",
+      "area": 20770
+    },
+    {
+      "code": "lby",
+      "name": "Libya",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lby.svg",
+        "alt": "Flag of Libya"
+      },
+      "region": "Africa",
+      "area": 1759540
+    },
+    {
+      "code": "pse",
+      "name": "Palestine",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/pse.svg",
+        "alt": "Flag of Palestine"
+      },
+      "region": "Asia",
+      "area": 6220
+    },
+    {
+      "code": "sdn",
+      "name": "Sudan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sdn.svg",
+        "alt": "Flag of Sudan"
+      },
+      "region": "Africa",
+      "area": 1886068
+    }
+  ]
+}

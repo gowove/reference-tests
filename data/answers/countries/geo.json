@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "geo",
+    "name": "Georgia",
+    "officialName": "Georgia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/geo.svg",
+      "alt": "Flag of Georgia"
+    },
+    "capital": [
+      "Tbilisi"
+    ],
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "area": 69700,
+    "languages": [
+      "Georgian"
+    ],
+    "currencies": [
+      {
+        "code": "GEL",
+        "name": "lari"
+      }
+    ],
+    "borders": [
+      "arm",
+      "aze",
+      "rus",
+      "tur"
+    ]
+  }
+}

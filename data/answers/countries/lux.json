@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "lux",
+    "name": "Luxembourg",
+    "officialName": "Grand Duchy of Luxembourg",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/lux.svg",
+      "alt": "Flag of Luxembourg"
+    },
+    "capital": [
+      "Luxembourg"
+    ],
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "area": 2586,
+    "languages": [
+      "French",
+      "German",
+      "Luxembourgish"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "bel",
+      "deu",
+      "fra"
+    ]
+  }
+}

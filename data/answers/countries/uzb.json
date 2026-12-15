@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": {
+    "code": "uzb",
+    "name": "Uzbekistan",
+    "officialName": "Republic of Uzbekistan",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/uzb.svg",
+      "alt": "Flag of Uzbekistan"
+    },
+    "capital": [
+      "Tashkent"
+    ],
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "area": 447400,
+    "languages": [
+      "Russian",
+      "Uzbek"
+    ],
+    "currencies": [
+      {
+        "code": "UZS",
+        "name": "Uzbekistani soʻm"
+      }
+    ],
+    "borders": [
+      "afg",
+      "kaz",
+      "kgz",
+      "tjk",
+      "tkm"
+    ]
+  }
+}

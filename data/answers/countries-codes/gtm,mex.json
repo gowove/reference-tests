@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "gtm",
+      "name": "Guatemala",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gtm.svg",
+        "alt": "Flag of Guatemala"
+      },
+      "region": "Americas",
+      "area": 108889
+    },
+    {
+      "code": "mex",
+      "name": "Mexico",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mex.svg",
+        "alt": "Flag of Mexico"
+      },
+      "region": "Americas",
+      "area": 1964375
+    }
+  ]
+}

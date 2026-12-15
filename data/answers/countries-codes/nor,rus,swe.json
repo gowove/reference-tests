@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "nor",
+      "name": "Norway",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/nor.svg",
+        "alt": "Flag of Norway"
+      },
+      "region": "Europe",
+      "area": 323802
+    },
+    {
+      "code": "rus",
+      "name": "Russia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/rus.svg",
+        "alt": "Flag of Russia"
+      },
+      "region": "Europe",
+      "area": 17098242
+    },
+    {
+      "code": "swe",
+      "name": "Sweden",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/swe.svg",
+        "alt": "Flag of Sweden"
+      },
+      "region": "Europe",
+      "area": 450295
+    }
+  ]
+}

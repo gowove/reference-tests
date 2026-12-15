@@ -1,0 +1,36 @@
+{
+  "status": 200,
+  "body": {
+    "code": "tcd",
+    "name": "Chad",
+    "officialName": "Republic of Chad",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/tcd.svg",
+      "alt": "Flag of Chad"
+    },
+    "capital": [
+      "N'Djamena"
+    ],
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "area": 1284000,
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "XAF",
+        "name": "Central African CFA franc"
+      }
+    ],
+    "borders": [
+      "caf",
+      "cmr",
+      "lby",
+      "ner",
+      "nga",
+      "sdn"
+    ]
+  }
+}

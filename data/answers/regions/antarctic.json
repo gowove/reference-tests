@@ -1,0 +1,58 @@
+{
+  "status": 200,
+  "body": {
+    "name": "Antarctic",
+    "countries": [
+      {
+        "code": "ata",
+        "name": "Antarctica",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/ata.svg",
+          "alt": "Flag of Antarctica"
+        },
+        "region": "Antarctic",
+        "area": 14000000
+      },
+      {
+        "code": "bvt",
+        "name": "Bouvet Island",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/bvt.svg",
+          "alt": "Flag of Bouvet Island"
+        },
+        "region": "Antarctic",
+        "area": 49
+      },
+      {
+        "code": "atf",
+        "name": "French Southern and Antarctic Lands",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/atf.svg",
+          "alt": "Flag of French Southern and Antarctic Lands"
+        },
+        "region": "Antarctic",
+        "area": 7747
+      },
+      {
+        "code": "hmd",
+        "name": "Heard Island and McDonald Islands",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/hmd.svg",
+          "alt": "Flag of Heard Island and McDonald Islands"
+        },
+        "region": "Antarctic",
+        "area": 412
+      },
+      {
+        "code": "sgs",
+        "name": "South Georgia",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/sgs.svg",
+          "alt": "Flag of South Georgia"
+        },
+        "region": "Antarctic",
+        "area": 3903
+      }
+    ]
+  }
+}

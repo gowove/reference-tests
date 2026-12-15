@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "vgb",
+    "name": "British Virgin Islands",
+    "officialName": "Virgin Islands",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/vgb.svg",
+      "alt": "Flag of British Virgin Islands"
+    },
+    "capital": [
+      "Road Town"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 151,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar"
+      }
+    ],
+    "borders": []
+  }
+}

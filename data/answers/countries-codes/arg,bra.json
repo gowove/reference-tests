@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "arg",
+      "name": "Argentina",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/arg.svg",
+        "alt": "Flag of Argentina"
+      },
+      "region": "Americas",
+      "area": 2780400
+    },
+    {
+      "code": "bra",
+      "name": "Brazil",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bra.svg",
+        "alt": "Flag of Brazil"
+      },
+      "region": "Americas",
+      "area": 8515767
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "gtm",
+    "name": "Guatemala",
+    "officialName": "Republic of Guatemala",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/gtm.svg",
+      "alt": "Flag of Guatemala"
+    },
+    "capital": [
+      "Guatemala City"
+    ],
+    "region": "Americas",
+    "subregion": "Central America",
+    "area": 108889,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "GTQ",
+        "name": "Guatemalan quetzal"
+      }
+    ],
+    "borders": [
+      "blz",
+      "hnd",
+      "mex",
+      "slv"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "afg",
+      "name": "Afghanistan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/afg.svg",
+        "alt": "Flag of Afghanistan"
+      },
+      "region": "Asia",
+      "area": 652230
+    },
+    {
+      "code": "irn",
+      "name": "Iran",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/irn.svg",
+        "alt": "Flag of Iran"
+      },
+      "region": "Asia",
+      "area": 1648195
+    },
+    {
+      "code": "kaz",
+      "name": "Kazakhstan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/kaz.svg",
+        "alt": "Flag of Kazakhstan"
+      },
+      "region": "Asia",
+      "area": 2724900
+    },
+    {
+      "code": "uzb",
+      "name": "Uzbekistan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/uzb.svg",
+        "alt": "Flag of Uzbekistan"
+      },
+      "region": "Asia",
+      "area": 447400
+    }
+  ]
+}

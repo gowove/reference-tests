@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "slv",
+    "name": "El Salvador",
+    "officialName": "Republic of El Salvador",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/slv.svg",
+      "alt": "Flag of El Salvador"
+    },
+    "capital": [
+      "San Salvador"
+    ],
+    "region": "Americas",
+    "subregion": "Central America",
+    "area": 21041,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar"
+      }
+    ],
+    "borders": [
+      "gtm",
+      "hnd"
+    ]
+  }
+}

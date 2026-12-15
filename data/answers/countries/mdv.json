@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "mdv",
+    "name": "Maldives",
+    "officialName": "Republic of the Maldives",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/mdv.svg",
+      "alt": "Flag of Maldives"
+    },
+    "capital": [
+      "Malé"
+    ],
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "area": 300,
+    "languages": [
+      "Maldivian"
+    ],
+    "currencies": [
+      {
+        "code": "MVR",
+        "name": "Maldivian rufiyaa"
+      }
+    ],
+    "borders": []
+  }
+}

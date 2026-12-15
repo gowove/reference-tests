@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "aia",
+    "name": "Anguilla",
+    "officialName": "Anguilla",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/aia.svg",
+      "alt": "Flag of Anguilla"
+    },
+    "capital": [
+      "The Valley"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 91,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "XCD",
+        "name": "Eastern Caribbean dollar"
+      }
+    ],
+    "borders": []
+  }
+}

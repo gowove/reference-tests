@@ -1,0 +1,85 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "bgr",
+      "name": "Bulgaria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bgr.svg",
+        "alt": "Flag of Bulgaria"
+      },
+      "region": "Europe",
+      "area": 110879
+    },
+    {
+      "code": "bih",
+      "name": "Bosnia and Herzegovina",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bih.svg",
+        "alt": "Flag of Bosnia and Herzegovina"
+      },
+      "region": "Europe",
+      "area": 51209
+    },
+    {
+      "code": "hrv",
+      "name": "Croatia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/hrv.svg",
+        "alt": "Flag of Croatia"
+      },
+      "region": "Europe",
+      "area": 56594
+    },
+    {
+      "code": "hun",
+      "name": "Hungary",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/hun.svg",
+        "alt": "Flag of Hungary"
+      },
+      "region": "Europe",
+      "area": 93028
+    },
+    {
+      "code": "mkd",
+      "name": "North Macedonia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mkd.svg",
+        "alt": "Flag of North Macedonia"
+      },
+      "region": "Europe",
+      "area": 25713
+    },
+    {
+      "code": "mne",
+      "name": "Montenegro",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mne.svg",
+        "alt": "Flag of Montenegro"
+      },
+      "region": "Europe",
+      "area": 13812
+    },
+    {
+      "code": "rou",
+      "name": "Romania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/rou.svg",
+        "alt": "Flag of Romania"
+      },
+      "region": "Europe",
+      "area": 238391
+    },
+    {
+      "code": "unk",
+      "name": "Kosovo",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/unk.svg",
+        "alt": "Flag of Kosovo"
+      },
+      "region": "Europe",
+      "area": 10908
+    }
+  ]
+}

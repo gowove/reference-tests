@@ -1,0 +1,26 @@
+{
+  "status": 200,
+  "body": {
+    "code": "umi",
+    "name": "United States Minor Outlying Islands",
+    "officialName": "United States Minor Outlying Islands",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/umi.svg",
+      "alt": "Flag of United States Minor Outlying Islands"
+    },
+    "capital": [],
+    "region": "Americas",
+    "subregion": "North America",
+    "area": 34.2,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar"
+      }
+    ],
+    "borders": []
+  }
+}

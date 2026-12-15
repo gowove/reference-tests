@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "vir",
+    "name": "United States Virgin Islands",
+    "officialName": "Virgin Islands of the United States",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/vir.svg",
+      "alt": "Flag of United States Virgin Islands"
+    },
+    "capital": [
+      "Charlotte Amalie"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 347,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar"
+      }
+    ],
+    "borders": []
+  }
+}

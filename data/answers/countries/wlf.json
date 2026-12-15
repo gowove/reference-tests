@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "wlf",
+    "name": "Wallis and Futuna",
+    "officialName": "Territory of the Wallis and Futuna Islands",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/wlf.svg",
+      "alt": "Flag of Wallis and Futuna"
+    },
+    "capital": [
+      "Mata-Utu"
+    ],
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "area": 142,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "XPF",
+        "name": "CFP franc"
+      }
+    ],
+    "borders": []
+  }
+}

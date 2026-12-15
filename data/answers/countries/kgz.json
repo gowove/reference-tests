@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "kgz",
+    "name": "Kyrgyzstan",
+    "officialName": "Kyrgyz Republic",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/kgz.svg",
+      "alt": "Flag of Kyrgyzstan"
+    },
+    "capital": [
+      "Bishkek"
+    ],
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "area": 199951,
+    "languages": [
+      "Kyrgyz",
+      "Russian"
+    ],
+    "currencies": [
+      {
+        "code": "KGS",
+        "name": "Kyrgyzstani som"
+      }
+    ],
+    "borders": [
+      "chn",
+      "kaz",
+      "tjk",
+      "uzb"
+    ]
+  }
+}

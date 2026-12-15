@@ -1,0 +1,55 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "chn",
+      "name": "China",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/chn.svg",
+        "alt": "Flag of China"
+      },
+      "region": "Asia",
+      "area": 9706961
+    },
+    {
+      "code": "kgz",
+      "name": "Kyrgyzstan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/kgz.svg",
+        "alt": "Flag of Kyrgyzstan"
+      },
+      "region": "Asia",
+      "area": 199951
+    },
+    {
+      "code": "rus",
+      "name": "Russia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/rus.svg",
+        "alt": "Flag of Russia"
+      },
+      "region": "Europe",
+      "area": 17098242
+    },
+    {
+      "code": "tkm",
+      "name": "Turkmenistan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tkm.svg",
+        "alt": "Flag of Turkmenistan"
+      },
+      "region": "Asia",
+      "area": 488100
+    },
+    {
+      "code": "uzb",
+      "name": "Uzbekistan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/uzb.svg",
+        "alt": "Flag of Uzbekistan"
+      },
+      "region": "Asia",
+      "area": 447400
+    }
+  ]
+}

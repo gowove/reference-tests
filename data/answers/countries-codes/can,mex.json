@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "can",
+      "name": "Canada",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/can.svg",
+        "alt": "Flag of Canada"
+      },
+      "region": "Americas",
+      "area": 9984670
+    },
+    {
+      "code": "mex",
+      "name": "Mexico",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mex.svg",
+        "alt": "Flag of Mexico"
+      },
+      "region": "Americas",
+      "area": 1964375
+    }
+  ]
+}

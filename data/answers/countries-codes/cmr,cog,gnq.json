@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "cmr",
+      "name": "Cameroon",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cmr.svg",
+        "alt": "Flag of Cameroon"
+      },
+      "region": "Africa",
+      "area": 475442
+    },
+    {
+      "code": "cog",
+      "name": "Congo",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cog.svg",
+        "alt": "Flag of Congo"
+      },
+      "region": "Africa",
+      "area": 342000
+    },
+    {
+      "code": "gnq",
+      "name": "Equatorial Guinea",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gnq.svg",
+        "alt": "Flag of Equatorial Guinea"
+      },
+      "region": "Africa",
+      "area": 28051
+    }
+  ]
+}

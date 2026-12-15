@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "glp",
+    "name": "Guadeloupe",
+    "officialName": "Guadeloupe",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/glp.svg",
+      "alt": "Flag of Guadeloupe"
+    },
+    "capital": [
+      "Basse-Terre"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 1628,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": []
+  }
+}

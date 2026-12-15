@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "rou",
+    "name": "Romania",
+    "officialName": "Romania",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/rou.svg",
+      "alt": "Flag of Romania"
+    },
+    "capital": [
+      "Bucharest"
+    ],
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "area": 238391,
+    "languages": [
+      "Romanian"
+    ],
+    "currencies": [
+      {
+        "code": "RON",
+        "name": "Romanian leu"
+      }
+    ],
+    "borders": [
+      "bgr",
+      "hun",
+      "mda",
+      "srb",
+      "ukr"
+    ]
+  }
+}

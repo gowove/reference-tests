@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "gbr",
+      "name": "United Kingdom",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gbr.svg",
+        "alt": "Flag of United Kingdom"
+      },
+      "region": "Europe",
+      "area": 242900
+    }
+  ]
+}

@@ -16,5 +16,10 @@ export default tseslint.config(
   },
   { files: ['**/*.js'], ...tseslint.configs.disableTypeChecked },
   { files: ['tests/**/*.ts'], ...playwright.configs['flat/recommended'] },
+  // node:test's test() returns a promise that the runner awaits itself.
+  {
+    files: ['countries-api/*.test.ts'],
+    rules: { '@typescript-eslint/no-floating-promises': 'off' },
+  },
   prettier,
 );

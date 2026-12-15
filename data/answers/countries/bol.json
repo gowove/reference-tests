@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "body": {
+    "code": "bol",
+    "name": "Bolivia",
+    "officialName": "Plurinational State of Bolivia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/bol.svg",
+      "alt": "Flag of Bolivia"
+    },
+    "capital": [
+      "Sucre"
+    ],
+    "region": "Americas",
+    "subregion": "South America",
+    "area": 1098581,
+    "languages": [
+      "Aymara",
+      "Guaraní",
+      "Quechua",
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "BOB",
+        "name": "Bolivian boliviano"
+      }
+    ],
+    "borders": [
+      "arg",
+      "bra",
+      "chl",
+      "per",
+      "pry"
+    ]
+  }
+}

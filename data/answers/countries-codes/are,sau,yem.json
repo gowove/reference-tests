@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "are",
+      "name": "United Arab Emirates",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/are.svg",
+        "alt": "Flag of United Arab Emirates"
+      },
+      "region": "Asia",
+      "area": 83600
+    },
+    {
+      "code": "sau",
+      "name": "Saudi Arabia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sau.svg",
+        "alt": "Flag of Saudi Arabia"
+      },
+      "region": "Asia",
+      "area": 2149690
+    },
+    {
+      "code": "yem",
+      "name": "Yemen",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/yem.svg",
+        "alt": "Flag of Yemen"
+      },
+      "region": "Asia",
+      "area": 527968
+    }
+  ]
+}

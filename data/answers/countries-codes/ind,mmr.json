@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "ind",
+      "name": "India",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ind.svg",
+        "alt": "Flag of India"
+      },
+      "region": "Asia",
+      "area": 3287590
+    },
+    {
+      "code": "mmr",
+      "name": "Myanmar",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mmr.svg",
+        "alt": "Flag of Myanmar"
+      },
+      "region": "Asia",
+      "area": 676578
+    }
+  ]
+}

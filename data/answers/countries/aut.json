@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "body": {
+    "code": "aut",
+    "name": "Austria",
+    "officialName": "Republic of Austria",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/aut.svg",
+      "alt": "Flag of Austria"
+    },
+    "capital": [
+      "Vienna"
+    ],
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "area": 83871,
+    "languages": [
+      "Austro-Bavarian German"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "che",
+      "cze",
+      "deu",
+      "hun",
+      "ita",
+      "lie",
+      "svk",
+      "svn"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": {
+    "code": "isr",
+    "name": "Israel",
+    "officialName": "State of Israel",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/isr.svg",
+      "alt": "Flag of Israel"
+    },
+    "capital": [
+      "Jerusalem"
+    ],
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "area": 20770,
+    "languages": [
+      "Arabic",
+      "Hebrew"
+    ],
+    "currencies": [
+      {
+        "code": "ILS",
+        "name": "Israeli new shekel"
+      }
+    ],
+    "borders": [
+      "egy",
+      "jor",
+      "lbn",
+      "pse",
+      "syr"
+    ]
+  }
+}

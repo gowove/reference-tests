@@ -1,0 +1,29 @@
+{
+  "status": 200,
+  "body": {
+    "code": "asm",
+    "name": "American Samoa",
+    "officialName": "American Samoa",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/asm.svg",
+      "alt": "Flag of American Samoa"
+    },
+    "capital": [
+      "Pago Pago"
+    ],
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "area": 199,
+    "languages": [
+      "English",
+      "Samoan"
+    ],
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar"
+      }
+    ],
+    "borders": []
+  }
+}

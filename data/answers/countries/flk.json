@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "flk",
+    "name": "Falkland Islands",
+    "officialName": "Falkland Islands",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/flk.svg",
+      "alt": "Flag of Falkland Islands"
+    },
+    "capital": [
+      "Stanley"
+    ],
+    "region": "Americas",
+    "subregion": "South America",
+    "area": 12173,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "FKP",
+        "name": "Falkland Islands pound"
+      }
+    ],
+    "borders": []
+  }
+}

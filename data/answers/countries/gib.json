@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "code": "gib",
+    "name": "Gibraltar",
+    "officialName": "Gibraltar",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/gib.svg",
+      "alt": "Flag of Gibraltar"
+    },
+    "capital": [
+      "Gibraltar"
+    ],
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "area": 6,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "GIP",
+        "name": "Gibraltar pound"
+      }
+    ],
+    "borders": [
+      "esp"
+    ]
+  }
+}

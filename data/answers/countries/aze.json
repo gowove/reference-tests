@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": {
+    "code": "aze",
+    "name": "Azerbaijan",
+    "officialName": "Republic of Azerbaijan",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/aze.svg",
+      "alt": "Flag of Azerbaijan"
+    },
+    "capital": [
+      "Baku"
+    ],
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "area": 86600,
+    "languages": [
+      "Azerbaijani",
+      "Russian"
+    ],
+    "currencies": [
+      {
+        "code": "AZN",
+        "name": "Azerbaijani manat"
+      }
+    ],
+    "borders": [
+      "arm",
+      "geo",
+      "irn",
+      "rus",
+      "tur"
+    ]
+  }
+}

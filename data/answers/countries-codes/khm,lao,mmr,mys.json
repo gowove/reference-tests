@@ -1,0 +1,45 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "khm",
+      "name": "Cambodia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/khm.svg",
+        "alt": "Flag of Cambodia"
+      },
+      "region": "Asia",
+      "area": 181035
+    },
+    {
+      "code": "lao",
+      "name": "Laos",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lao.svg",
+        "alt": "Flag of Laos"
+      },
+      "region": "Asia",
+      "area": 236800
+    },
+    {
+      "code": "mmr",
+      "name": "Myanmar",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mmr.svg",
+        "alt": "Flag of Myanmar"
+      },
+      "region": "Asia",
+      "area": 676578
+    },
+    {
+      "code": "mys",
+      "name": "Malaysia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mys.svg",
+        "alt": "Flag of Malaysia"
+      },
+      "region": "Asia",
+      "area": 330803
+    }
+  ]
+}

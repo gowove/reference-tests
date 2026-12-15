@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "slb",
+    "name": "Solomon Islands",
+    "officialName": "Solomon Islands",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/slb.svg",
+      "alt": "Flag of Solomon Islands"
+    },
+    "capital": [
+      "Honiara"
+    ],
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "area": 28896,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "SBD",
+        "name": "Solomon Islands dollar"
+      }
+    ],
+    "borders": []
+  }
+}

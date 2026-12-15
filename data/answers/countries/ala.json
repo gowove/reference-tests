@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "ala",
+    "name": "Åland Islands",
+    "officialName": "Åland Islands",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/ala.svg",
+      "alt": "Flag of Åland Islands"
+    },
+    "capital": [
+      "Mariehamn"
+    ],
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "area": 1580,
+    "languages": [
+      "Swedish"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": []
+  }
+}

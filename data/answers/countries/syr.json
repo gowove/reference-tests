@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "syr",
+    "name": "Syria",
+    "officialName": "Syrian Arab Republic",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/syr.svg",
+      "alt": "Flag of Syria"
+    },
+    "capital": [
+      "Damascus"
+    ],
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "area": 185180,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "SYP",
+        "name": "Syrian pound"
+      }
+    ],
+    "borders": [
+      "irq",
+      "isr",
+      "jor",
+      "lbn",
+      "tur"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": {
+    "code": "pan",
+    "name": "Panama",
+    "officialName": "Republic of Panama",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/pan.svg",
+      "alt": "Flag of Panama"
+    },
+    "capital": [
+      "Panama City"
+    ],
+    "region": "Americas",
+    "subregion": "Central America",
+    "area": 75417,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "PAB",
+        "name": "Panamanian balboa"
+      },
+      {
+        "code": "USD",
+        "name": "United States dollar"
+      }
+    ],
+    "borders": [
+      "col",
+      "cri"
+    ]
+  }
+}

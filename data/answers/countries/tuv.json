@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "tuv",
+    "name": "Tuvalu",
+    "officialName": "Tuvalu",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/tuv.svg",
+      "alt": "Flag of Tuvalu"
+    },
+    "capital": [
+      "Funafuti"
+    ],
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "area": 26,
+    "languages": [
+      "English",
+      "Tuvaluan"
+    ],
+    "currencies": [
+      {
+        "code": "AUD",
+        "name": "Australian dollar"
+      },
+      {
+        "code": "TVD",
+        "name": "Tuvaluan dollar"
+      }
+    ],
+    "borders": []
+  }
+}

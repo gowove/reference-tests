@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "cpv",
+    "name": "Cape Verde",
+    "officialName": "Republic of Cabo Verde",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/cpv.svg",
+      "alt": "Flag of Cape Verde"
+    },
+    "capital": [
+      "Praia"
+    ],
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "area": 4033,
+    "languages": [
+      "Portuguese"
+    ],
+    "currencies": [
+      {
+        "code": "CVE",
+        "name": "Cape Verdean escudo"
+      }
+    ],
+    "borders": []
+  }
+}

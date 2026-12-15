@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "body": {
+    "code": "afg",
+    "name": "Afghanistan",
+    "officialName": "Islamic Republic of Afghanistan",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/afg.svg",
+      "alt": "Flag of Afghanistan"
+    },
+    "capital": [
+      "Kabul"
+    ],
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "area": 652230,
+    "languages": [
+      "Dari",
+      "Pashto",
+      "Turkmen"
+    ],
+    "currencies": [
+      {
+        "code": "AFN",
+        "name": "Afghan afghani"
+      }
+    ],
+    "borders": [
+      "chn",
+      "irn",
+      "pak",
+      "tjk",
+      "tkm",
+      "uzb"
+    ]
+  }
+}

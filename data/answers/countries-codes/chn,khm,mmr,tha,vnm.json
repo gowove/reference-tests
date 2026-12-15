@@ -1,0 +1,55 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "chn",
+      "name": "China",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/chn.svg",
+        "alt": "Flag of China"
+      },
+      "region": "Asia",
+      "area": 9706961
+    },
+    {
+      "code": "khm",
+      "name": "Cambodia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/khm.svg",
+        "alt": "Flag of Cambodia"
+      },
+      "region": "Asia",
+      "area": 181035
+    },
+    {
+      "code": "mmr",
+      "name": "Myanmar",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mmr.svg",
+        "alt": "Flag of Myanmar"
+      },
+      "region": "Asia",
+      "area": 676578
+    },
+    {
+      "code": "tha",
+      "name": "Thailand",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tha.svg",
+        "alt": "Flag of Thailand"
+      },
+      "region": "Asia",
+      "area": 513120
+    },
+    {
+      "code": "vnm",
+      "name": "Vietnam",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/vnm.svg",
+        "alt": "Flag of Vietnam"
+      },
+      "region": "Asia",
+      "area": 331212
+    }
+  ]
+}

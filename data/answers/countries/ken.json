@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": {
+    "code": "ken",
+    "name": "Kenya",
+    "officialName": "Republic of Kenya",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/ken.svg",
+      "alt": "Flag of Kenya"
+    },
+    "capital": [
+      "Nairobi"
+    ],
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "area": 580367,
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "currencies": [
+      {
+        "code": "KES",
+        "name": "Kenyan shilling"
+      }
+    ],
+    "borders": [
+      "eth",
+      "som",
+      "ssd",
+      "tza",
+      "uga"
+    ]
+  }
+}

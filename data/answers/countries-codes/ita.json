@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "ita",
+      "name": "Italy",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ita.svg",
+        "alt": "Flag of Italy"
+      },
+      "region": "Europe",
+      "area": 301336
+    }
+  ]
+}

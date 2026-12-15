@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "irl",
+      "name": "Ireland",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/irl.svg",
+        "alt": "Flag of Ireland"
+      },
+      "region": "Europe",
+      "area": 70273
+    }
+  ]
+}

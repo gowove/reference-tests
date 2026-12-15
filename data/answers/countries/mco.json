@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "code": "mco",
+    "name": "Monaco",
+    "officialName": "Principality of Monaco",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/mco.svg",
+      "alt": "Flag of Monaco"
+    },
+    "capital": [
+      "Monaco"
+    ],
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "area": 2.02,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "fra"
+    ]
+  }
+}

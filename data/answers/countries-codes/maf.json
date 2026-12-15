@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "maf",
+      "name": "Saint Martin",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/maf.svg",
+        "alt": "Flag of Saint Martin"
+      },
+      "region": "Americas",
+      "area": 53
+    }
+  ]
+}

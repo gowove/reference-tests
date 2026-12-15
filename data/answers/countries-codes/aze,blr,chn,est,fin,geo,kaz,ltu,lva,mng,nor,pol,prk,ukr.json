@@ -1,0 +1,145 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "aze",
+      "name": "Azerbaijan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/aze.svg",
+        "alt": "Flag of Azerbaijan"
+      },
+      "region": "Asia",
+      "area": 86600
+    },
+    {
+      "code": "blr",
+      "name": "Belarus",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/blr.svg",
+        "alt": "Flag of Belarus"
+      },
+      "region": "Europe",
+      "area": 207600
+    },
+    {
+      "code": "chn",
+      "name": "China",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/chn.svg",
+        "alt": "Flag of China"
+      },
+      "region": "Asia",
+      "area": 9706961
+    },
+    {
+      "code": "est",
+      "name": "Estonia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/est.svg",
+        "alt": "Flag of Estonia"
+      },
+      "region": "Europe",
+      "area": 45227
+    },
+    {
+      "code": "fin",
+      "name": "Finland",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/fin.svg",
+        "alt": "Flag of Finland"
+      },
+      "region": "Europe",
+      "area": 338424
+    },
+    {
+      "code": "geo",
+      "name": "Georgia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/geo.svg",
+        "alt": "Flag of Georgia"
+      },
+      "region": "Asia",
+      "area": 69700
+    },
+    {
+      "code": "kaz",
+      "name": "Kazakhstan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/kaz.svg",
+        "alt": "Flag of Kazakhstan"
+      },
+      "region": "Asia",
+      "area": 2724900
+    },
+    {
+      "code": "ltu",
+      "name": "Lithuania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ltu.svg",
+        "alt": "Flag of Lithuania"
+      },
+      "region": "Europe",
+      "area": 65300
+    },
+    {
+      "code": "lva",
+      "name": "Latvia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lva.svg",
+        "alt": "Flag of Latvia"
+      },
+      "region": "Europe",
+      "area": 64559
+    },
+    {
+      "code": "mng",
+      "name": "Mongolia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mng.svg",
+        "alt": "Flag of Mongolia"
+      },
+      "region": "Asia",
+      "area": 1564110
+    },
+    {
+      "code": "nor",
+      "name": "Norway",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/nor.svg",
+        "alt": "Flag of Norway"
+      },
+      "region": "Europe",
+      "area": 323802
+    },
+    {
+      "code": "pol",
+      "name": "Poland",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/pol.svg",
+        "alt": "Flag of Poland"
+      },
+      "region": "Europe",
+      "area": 312679
+    },
+    {
+      "code": "prk",
+      "name": "North Korea",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/prk.svg",
+        "alt": "Flag of North Korea"
+      },
+      "region": "Asia",
+      "area": 120538
+    },
+    {
+      "code": "ukr",
+      "name": "Ukraine",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ukr.svg",
+        "alt": "Flag of Ukraine"
+      },
+      "region": "Europe",
+      "area": 603500
+    }
+  ]
+}

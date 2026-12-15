@@ -1,0 +1,45 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "aze",
+      "name": "Azerbaijan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/aze.svg",
+        "alt": "Flag of Azerbaijan"
+      },
+      "region": "Asia",
+      "area": 86600
+    },
+    {
+      "code": "geo",
+      "name": "Georgia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/geo.svg",
+        "alt": "Flag of Georgia"
+      },
+      "region": "Asia",
+      "area": 69700
+    },
+    {
+      "code": "irn",
+      "name": "Iran",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/irn.svg",
+        "alt": "Flag of Iran"
+      },
+      "region": "Asia",
+      "area": 1648195
+    },
+    {
+      "code": "tur",
+      "name": "Türkiye",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tur.svg",
+        "alt": "Flag of Türkiye"
+      },
+      "region": "Asia",
+      "area": 783562
+    }
+  ]
+}

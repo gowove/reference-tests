@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "sxm",
+      "name": "Sint Maarten",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sxm.svg",
+        "alt": "Flag of Sint Maarten"
+      },
+      "region": "Americas",
+      "area": 34
+    }
+  ]
+}

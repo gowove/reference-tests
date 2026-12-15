@@ -1,0 +1,45 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "deu",
+      "name": "Germany",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/deu.svg",
+        "alt": "Flag of Germany"
+      },
+      "region": "Europe",
+      "area": 357114
+    },
+    {
+      "code": "fra",
+      "name": "France",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/fra.svg",
+        "alt": "Flag of France"
+      },
+      "region": "Europe",
+      "area": 551695
+    },
+    {
+      "code": "lux",
+      "name": "Luxembourg",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lux.svg",
+        "alt": "Flag of Luxembourg"
+      },
+      "region": "Europe",
+      "area": 2586
+    },
+    {
+      "code": "nld",
+      "name": "Netherlands",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/nld.svg",
+        "alt": "Flag of Netherlands"
+      },
+      "region": "Europe",
+      "area": 41850
+    }
+  ]
+}

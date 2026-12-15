@@ -1,0 +1,29 @@
+{
+  "status": 200,
+  "body": {
+    "code": "nfk",
+    "name": "Norfolk Island",
+    "officialName": "Territory of Norfolk Island",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/nfk.svg",
+      "alt": "Flag of Norfolk Island"
+    },
+    "capital": [
+      "Kingston"
+    ],
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "area": 36,
+    "languages": [
+      "English",
+      "Norfuk"
+    ],
+    "currencies": [
+      {
+        "code": "AUD",
+        "name": "Australian dollar"
+      }
+    ],
+    "borders": []
+  }
+}

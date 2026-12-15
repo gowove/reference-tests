@@ -1,0 +1,39 @@
+{
+  "status": 200,
+  "body": {
+    "code": "bra",
+    "name": "Brazil",
+    "officialName": "Federative Republic of Brazil",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/bra.svg",
+      "alt": "Flag of Brazil"
+    },
+    "capital": [
+      "Brasília"
+    ],
+    "region": "Americas",
+    "subregion": "South America",
+    "area": 8515767,
+    "languages": [
+      "Portuguese"
+    ],
+    "currencies": [
+      {
+        "code": "BRL",
+        "name": "Brazilian real"
+      }
+    ],
+    "borders": [
+      "arg",
+      "bol",
+      "col",
+      "guf",
+      "guy",
+      "per",
+      "pry",
+      "sur",
+      "ury",
+      "ven"
+    ]
+  }
+}

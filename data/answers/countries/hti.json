@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "hti",
+    "name": "Haiti",
+    "officialName": "Republic of Haiti",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/hti.svg",
+      "alt": "Flag of Haiti"
+    },
+    "capital": [
+      "Port-au-Prince"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 27750,
+    "languages": [
+      "French",
+      "Haitian Creole"
+    ],
+    "currencies": [
+      {
+        "code": "HTG",
+        "name": "Haitian gourde"
+      }
+    ],
+    "borders": [
+      "dom"
+    ]
+  }
+}

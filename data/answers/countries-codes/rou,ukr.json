@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "rou",
+      "name": "Romania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/rou.svg",
+        "alt": "Flag of Romania"
+      },
+      "region": "Europe",
+      "area": 238391
+    },
+    {
+      "code": "ukr",
+      "name": "Ukraine",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ukr.svg",
+        "alt": "Flag of Ukraine"
+      },
+      "region": "Europe",
+      "area": 603500
+    }
+  ]
+}

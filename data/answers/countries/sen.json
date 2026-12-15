@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "sen",
+    "name": "Senegal",
+    "officialName": "Republic of Senegal",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/sen.svg",
+      "alt": "Flag of Senegal"
+    },
+    "capital": [
+      "Dakar"
+    ],
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "area": 196722,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "XOF",
+        "name": "West African CFA franc"
+      }
+    ],
+    "borders": [
+      "gin",
+      "gmb",
+      "gnb",
+      "mli",
+      "mrt"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "esh",
+      "name": "Western Sahara",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/esh.svg",
+        "alt": "Flag of Western Sahara"
+      },
+      "region": "Africa",
+      "area": 266000
+    },
+    {
+      "code": "lby",
+      "name": "Libya",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lby.svg",
+        "alt": "Flag of Libya"
+      },
+      "region": "Africa",
+      "area": 1759540
+    },
+    {
+      "code": "mar",
+      "name": "Morocco",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mar.svg",
+        "alt": "Flag of Morocco"
+      },
+      "region": "Africa",
+      "area": 446550
+    },
+    {
+      "code": "mli",
+      "name": "Mali",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mli.svg",
+        "alt": "Flag of Mali"
+      },
+      "region": "Africa",
+      "area": 1240192
+    },
+    {
+      "code": "mrt",
+      "name": "Mauritania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mrt.svg",
+        "alt": "Flag of Mauritania"
+      },
+      "region": "Africa",
+      "area": 1030700
+    },
+    {
+      "code": "ner",
+      "name": "Niger",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ner.svg",
+        "alt": "Flag of Niger"
+      },
+      "region": "Africa",
+      "area": 1267000
+    },
+    {
+      "code": "tun",
+      "name": "Tunisia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tun.svg",
+        "alt": "Flag of Tunisia"
+      },
+      "region": "Africa",
+      "area": 163610
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "body": {
+    "code": "ven",
+    "name": "Venezuela",
+    "officialName": "Bolivarian Republic of Venezuela",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/ven.svg",
+      "alt": "Flag of Venezuela"
+    },
+    "capital": [
+      "Caracas"
+    ],
+    "region": "Americas",
+    "subregion": "South America",
+    "area": 916445,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "VES",
+        "name": "Venezuelan bolívar soberano"
+      }
+    ],
+    "borders": [
+      "bra",
+      "col",
+      "guy"
+    ]
+  }
+}

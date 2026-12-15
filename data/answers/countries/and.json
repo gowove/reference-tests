@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "and",
+    "name": "Andorra",
+    "officialName": "Principality of Andorra",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/and.svg",
+      "alt": "Flag of Andorra"
+    },
+    "capital": [
+      "Andorra la Vella"
+    ],
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "area": 468,
+    "languages": [
+      "Catalan"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "esp",
+      "fra"
+    ]
+  }
+}

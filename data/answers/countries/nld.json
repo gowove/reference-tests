@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "nld",
+    "name": "Netherlands",
+    "officialName": "Kingdom of the Netherlands",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/nld.svg",
+      "alt": "Flag of Netherlands"
+    },
+    "capital": [
+      "Amsterdam"
+    ],
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "area": 41850,
+    "languages": [
+      "Dutch"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "bel",
+      "deu"
+    ]
+  }
+}

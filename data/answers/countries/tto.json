@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "tto",
+    "name": "Trinidad and Tobago",
+    "officialName": "Republic of Trinidad and Tobago",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/tto.svg",
+      "alt": "Flag of Trinidad and Tobago"
+    },
+    "capital": [
+      "Port of Spain"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 5130,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "TTD",
+        "name": "Trinidad and Tobago dollar"
+      }
+    ],
+    "borders": []
+  }
+}

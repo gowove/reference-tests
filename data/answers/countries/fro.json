@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "fro",
+    "name": "Faroe Islands",
+    "officialName": "Faroe Islands",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/fro.svg",
+      "alt": "Flag of Faroe Islands"
+    },
+    "capital": [
+      "Tórshavn"
+    ],
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "area": 1393,
+    "languages": [
+      "Danish",
+      "Faroese"
+    ],
+    "currencies": [
+      {
+        "code": "DKK",
+        "name": "Danish krone"
+      },
+      {
+        "code": "FOK",
+        "name": "Faroese króna"
+      }
+    ],
+    "borders": []
+  }
+}

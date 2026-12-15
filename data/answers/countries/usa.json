@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "usa",
+    "name": "United States",
+    "officialName": "United States of America",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/usa.svg",
+      "alt": "Flag of United States"
+    },
+    "capital": [
+      "Washington D.C."
+    ],
+    "region": "Americas",
+    "subregion": "North America",
+    "area": 9372610,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar"
+      }
+    ],
+    "borders": [
+      "can",
+      "mex"
+    ]
+  }
+}

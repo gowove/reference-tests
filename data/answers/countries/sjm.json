@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "sjm",
+    "name": "Svalbard and Jan Mayen",
+    "officialName": "Svalbard og Jan Mayen",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/sjm.svg",
+      "alt": "Flag of Svalbard and Jan Mayen"
+    },
+    "capital": [
+      "Longyearbyen"
+    ],
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "area": -1,
+    "languages": [
+      "Norwegian"
+    ],
+    "currencies": [
+      {
+        "code": "NOK",
+        "name": "krone"
+      }
+    ],
+    "borders": []
+  }
+}

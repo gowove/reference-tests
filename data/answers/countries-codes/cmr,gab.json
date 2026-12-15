@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "cmr",
+      "name": "Cameroon",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cmr.svg",
+        "alt": "Flag of Cameroon"
+      },
+      "region": "Africa",
+      "area": 475442
+    },
+    {
+      "code": "gab",
+      "name": "Gabon",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gab.svg",
+        "alt": "Flag of Gabon"
+      },
+      "region": "Africa",
+      "area": 267668
+    }
+  ]
+}

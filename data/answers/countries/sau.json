@@ -1,0 +1,36 @@
+{
+  "status": 200,
+  "body": {
+    "code": "sau",
+    "name": "Saudi Arabia",
+    "officialName": "Kingdom of Saudi Arabia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/sau.svg",
+      "alt": "Flag of Saudi Arabia"
+    },
+    "capital": [
+      "Riyadh"
+    ],
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "area": 2149690,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "SAR",
+        "name": "Saudi riyal"
+      }
+    ],
+    "borders": [
+      "are",
+      "irq",
+      "jor",
+      "kwt",
+      "omn",
+      "qat",
+      "yem"
+    ]
+  }
+}

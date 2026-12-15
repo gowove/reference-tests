@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "pak",
+    "name": "Pakistan",
+    "officialName": "Islamic Republic of Pakistan",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/pak.svg",
+      "alt": "Flag of Pakistan"
+    },
+    "capital": [
+      "Islamabad"
+    ],
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "area": 881912,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "currencies": [
+      {
+        "code": "PKR",
+        "name": "Pakistani rupee"
+      }
+    ],
+    "borders": [
+      "afg",
+      "chn",
+      "ind",
+      "irn"
+    ]
+  }
+}

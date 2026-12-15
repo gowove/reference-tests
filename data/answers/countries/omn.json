@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "body": {
+    "code": "omn",
+    "name": "Oman",
+    "officialName": "Sultanate of Oman",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/omn.svg",
+      "alt": "Flag of Oman"
+    },
+    "capital": [
+      "Muscat"
+    ],
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "area": 309500,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "OMR",
+        "name": "Omani rial"
+      }
+    ],
+    "borders": [
+      "are",
+      "sau",
+      "yem"
+    ]
+  }
+}
