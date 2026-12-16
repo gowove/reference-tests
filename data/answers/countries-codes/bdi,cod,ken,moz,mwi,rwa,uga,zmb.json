@@ -32,16 +32,6 @@
       "area": 580367
     },
     {
-      "code": "moz",
-      "name": "Mozambique",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/moz.svg",
-        "alt": "Flag of Mozambique"
-      },
-      "region": "Africa",
-      "area": 801590
-    },
-    {
       "code": "mwi",
       "name": "Malawi",
       "flag": {
@@ -50,6 +40,16 @@
       },
       "region": "Africa",
       "area": 118484
+    },
+    {
+      "code": "moz",
+      "name": "Mozambique",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/moz.svg",
+        "alt": "Flag of Mozambique"
+      },
+      "region": "Africa",
+      "area": 801590
     },
     {
       "code": "rwa",

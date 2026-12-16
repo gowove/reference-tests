@@ -2,16 +2,6 @@
   "status": 200,
   "body": [
     {
-      "code": "cod",
-      "name": "DR Congo",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/cod.svg",
-        "alt": "Flag of DR Congo"
-      },
-      "region": "Africa",
-      "area": 2344858
-    },
-    {
       "code": "cog",
       "name": "Congo",
       "flag": {
@@ -20,6 +10,16 @@
       },
       "region": "Africa",
       "area": 342000
+    },
+    {
+      "code": "cod",
+      "name": "DR Congo",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cod.svg",
+        "alt": "Flag of DR Congo"
+      },
+      "region": "Africa",
+      "area": 2344858
     },
     {
       "code": "nam",

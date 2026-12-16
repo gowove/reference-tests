@@ -2,16 +2,6 @@
   "status": 200,
   "body": [
     {
-      "code": "gin",
-      "name": "Guinea",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/gin.svg",
-        "alt": "Flag of Guinea"
-      },
-      "region": "Africa",
-      "area": 245857
-    },
-    {
       "code": "gmb",
       "name": "Gambia",
       "flag": {
@@ -20,6 +10,16 @@
       },
       "region": "Africa",
       "area": 10689
+    },
+    {
+      "code": "gin",
+      "name": "Guinea",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gin.svg",
+        "alt": "Flag of Guinea"
+      },
+      "region": "Africa",
+      "area": 245857
     },
     {
       "code": "gnb",

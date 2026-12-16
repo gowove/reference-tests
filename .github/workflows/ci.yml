@@ -24,6 +24,8 @@ jobs:
       - run: pnpm lint
       - run: pnpm typecheck
       - run: pnpm test:api
+      # The suite needs an app, so CI only checks that every test is found and tagged.
+      - run: pnpm exec playwright test --list
       # data/ must be exactly what the pinned dataset builds.
       - run: pnpm build:data
       - run: git diff --exit-code --stat -- data

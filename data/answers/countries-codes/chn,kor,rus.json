@@ -12,16 +12,6 @@
       "area": 9706961
     },
     {
-      "code": "kor",
-      "name": "South Korea",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/kor.svg",
-        "alt": "Flag of South Korea"
-      },
-      "region": "Asia",
-      "area": 100210
-    },
-    {
       "code": "rus",
       "name": "Russia",
       "flag": {
@@ -30,6 +20,16 @@
       },
       "region": "Europe",
       "area": 17098242
+    },
+    {
+      "code": "kor",
+      "name": "South Korea",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/kor.svg",
+        "alt": "Flag of South Korea"
+      },
+      "region": "Asia",
+      "area": 100210
     }
   ]
 }

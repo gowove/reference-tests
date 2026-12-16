@@ -32,16 +32,6 @@
       "area": 131990
     },
     {
-      "code": "srb",
-      "name": "Serbia",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/srb.svg",
-        "alt": "Flag of Serbia"
-      },
-      "region": "Europe",
-      "area": 88361
-    },
-    {
       "code": "unk",
       "name": "Kosovo",
       "flag": {
@@ -50,6 +40,16 @@
       },
       "region": "Europe",
       "area": 10908
+    },
+    {
+      "code": "srb",
+      "name": "Serbia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/srb.svg",
+        "alt": "Flag of Serbia"
+      },
+      "region": "Europe",
+      "area": 88361
     }
   ]
 }

@@ -2,16 +2,6 @@
   "status": 200,
   "body": [
     {
-      "code": "civ",
-      "name": "Ivory Coast",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/civ.svg",
-        "alt": "Flag of Ivory Coast"
-      },
-      "region": "Africa",
-      "area": 322463
-    },
-    {
       "code": "gnb",
       "name": "Guinea-Bissau",
       "flag": {
@@ -20,6 +10,16 @@
       },
       "region": "Africa",
       "area": 36125
+    },
+    {
+      "code": "civ",
+      "name": "Ivory Coast",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/civ.svg",
+        "alt": "Flag of Ivory Coast"
+      },
+      "region": "Africa",
+      "area": 322463
     },
     {
       "code": "lbr",

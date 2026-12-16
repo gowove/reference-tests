@@ -12,16 +12,6 @@
       "area": 1246700
     },
     {
-      "code": "caf",
-      "name": "Central African Republic",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/caf.svg",
-        "alt": "Flag of Central African Republic"
-      },
-      "region": "Africa",
-      "area": 622984
-    },
-    {
       "code": "cmr",
       "name": "Cameroon",
       "flag": {
@@ -30,6 +20,16 @@
       },
       "region": "Africa",
       "area": 475442
+    },
+    {
+      "code": "caf",
+      "name": "Central African Republic",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/caf.svg",
+        "alt": "Flag of Central African Republic"
+      },
+      "region": "Africa",
+      "area": 622984
     },
     {
       "code": "cod",

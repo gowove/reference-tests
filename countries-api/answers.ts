@@ -96,9 +96,11 @@ export const buildAnswers = (source: SourceCountry[]): Map<string, Answer> => {
     const d = details(country);
     answers.set(`/countries/${d.code}`, { status: 200, body: d });
     if (d.borders.length > 0) {
+      // Like every list, sorted by common name (not by code).
       const neighbours = d.borders
         .map((code) => byCode.get(code))
-        .filter((c): c is SourceCountry => c !== undefined);
+        .filter((c): c is SourceCountry => c !== undefined)
+        .sort((a, b) => byText(a.name.common, b.name.common));
       answers.set(`/countries?codes=${codesKey(d.borders)}`, {
         status: 200,
         body: neighbours.map(summary),

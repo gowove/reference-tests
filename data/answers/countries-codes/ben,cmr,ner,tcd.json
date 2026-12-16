@@ -22,16 +22,6 @@
       "area": 475442
     },
     {
-      "code": "ner",
-      "name": "Niger",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/ner.svg",
-        "alt": "Flag of Niger"
-      },
-      "region": "Africa",
-      "area": 1267000
-    },
-    {
       "code": "tcd",
       "name": "Chad",
       "flag": {
@@ -40,6 +30,16 @@
       },
       "region": "Africa",
       "area": 1284000
+    },
+    {
+      "code": "ner",
+      "name": "Niger",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ner.svg",
+        "alt": "Flag of Niger"
+      },
+      "region": "Africa",
+      "area": 1267000
     }
   ]
 }

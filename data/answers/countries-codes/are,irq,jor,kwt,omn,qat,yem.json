@@ -2,16 +2,6 @@
   "status": 200,
   "body": [
     {
-      "code": "are",
-      "name": "United Arab Emirates",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/are.svg",
-        "alt": "Flag of United Arab Emirates"
-      },
-      "region": "Asia",
-      "area": 83600
-    },
-    {
       "code": "irq",
       "name": "Iraq",
       "flag": {
@@ -60,6 +50,16 @@
       },
       "region": "Asia",
       "area": 11586
+    },
+    {
+      "code": "are",
+      "name": "United Arab Emirates",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/are.svg",
+        "alt": "Flag of United Arab Emirates"
+      },
+      "region": "Asia",
+      "area": 83600
     },
     {
       "code": "yem",

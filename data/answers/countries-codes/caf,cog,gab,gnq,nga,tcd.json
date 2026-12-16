@@ -12,6 +12,16 @@
       "area": 622984
     },
     {
+      "code": "tcd",
+      "name": "Chad",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tcd.svg",
+        "alt": "Flag of Chad"
+      },
+      "region": "Africa",
+      "area": 1284000
+    },
+    {
       "code": "cog",
       "name": "Congo",
       "flag": {
@@ -20,16 +30,6 @@
       },
       "region": "Africa",
       "area": 342000
-    },
-    {
-      "code": "gab",
-      "name": "Gabon",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/gab.svg",
-        "alt": "Flag of Gabon"
-      },
-      "region": "Africa",
-      "area": 267668
     },
     {
       "code": "gnq",
@@ -42,6 +42,16 @@
       "area": 28051
     },
     {
+      "code": "gab",
+      "name": "Gabon",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gab.svg",
+        "alt": "Flag of Gabon"
+      },
+      "region": "Africa",
+      "area": 267668
+    },
+    {
       "code": "nga",
       "name": "Nigeria",
       "flag": {
@@ -50,16 +60,6 @@
       },
       "region": "Africa",
       "area": 923768
-    },
-    {
-      "code": "tcd",
-      "name": "Chad",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/tcd.svg",
-        "alt": "Flag of Chad"
-      },
-      "region": "Africa",
-      "area": 1284000
     }
   ]
 }

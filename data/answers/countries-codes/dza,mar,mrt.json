@@ -12,16 +12,6 @@
       "area": 2381741
     },
     {
-      "code": "mar",
-      "name": "Morocco",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/mar.svg",
-        "alt": "Flag of Morocco"
-      },
-      "region": "Africa",
-      "area": 446550
-    },
-    {
       "code": "mrt",
       "name": "Mauritania",
       "flag": {
@@ -30,6 +20,16 @@
       },
       "region": "Africa",
       "area": 1030700
+    },
+    {
+      "code": "mar",
+      "name": "Morocco",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mar.svg",
+        "alt": "Flag of Morocco"
+      },
+      "region": "Africa",
+      "area": 446550
     }
   ]
 }

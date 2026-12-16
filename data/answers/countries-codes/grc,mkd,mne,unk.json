@@ -12,14 +12,14 @@
       "area": 131990
     },
     {
-      "code": "mkd",
-      "name": "North Macedonia",
+      "code": "unk",
+      "name": "Kosovo",
       "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/mkd.svg",
-        "alt": "Flag of North Macedonia"
+        "url": "{{COUNTRIES_API_URL}}/flags/unk.svg",
+        "alt": "Flag of Kosovo"
       },
       "region": "Europe",
-      "area": 25713
+      "area": 10908
     },
     {
       "code": "mne",
@@ -32,14 +32,14 @@
       "area": 13812
     },
     {
-      "code": "unk",
-      "name": "Kosovo",
+      "code": "mkd",
+      "name": "North Macedonia",
       "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/unk.svg",
-        "alt": "Flag of Kosovo"
+        "url": "{{COUNTRIES_API_URL}}/flags/mkd.svg",
+        "alt": "Flag of North Macedonia"
       },
       "region": "Europe",
-      "area": 10908
+      "area": 25713
     }
   ]
 }

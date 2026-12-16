@@ -72,16 +72,6 @@
       "area": 2724900
     },
     {
-      "code": "ltu",
-      "name": "Lithuania",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/ltu.svg",
-        "alt": "Flag of Lithuania"
-      },
-      "region": "Europe",
-      "area": 65300
-    },
-    {
       "code": "lva",
       "name": "Latvia",
       "flag": {
@@ -92,6 +82,16 @@
       "area": 64559
     },
     {
+      "code": "ltu",
+      "name": "Lithuania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ltu.svg",
+        "alt": "Flag of Lithuania"
+      },
+      "region": "Europe",
+      "area": 65300
+    },
+    {
       "code": "mng",
       "name": "Mongolia",
       "flag": {
@@ -100,6 +100,16 @@
       },
       "region": "Asia",
       "area": 1564110
+    },
+    {
+      "code": "prk",
+      "name": "North Korea",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/prk.svg",
+        "alt": "Flag of North Korea"
+      },
+      "region": "Asia",
+      "area": 120538
     },
     {
       "code": "nor",
@@ -120,16 +130,6 @@
       },
       "region": "Europe",
       "area": 312679
-    },
-    {
-      "code": "prk",
-      "name": "North Korea",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/prk.svg",
-        "alt": "Flag of North Korea"
-      },
-      "region": "Asia",
-      "area": 120538
     },
     {
       "code": "ukr",

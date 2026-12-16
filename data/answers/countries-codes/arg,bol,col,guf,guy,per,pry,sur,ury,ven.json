@@ -52,16 +52,6 @@
       "area": 214969
     },
     {
-      "code": "per",
-      "name": "Peru",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/per.svg",
-        "alt": "Flag of Peru"
-      },
-      "region": "Americas",
-      "area": 1285216
-    },
-    {
       "code": "pry",
       "name": "Paraguay",
       "flag": {
@@ -70,6 +60,16 @@
       },
       "region": "Americas",
       "area": 406752
+    },
+    {
+      "code": "per",
+      "name": "Peru",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/per.svg",
+        "alt": "Flag of Peru"
+      },
+      "region": "Americas",
+      "area": 1285216
     },
     {
       "code": "sur",

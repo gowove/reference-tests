@@ -23,7 +23,9 @@ const source: SourceCountry[] = [
     currencies: { SEK: { name: 'Swedish krona' } },
   }),
   country('FIN', 'Finland', { borders: ['SWE'] }),
-  country('NOR', 'Norway', { borders: ['SWE'] }),
+  country('NOR', 'Norway', { borders: ['SWE', 'AAA'] }),
+  // Its code sorts first, its name last: lists must sort by name.
+  country('AAA', 'Zland', { borders: ['NOR'] }),
   country('ATA', 'Antarctica', { region: 'Antarctic', subregion: '' }),
 ];
 
@@ -33,7 +35,7 @@ test('lists every country, sorted by name', () => {
   const body = answers.get('/countries')?.body as { name: string }[];
   assert.deepEqual(
     body.map((c) => c.name),
-    ['Antarctica', 'Finland', 'Norway', 'Sweden'],
+    ['Antarctica', 'Finland', 'Norway', 'Sweden', 'Zland'],
   );
 });
 
@@ -73,6 +75,16 @@ test('answers the neighbours list under its sorted codes', () => {
   assert.deepEqual(
     body.map((c) => c.name),
     ['Finland', 'Norway'],
+  );
+});
+
+test('sorts a neighbours list by name, not by code', () => {
+  const body = answers.get(`/countries?codes=${codesKey(['aaa', 'swe'])}`)?.body as {
+    name: string;
+  }[];
+  assert.deepEqual(
+    body.map((c) => c.name),
+    ['Sweden', 'Zland'],
   );
 });
 

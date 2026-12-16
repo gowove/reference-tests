@@ -22,16 +22,6 @@
       "area": 30528
     },
     {
-      "code": "che",
-      "name": "Switzerland",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/che.svg",
-        "alt": "Flag of Switzerland"
-      },
-      "region": "Europe",
-      "area": 41284
-    },
-    {
       "code": "deu",
       "name": "Germany",
       "flag": {
@@ -40,16 +30,6 @@
       },
       "region": "Europe",
       "area": 357114
-    },
-    {
-      "code": "esp",
-      "name": "Spain",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/esp.svg",
-        "alt": "Flag of Spain"
-      },
-      "region": "Europe",
-      "area": 505992
     },
     {
       "code": "ita",
@@ -80,6 +60,26 @@
       },
       "region": "Europe",
       "area": 2.02
+    },
+    {
+      "code": "esp",
+      "name": "Spain",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/esp.svg",
+        "alt": "Flag of Spain"
+      },
+      "region": "Europe",
+      "area": 505992
+    },
+    {
+      "code": "che",
+      "name": "Switzerland",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/che.svg",
+        "alt": "Flag of Switzerland"
+      },
+      "region": "Europe",
+      "area": 41284
     }
   ]
 }

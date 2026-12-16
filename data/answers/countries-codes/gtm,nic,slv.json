@@ -2,6 +2,16 @@
   "status": 200,
   "body": [
     {
+      "code": "slv",
+      "name": "El Salvador",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/slv.svg",
+        "alt": "Flag of El Salvador"
+      },
+      "region": "Americas",
+      "area": 21041
+    },
+    {
       "code": "gtm",
       "name": "Guatemala",
       "flag": {
@@ -20,16 +30,6 @@
       },
       "region": "Americas",
       "area": 130373
-    },
-    {
-      "code": "slv",
-      "name": "El Salvador",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/slv.svg",
-        "alt": "Flag of El Salvador"
-      },
-      "region": "Americas",
-      "area": 21041
     }
   ]
 }

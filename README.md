@@ -13,6 +13,27 @@ Both apps run a pinned, tagged release of this repository through a reusable wor
 
 The design behind it is in [`gowove/framework-design`](https://github.com/gowove/framework-design): decisions [0008](https://github.com/gowove/framework-design/blob/main/decisions/0008-test-projects.md), [0026](https://github.com/gowove/framework-design/blob/main/decisions/0026-shared-test-repository.md), [0045](https://github.com/gowove/framework-design/blob/main/decisions/0045-shared-suite-tags-markup-and-pinning.md) and [0049](https://github.com/gowove/framework-design/blob/main/decisions/0049-countries-data-and-api.md). Decisions for this repository go through an RFC there ([decision 0047](https://github.com/gowove/framework-design/blob/main/decisions/0047-decisions-for-code-repositories.md)).
 
+## Running the suite against an app
+
+Each reference app sets itself up and builds itself in its own workflow, then runs the suite with this repository's composite action, pinned to a release ([decision 0050](https://github.com/gowove/framework-design/blob/main/decisions/0050-run-suite-action.md)):
+
+```yaml
+- uses: gowove/reference-tests/.github/actions/run-suite@v0.1.0
+  with:
+    start-command: node .output/server/index.mjs
+    app-url: http://localhost:3000
+    phase: 1
+    browsers: chromium
+```
+
+The action starts the countries API and the app, with `COUNTRIES_API_URL` set, waits for both, and runs every test tagged `@phase1` up to the given phase. Without `phase`, it runs the whole suite. `browsers` takes `chromium`, `firefox` and `webkit`, separated by spaces.
+
+To run the suite locally, start the countries API and your app, then:
+
+```sh
+REFERENCE_APP_URL=http://localhost:3000 PHASE=1 pnpm test --project=chromium
+```
+
 ## The countries API
 
 The reference apps get their data from the countries API, served from the pre-built files in [`data/`](data/):
