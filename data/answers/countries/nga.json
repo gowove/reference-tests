@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "nga",
+    "name": "Nigeria",
+    "officialName": "Federal Republic of Nigeria",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/nga.svg",
+      "alt": "Flag of Nigeria"
+    },
+    "capital": [
+      "Abuja"
+    ],
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "area": 923768,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "NGN",
+        "name": "Nigerian naira"
+      }
+    ],
+    "borders": [
+      "ben",
+      "cmr",
+      "ner",
+      "tcd"
+    ]
+  }
+}

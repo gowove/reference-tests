@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "svn",
+    "name": "Slovenia",
+    "officialName": "Republic of Slovenia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/svn.svg",
+      "alt": "Flag of Slovenia"
+    },
+    "capital": [
+      "Ljubljana"
+    ],
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "area": 20273,
+    "languages": [
+      "Slovene"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "aut",
+      "hrv",
+      "hun",
+      "ita"
+    ]
+  }
+}

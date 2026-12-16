@@ -1,0 +1,36 @@
+{
+  "status": 200,
+  "body": {
+    "code": "cog",
+    "name": "Congo",
+    "officialName": "Republic of the Congo",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/cog.svg",
+      "alt": "Flag of Congo"
+    },
+    "capital": [
+      "Brazzaville"
+    ],
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "area": 342000,
+    "languages": [
+      "French",
+      "Kikongo",
+      "Lingala"
+    ],
+    "currencies": [
+      {
+        "code": "XAF",
+        "name": "Central African CFA franc"
+      }
+    ],
+    "borders": [
+      "ago",
+      "caf",
+      "cmr",
+      "cod",
+      "gab"
+    ]
+  }
+}

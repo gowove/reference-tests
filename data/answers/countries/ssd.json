@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": {
+    "code": "ssd",
+    "name": "South Sudan",
+    "officialName": "Republic of South Sudan",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/ssd.svg",
+      "alt": "Flag of South Sudan"
+    },
+    "capital": [
+      "Juba"
+    ],
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "area": 619745,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "SSP",
+        "name": "South Sudanese pound"
+      }
+    ],
+    "borders": [
+      "caf",
+      "cod",
+      "eth",
+      "ken",
+      "sdn",
+      "uga"
+    ]
+  }
+}

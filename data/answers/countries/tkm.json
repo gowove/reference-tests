@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "tkm",
+    "name": "Turkmenistan",
+    "officialName": "Turkmenistan",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/tkm.svg",
+      "alt": "Flag of Turkmenistan"
+    },
+    "capital": [
+      "Ashgabat"
+    ],
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "area": 488100,
+    "languages": [
+      "Russian",
+      "Turkmen"
+    ],
+    "currencies": [
+      {
+        "code": "TMT",
+        "name": "Turkmenistan manat"
+      }
+    ],
+    "borders": [
+      "afg",
+      "irn",
+      "kaz",
+      "uzb"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "irq",
+      "name": "Iraq",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/irq.svg",
+        "alt": "Flag of Iraq"
+      },
+      "region": "Asia",
+      "area": 438317
+    },
+    {
+      "code": "sau",
+      "name": "Saudi Arabia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sau.svg",
+        "alt": "Flag of Saudi Arabia"
+      },
+      "region": "Asia",
+      "area": 2149690
+    }
+  ]
+}

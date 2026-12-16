@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "esp",
+      "name": "Spain",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/esp.svg",
+        "alt": "Flag of Spain"
+      },
+      "region": "Europe",
+      "area": 505992
+    }
+  ]
+}

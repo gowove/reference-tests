@@ -1,0 +1,55 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "ago",
+      "name": "Angola",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ago.svg",
+        "alt": "Flag of Angola"
+      },
+      "region": "Africa",
+      "area": 1246700
+    },
+    {
+      "code": "caf",
+      "name": "Central African Republic",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/caf.svg",
+        "alt": "Flag of Central African Republic"
+      },
+      "region": "Africa",
+      "area": 622984
+    },
+    {
+      "code": "cmr",
+      "name": "Cameroon",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cmr.svg",
+        "alt": "Flag of Cameroon"
+      },
+      "region": "Africa",
+      "area": 475442
+    },
+    {
+      "code": "cod",
+      "name": "DR Congo",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cod.svg",
+        "alt": "Flag of DR Congo"
+      },
+      "region": "Africa",
+      "area": 2344858
+    },
+    {
+      "code": "gab",
+      "name": "Gabon",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gab.svg",
+        "alt": "Flag of Gabon"
+      },
+      "region": "Africa",
+      "area": 267668
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "isr",
+      "name": "Israel",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/isr.svg",
+        "alt": "Flag of Israel"
+      },
+      "region": "Asia",
+      "area": 20770
+    },
+    {
+      "code": "syr",
+      "name": "Syria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/syr.svg",
+        "alt": "Flag of Syria"
+      },
+      "region": "Asia",
+      "area": 185180
+    }
+  ]
+}

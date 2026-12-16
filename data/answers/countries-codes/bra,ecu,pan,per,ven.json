@@ -1,0 +1,55 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "bra",
+      "name": "Brazil",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bra.svg",
+        "alt": "Flag of Brazil"
+      },
+      "region": "Americas",
+      "area": 8515767
+    },
+    {
+      "code": "ecu",
+      "name": "Ecuador",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ecu.svg",
+        "alt": "Flag of Ecuador"
+      },
+      "region": "Americas",
+      "area": 276841
+    },
+    {
+      "code": "pan",
+      "name": "Panama",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/pan.svg",
+        "alt": "Flag of Panama"
+      },
+      "region": "Americas",
+      "area": 75417
+    },
+    {
+      "code": "per",
+      "name": "Peru",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/per.svg",
+        "alt": "Flag of Peru"
+      },
+      "region": "Americas",
+      "area": 1285216
+    },
+    {
+      "code": "ven",
+      "name": "Venezuela",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ven.svg",
+        "alt": "Flag of Venezuela"
+      },
+      "region": "Americas",
+      "area": 916445
+    }
+  ]
+}

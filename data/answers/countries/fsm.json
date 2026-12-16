@@ -1,0 +1,23 @@
+{
+  "status": 200,
+  "body": {
+    "code": "fsm",
+    "name": "Micronesia",
+    "officialName": "Federated States of Micronesia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/fsm.svg",
+      "alt": "Flag of Micronesia"
+    },
+    "capital": [
+      "Palikir"
+    ],
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "area": 702,
+    "languages": [
+      "English"
+    ],
+    "currencies": [],
+    "borders": []
+  }
+}

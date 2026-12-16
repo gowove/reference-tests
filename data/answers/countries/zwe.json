@@ -1,0 +1,79 @@
+{
+  "status": 200,
+  "body": {
+    "code": "zwe",
+    "name": "Zimbabwe",
+    "officialName": "Republic of Zimbabwe",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/zwe.svg",
+      "alt": "Flag of Zimbabwe"
+    },
+    "capital": [
+      "Harare"
+    ],
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "area": 390757,
+    "languages": [
+      "Chewa",
+      "Chibarwe",
+      "English",
+      "Kalanga",
+      "Khoisan",
+      "Ndau",
+      "Northern Ndebele",
+      "Shona",
+      "Sotho",
+      "Tonga",
+      "Tsonga",
+      "Tswana",
+      "Venda",
+      "Xhosa",
+      "Zimbabwean Sign Language"
+    ],
+    "currencies": [
+      {
+        "code": "BWP",
+        "name": "Botswana pula"
+      },
+      {
+        "code": "CNY",
+        "name": "Chinese yuan"
+      },
+      {
+        "code": "EUR",
+        "name": "Euro"
+      },
+      {
+        "code": "GBP",
+        "name": "British pound"
+      },
+      {
+        "code": "INR",
+        "name": "Indian rupee"
+      },
+      {
+        "code": "JPY",
+        "name": "Japanese yen"
+      },
+      {
+        "code": "USD",
+        "name": "United States dollar"
+      },
+      {
+        "code": "ZAR",
+        "name": "South African rand"
+      },
+      {
+        "code": "ZWG",
+        "name": "Zimbabwe Gold"
+      }
+    ],
+    "borders": [
+      "bwa",
+      "moz",
+      "zaf",
+      "zmb"
+    ]
+  }
+}

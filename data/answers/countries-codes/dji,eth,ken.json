@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "dji",
+      "name": "Djibouti",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/dji.svg",
+        "alt": "Flag of Djibouti"
+      },
+      "region": "Africa",
+      "area": 23200
+    },
+    {
+      "code": "eth",
+      "name": "Ethiopia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/eth.svg",
+        "alt": "Flag of Ethiopia"
+      },
+      "region": "Africa",
+      "area": 1104300
+    },
+    {
+      "code": "ken",
+      "name": "Kenya",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ken.svg",
+        "alt": "Flag of Kenya"
+      },
+      "region": "Africa",
+      "area": 580367
+    }
+  ]
+}

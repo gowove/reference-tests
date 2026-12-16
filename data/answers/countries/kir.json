@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "kir",
+    "name": "Kiribati",
+    "officialName": "Independent and Sovereign Republic of Kiribati",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/kir.svg",
+      "alt": "Flag of Kiribati"
+    },
+    "capital": [
+      "South Tarawa"
+    ],
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "area": 811,
+    "languages": [
+      "English",
+      "Gilbertese"
+    ],
+    "currencies": [
+      {
+        "code": "AUD",
+        "name": "Australian dollar"
+      },
+      {
+        "code": "KID",
+        "name": "Kiribati dollar"
+      }
+    ],
+    "borders": []
+  }
+}

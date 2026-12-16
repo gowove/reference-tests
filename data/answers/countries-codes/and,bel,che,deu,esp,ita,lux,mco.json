@@ -1,0 +1,85 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "and",
+      "name": "Andorra",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/and.svg",
+        "alt": "Flag of Andorra"
+      },
+      "region": "Europe",
+      "area": 468
+    },
+    {
+      "code": "bel",
+      "name": "Belgium",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bel.svg",
+        "alt": "Flag of Belgium"
+      },
+      "region": "Europe",
+      "area": 30528
+    },
+    {
+      "code": "che",
+      "name": "Switzerland",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/che.svg",
+        "alt": "Flag of Switzerland"
+      },
+      "region": "Europe",
+      "area": 41284
+    },
+    {
+      "code": "deu",
+      "name": "Germany",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/deu.svg",
+        "alt": "Flag of Germany"
+      },
+      "region": "Europe",
+      "area": 357114
+    },
+    {
+      "code": "esp",
+      "name": "Spain",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/esp.svg",
+        "alt": "Flag of Spain"
+      },
+      "region": "Europe",
+      "area": 505992
+    },
+    {
+      "code": "ita",
+      "name": "Italy",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ita.svg",
+        "alt": "Flag of Italy"
+      },
+      "region": "Europe",
+      "area": 301336
+    },
+    {
+      "code": "lux",
+      "name": "Luxembourg",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lux.svg",
+        "alt": "Flag of Luxembourg"
+      },
+      "region": "Europe",
+      "area": 2586
+    },
+    {
+      "code": "mco",
+      "name": "Monaco",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mco.svg",
+        "alt": "Flag of Monaco"
+      },
+      "region": "Europe",
+      "area": 2.02
+    }
+  ]
+}

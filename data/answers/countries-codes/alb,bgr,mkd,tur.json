@@ -1,0 +1,45 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "alb",
+      "name": "Albania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/alb.svg",
+        "alt": "Flag of Albania"
+      },
+      "region": "Europe",
+      "area": 28748
+    },
+    {
+      "code": "bgr",
+      "name": "Bulgaria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bgr.svg",
+        "alt": "Flag of Bulgaria"
+      },
+      "region": "Europe",
+      "area": 110879
+    },
+    {
+      "code": "mkd",
+      "name": "North Macedonia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mkd.svg",
+        "alt": "Flag of North Macedonia"
+      },
+      "region": "Europe",
+      "area": 25713
+    },
+    {
+      "code": "tur",
+      "name": "Türkiye",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tur.svg",
+        "alt": "Flag of Türkiye"
+      },
+      "region": "Asia",
+      "area": 783562
+    }
+  ]
+}

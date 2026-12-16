@@ -1,0 +1,47 @@
+{
+  "status": 200,
+  "body": {
+    "code": "zaf",
+    "name": "South Africa",
+    "officialName": "Republic of South Africa",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/zaf.svg",
+      "alt": "Flag of South Africa"
+    },
+    "capital": [
+      "Pretoria",
+      "Bloemfontein",
+      "Cape Town"
+    ],
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "area": 1221037,
+    "languages": [
+      "Afrikaans",
+      "English",
+      "Northern Sotho",
+      "Southern Ndebele",
+      "Southern Sotho",
+      "Swazi",
+      "Tsonga",
+      "Tswana",
+      "Venda",
+      "Xhosa",
+      "Zulu"
+    ],
+    "currencies": [
+      {
+        "code": "ZAR",
+        "name": "South African rand"
+      }
+    ],
+    "borders": [
+      "bwa",
+      "lso",
+      "moz",
+      "nam",
+      "swz",
+      "zwe"
+    ]
+  }
+}

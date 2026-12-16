@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": {
+    "code": "blr",
+    "name": "Belarus",
+    "officialName": "Republic of Belarus",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/blr.svg",
+      "alt": "Flag of Belarus"
+    },
+    "capital": [
+      "Minsk"
+    ],
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "area": 207600,
+    "languages": [
+      "Belarusian",
+      "Russian"
+    ],
+    "currencies": [
+      {
+        "code": "BYN",
+        "name": "Belarusian ruble"
+      }
+    ],
+    "borders": [
+      "ltu",
+      "lva",
+      "pol",
+      "rus",
+      "ukr"
+    ]
+  }
+}

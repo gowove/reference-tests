@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "body": {
+    "code": "gha",
+    "name": "Ghana",
+    "officialName": "Republic of Ghana",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/gha.svg",
+      "alt": "Flag of Ghana"
+    },
+    "capital": [
+      "Accra"
+    ],
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "area": 238533,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "GHS",
+        "name": "Ghanaian cedi"
+      }
+    ],
+    "borders": [
+      "bfa",
+      "civ",
+      "tgo"
+    ]
+  }
+}

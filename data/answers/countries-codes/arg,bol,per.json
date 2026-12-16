@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "arg",
+      "name": "Argentina",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/arg.svg",
+        "alt": "Flag of Argentina"
+      },
+      "region": "Americas",
+      "area": 2780400
+    },
+    {
+      "code": "bol",
+      "name": "Bolivia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bol.svg",
+        "alt": "Flag of Bolivia"
+      },
+      "region": "Americas",
+      "area": 1098581
+    },
+    {
+      "code": "per",
+      "name": "Peru",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/per.svg",
+        "alt": "Flag of Peru"
+      },
+      "region": "Americas",
+      "area": 1285216
+    }
+  ]
+}

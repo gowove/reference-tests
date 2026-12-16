@@ -1,0 +1,36 @@
+{
+  "status": 200,
+  "body": {
+    "code": "irn",
+    "name": "Iran",
+    "officialName": "Islamic Republic of Iran",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/irn.svg",
+      "alt": "Flag of Iran"
+    },
+    "capital": [
+      "Tehran"
+    ],
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "area": 1648195,
+    "languages": [
+      "Persian (Farsi)"
+    ],
+    "currencies": [
+      {
+        "code": "IRR",
+        "name": "Iranian rial"
+      }
+    ],
+    "borders": [
+      "afg",
+      "arm",
+      "aze",
+      "irq",
+      "pak",
+      "tkm",
+      "tur"
+    ]
+  }
+}

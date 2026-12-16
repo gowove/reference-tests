@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "cze",
+    "name": "Czechia",
+    "officialName": "Czech Republic",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/cze.svg",
+      "alt": "Flag of Czechia"
+    },
+    "capital": [
+      "Prague"
+    ],
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "area": 78865,
+    "languages": [
+      "Czech",
+      "Slovak"
+    ],
+    "currencies": [
+      {
+        "code": "CZK",
+        "name": "Czech koruna"
+      }
+    ],
+    "borders": [
+      "aut",
+      "deu",
+      "pol",
+      "svk"
+    ]
+  }
+}

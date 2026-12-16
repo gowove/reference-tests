@@ -1,0 +1,45 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "ago",
+      "name": "Angola",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ago.svg",
+        "alt": "Flag of Angola"
+      },
+      "region": "Africa",
+      "area": 1246700
+    },
+    {
+      "code": "bwa",
+      "name": "Botswana",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bwa.svg",
+        "alt": "Flag of Botswana"
+      },
+      "region": "Africa",
+      "area": 582000
+    },
+    {
+      "code": "zaf",
+      "name": "South Africa",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/zaf.svg",
+        "alt": "Flag of South Africa"
+      },
+      "region": "Africa",
+      "area": 1221037
+    },
+    {
+      "code": "zmb",
+      "name": "Zambia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/zmb.svg",
+        "alt": "Flag of Zambia"
+      },
+      "region": "Africa",
+      "area": 752612
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "nor",
+    "name": "Norway",
+    "officialName": "Kingdom of Norway",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/nor.svg",
+      "alt": "Flag of Norway"
+    },
+    "capital": [
+      "Oslo"
+    ],
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "area": 323802,
+    "languages": [
+      "Norwegian Bokmål",
+      "Norwegian Nynorsk",
+      "Sami"
+    ],
+    "currencies": [
+      {
+        "code": "NOK",
+        "name": "Norwegian krone"
+      }
+    ],
+    "borders": [
+      "fin",
+      "rus",
+      "swe"
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "mwi",
+      "name": "Malawi",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mwi.svg",
+        "alt": "Flag of Malawi"
+      },
+      "region": "Africa",
+      "area": 118484
+    },
+    {
+      "code": "swz",
+      "name": "Eswatini",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/swz.svg",
+        "alt": "Flag of Eswatini"
+      },
+      "region": "Africa",
+      "area": 17364
+    },
+    {
+      "code": "tza",
+      "name": "Tanzania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tza.svg",
+        "alt": "Flag of Tanzania"
+      },
+      "region": "Africa",
+      "area": 945087
+    },
+    {
+      "code": "zaf",
+      "name": "South Africa",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/zaf.svg",
+        "alt": "Flag of South Africa"
+      },
+      "region": "Africa",
+      "area": 1221037
+    },
+    {
+      "code": "zmb",
+      "name": "Zambia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/zmb.svg",
+        "alt": "Flag of Zambia"
+      },
+      "region": "Africa",
+      "area": 752612
+    },
+    {
+      "code": "zwe",
+      "name": "Zimbabwe",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/zwe.svg",
+        "alt": "Flag of Zimbabwe"
+      },
+      "region": "Africa",
+      "area": 390757
+    }
+  ]
+}

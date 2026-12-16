@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "mtq",
+    "name": "Martinique",
+    "officialName": "Martinique",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/mtq.svg",
+      "alt": "Flag of Martinique"
+    },
+    "capital": [
+      "Fort-de-France"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 1128,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": []
+  }
+}

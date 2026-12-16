@@ -1,0 +1,95 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "aut",
+      "name": "Austria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/aut.svg",
+        "alt": "Flag of Austria"
+      },
+      "region": "Europe",
+      "area": 83871
+    },
+    {
+      "code": "bel",
+      "name": "Belgium",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bel.svg",
+        "alt": "Flag of Belgium"
+      },
+      "region": "Europe",
+      "area": 30528
+    },
+    {
+      "code": "che",
+      "name": "Switzerland",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/che.svg",
+        "alt": "Flag of Switzerland"
+      },
+      "region": "Europe",
+      "area": 41284
+    },
+    {
+      "code": "cze",
+      "name": "Czechia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cze.svg",
+        "alt": "Flag of Czechia"
+      },
+      "region": "Europe",
+      "area": 78865
+    },
+    {
+      "code": "dnk",
+      "name": "Denmark",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/dnk.svg",
+        "alt": "Flag of Denmark"
+      },
+      "region": "Europe",
+      "area": 43094
+    },
+    {
+      "code": "fra",
+      "name": "France",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/fra.svg",
+        "alt": "Flag of France"
+      },
+      "region": "Europe",
+      "area": 551695
+    },
+    {
+      "code": "lux",
+      "name": "Luxembourg",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lux.svg",
+        "alt": "Flag of Luxembourg"
+      },
+      "region": "Europe",
+      "area": 2586
+    },
+    {
+      "code": "nld",
+      "name": "Netherlands",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/nld.svg",
+        "alt": "Flag of Netherlands"
+      },
+      "region": "Europe",
+      "area": 41850
+    },
+    {
+      "code": "pol",
+      "name": "Poland",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/pol.svg",
+        "alt": "Flag of Poland"
+      },
+      "region": "Europe",
+      "area": 312679
+    }
+  ]
+}

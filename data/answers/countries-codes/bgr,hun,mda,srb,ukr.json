@@ -1,0 +1,55 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "bgr",
+      "name": "Bulgaria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bgr.svg",
+        "alt": "Flag of Bulgaria"
+      },
+      "region": "Europe",
+      "area": 110879
+    },
+    {
+      "code": "hun",
+      "name": "Hungary",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/hun.svg",
+        "alt": "Flag of Hungary"
+      },
+      "region": "Europe",
+      "area": 93028
+    },
+    {
+      "code": "mda",
+      "name": "Moldova",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mda.svg",
+        "alt": "Flag of Moldova"
+      },
+      "region": "Europe",
+      "area": 33846
+    },
+    {
+      "code": "srb",
+      "name": "Serbia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/srb.svg",
+        "alt": "Flag of Serbia"
+      },
+      "region": "Europe",
+      "area": 88361
+    },
+    {
+      "code": "ukr",
+      "name": "Ukraine",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ukr.svg",
+        "alt": "Flag of Ukraine"
+      },
+      "region": "Europe",
+      "area": 603500
+    }
+  ]
+}

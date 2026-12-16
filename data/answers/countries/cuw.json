@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "code": "cuw",
+    "name": "Curaçao",
+    "officialName": "Country of Curaçao",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/cuw.svg",
+      "alt": "Flag of Curaçao"
+    },
+    "capital": [
+      "Willemstad"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 444,
+    "languages": [
+      "Dutch",
+      "English",
+      "Papiamento"
+    ],
+    "currencies": [
+      {
+        "code": "XCG",
+        "name": "Caribbean guilder"
+      }
+    ],
+    "borders": []
+  }
+}

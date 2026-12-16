@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "arm",
+    "name": "Armenia",
+    "officialName": "Republic of Armenia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/arm.svg",
+      "alt": "Flag of Armenia"
+    },
+    "capital": [
+      "Yerevan"
+    ],
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "area": 29743,
+    "languages": [
+      "Armenian"
+    ],
+    "currencies": [
+      {
+        "code": "AMD",
+        "name": "Armenian dram"
+      }
+    ],
+    "borders": [
+      "aze",
+      "geo",
+      "irn",
+      "tur"
+    ]
+  }
+}

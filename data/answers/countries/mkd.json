@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "mkd",
+    "name": "North Macedonia",
+    "officialName": "Republic of North Macedonia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/mkd.svg",
+      "alt": "Flag of North Macedonia"
+    },
+    "capital": [
+      "Skopje"
+    ],
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "area": 25713,
+    "languages": [
+      "Macedonian"
+    ],
+    "currencies": [
+      {
+        "code": "MKD",
+        "name": "denar"
+      }
+    ],
+    "borders": [
+      "alb",
+      "bgr",
+      "grc",
+      "srb",
+      "unk"
+    ]
+  }
+}

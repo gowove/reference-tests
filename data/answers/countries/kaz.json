@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": {
+    "code": "kaz",
+    "name": "Kazakhstan",
+    "officialName": "Republic of Kazakhstan",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/kaz.svg",
+      "alt": "Flag of Kazakhstan"
+    },
+    "capital": [
+      "Astana"
+    ],
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "area": 2724900,
+    "languages": [
+      "Kazakh",
+      "Russian"
+    ],
+    "currencies": [
+      {
+        "code": "KZT",
+        "name": "Kazakhstani tenge"
+      }
+    ],
+    "borders": [
+      "chn",
+      "kgz",
+      "rus",
+      "tkm",
+      "uzb"
+    ]
+  }
+}

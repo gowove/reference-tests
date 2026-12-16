@@ -1,0 +1,45 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "bfa",
+      "name": "Burkina Faso",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bfa.svg",
+        "alt": "Flag of Burkina Faso"
+      },
+      "region": "Africa",
+      "area": 272967
+    },
+    {
+      "code": "ner",
+      "name": "Niger",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ner.svg",
+        "alt": "Flag of Niger"
+      },
+      "region": "Africa",
+      "area": 1267000
+    },
+    {
+      "code": "nga",
+      "name": "Nigeria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/nga.svg",
+        "alt": "Flag of Nigeria"
+      },
+      "region": "Africa",
+      "area": 923768
+    },
+    {
+      "code": "tgo",
+      "name": "Togo",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tgo.svg",
+        "alt": "Flag of Togo"
+      },
+      "region": "Africa",
+      "area": 56785
+    }
+  ]
+}

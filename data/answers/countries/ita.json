@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": {
+    "code": "ita",
+    "name": "Italy",
+    "officialName": "Italian Republic",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/ita.svg",
+      "alt": "Flag of Italy"
+    },
+    "capital": [
+      "Rome"
+    ],
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "area": 301336,
+    "languages": [
+      "Italian"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "aut",
+      "che",
+      "fra",
+      "smr",
+      "svn",
+      "vat"
+    ]
+  }
+}

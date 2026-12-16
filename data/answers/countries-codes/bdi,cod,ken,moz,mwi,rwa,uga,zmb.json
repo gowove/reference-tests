@@ -1,0 +1,85 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "bdi",
+      "name": "Burundi",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bdi.svg",
+        "alt": "Flag of Burundi"
+      },
+      "region": "Africa",
+      "area": 27834
+    },
+    {
+      "code": "cod",
+      "name": "DR Congo",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cod.svg",
+        "alt": "Flag of DR Congo"
+      },
+      "region": "Africa",
+      "area": 2344858
+    },
+    {
+      "code": "ken",
+      "name": "Kenya",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ken.svg",
+        "alt": "Flag of Kenya"
+      },
+      "region": "Africa",
+      "area": 580367
+    },
+    {
+      "code": "moz",
+      "name": "Mozambique",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/moz.svg",
+        "alt": "Flag of Mozambique"
+      },
+      "region": "Africa",
+      "area": 801590
+    },
+    {
+      "code": "mwi",
+      "name": "Malawi",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mwi.svg",
+        "alt": "Flag of Malawi"
+      },
+      "region": "Africa",
+      "area": 118484
+    },
+    {
+      "code": "rwa",
+      "name": "Rwanda",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/rwa.svg",
+        "alt": "Flag of Rwanda"
+      },
+      "region": "Africa",
+      "area": 26338
+    },
+    {
+      "code": "uga",
+      "name": "Uganda",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/uga.svg",
+        "alt": "Flag of Uganda"
+      },
+      "region": "Africa",
+      "area": 241550
+    },
+    {
+      "code": "zmb",
+      "name": "Zambia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/zmb.svg",
+        "alt": "Flag of Zambia"
+      },
+      "region": "Africa",
+      "area": 752612
+    }
+  ]
+}

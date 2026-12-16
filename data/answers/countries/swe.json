@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "swe",
+    "name": "Sweden",
+    "officialName": "Kingdom of Sweden",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/swe.svg",
+      "alt": "Flag of Sweden"
+    },
+    "capital": [
+      "Stockholm"
+    ],
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "area": 450295,
+    "languages": [
+      "Swedish"
+    ],
+    "currencies": [
+      {
+        "code": "SEK",
+        "name": "Swedish krona"
+      }
+    ],
+    "borders": [
+      "fin",
+      "nor"
+    ]
+  }
+}

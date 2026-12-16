@@ -1,0 +1,65 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "caf",
+      "name": "Central African Republic",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/caf.svg",
+        "alt": "Flag of Central African Republic"
+      },
+      "region": "Africa",
+      "area": 622984
+    },
+    {
+      "code": "cog",
+      "name": "Congo",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cog.svg",
+        "alt": "Flag of Congo"
+      },
+      "region": "Africa",
+      "area": 342000
+    },
+    {
+      "code": "gab",
+      "name": "Gabon",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gab.svg",
+        "alt": "Flag of Gabon"
+      },
+      "region": "Africa",
+      "area": 267668
+    },
+    {
+      "code": "gnq",
+      "name": "Equatorial Guinea",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gnq.svg",
+        "alt": "Flag of Equatorial Guinea"
+      },
+      "region": "Africa",
+      "area": 28051
+    },
+    {
+      "code": "nga",
+      "name": "Nigeria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/nga.svg",
+        "alt": "Flag of Nigeria"
+      },
+      "region": "Africa",
+      "area": 923768
+    },
+    {
+      "code": "tcd",
+      "name": "Chad",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tcd.svg",
+        "alt": "Flag of Chad"
+      },
+      "region": "Africa",
+      "area": 1284000
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "col",
+    "name": "Colombia",
+    "officialName": "Republic of Colombia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/col.svg",
+      "alt": "Flag of Colombia"
+    },
+    "capital": [
+      "Bogotá"
+    ],
+    "region": "Americas",
+    "subregion": "South America",
+    "area": 1141748,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "COP",
+        "name": "Colombian peso"
+      }
+    ],
+    "borders": [
+      "bra",
+      "ecu",
+      "pan",
+      "per",
+      "ven"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "body": {
+    "code": "che",
+    "name": "Switzerland",
+    "officialName": "Swiss Confederation",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/che.svg",
+      "alt": "Flag of Switzerland"
+    },
+    "capital": [
+      "Bern"
+    ],
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "area": 41284,
+    "languages": [
+      "French",
+      "Italian",
+      "Romansh",
+      "Swiss German"
+    ],
+    "currencies": [
+      {
+        "code": "CHF",
+        "name": "Swiss franc"
+      }
+    ],
+    "borders": [
+      "aut",
+      "deu",
+      "fra",
+      "ita",
+      "lie"
+    ]
+  }
+}

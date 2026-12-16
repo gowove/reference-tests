@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": {
+    "code": "arg",
+    "name": "Argentina",
+    "officialName": "Argentine Republic",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/arg.svg",
+      "alt": "Flag of Argentina"
+    },
+    "capital": [
+      "Buenos Aires"
+    ],
+    "region": "Americas",
+    "subregion": "South America",
+    "area": 2780400,
+    "languages": [
+      "Guaraní",
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "ARS",
+        "name": "Argentine peso"
+      }
+    ],
+    "borders": [
+      "bol",
+      "bra",
+      "chl",
+      "pry",
+      "ury"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "lie",
+    "name": "Liechtenstein",
+    "officialName": "Principality of Liechtenstein",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/lie.svg",
+      "alt": "Flag of Liechtenstein"
+    },
+    "capital": [
+      "Vaduz"
+    ],
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "area": 160,
+    "languages": [
+      "German"
+    ],
+    "currencies": [
+      {
+        "code": "CHF",
+        "name": "Swiss franc"
+      }
+    ],
+    "borders": [
+      "aut",
+      "che"
+    ]
+  }
+}

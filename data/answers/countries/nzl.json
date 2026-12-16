@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "code": "nzl",
+    "name": "New Zealand",
+    "officialName": "New Zealand",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/nzl.svg",
+      "alt": "Flag of New Zealand"
+    },
+    "capital": [
+      "Wellington"
+    ],
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "area": 270467,
+    "languages": [
+      "English",
+      "Māori",
+      "New Zealand Sign Language"
+    ],
+    "currencies": [
+      {
+        "code": "NZD",
+        "name": "New Zealand dollar"
+      }
+    ],
+    "borders": []
+  }
+}

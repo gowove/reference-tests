@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": {
+    "code": "rwa",
+    "name": "Rwanda",
+    "officialName": "Republic of Rwanda",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/rwa.svg",
+      "alt": "Flag of Rwanda"
+    },
+    "capital": [
+      "Kigali"
+    ],
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "area": 26338,
+    "languages": [
+      "English",
+      "French",
+      "Kinyarwanda"
+    ],
+    "currencies": [
+      {
+        "code": "RWF",
+        "name": "Rwandan franc"
+      }
+    ],
+    "borders": [
+      "bdi",
+      "cod",
+      "tza",
+      "uga"
+    ]
+  }
+}

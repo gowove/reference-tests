@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "dza",
+      "name": "Algeria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/dza.svg",
+        "alt": "Flag of Algeria"
+      },
+      "region": "Africa",
+      "area": 2381741
+    },
+    {
+      "code": "mar",
+      "name": "Morocco",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mar.svg",
+        "alt": "Flag of Morocco"
+      },
+      "region": "Africa",
+      "area": 446550
+    },
+    {
+      "code": "mrt",
+      "name": "Mauritania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mrt.svg",
+        "alt": "Flag of Mauritania"
+      },
+      "region": "Africa",
+      "area": 1030700
+    }
+  ]
+}

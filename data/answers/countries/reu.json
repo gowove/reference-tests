@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "reu",
+    "name": "Réunion",
+    "officialName": "Réunion Island",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/reu.svg",
+      "alt": "Flag of Réunion"
+    },
+    "capital": [
+      "Saint-Denis"
+    ],
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "area": 2511,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": []
+  }
+}

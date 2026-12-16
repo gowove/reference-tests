@@ -1,0 +1,36 @@
+{
+  "status": 200,
+  "body": {
+    "code": "ner",
+    "name": "Niger",
+    "officialName": "Republic of Niger",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/ner.svg",
+      "alt": "Flag of Niger"
+    },
+    "capital": [
+      "Niamey"
+    ],
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "area": 1267000,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "XOF",
+        "name": "West African CFA franc"
+      }
+    ],
+    "borders": [
+      "ben",
+      "bfa",
+      "dza",
+      "lby",
+      "mli",
+      "nga",
+      "tcd"
+    ]
+  }
+}

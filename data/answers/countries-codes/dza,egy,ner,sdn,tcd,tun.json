@@ -1,0 +1,65 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "dza",
+      "name": "Algeria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/dza.svg",
+        "alt": "Flag of Algeria"
+      },
+      "region": "Africa",
+      "area": 2381741
+    },
+    {
+      "code": "egy",
+      "name": "Egypt",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/egy.svg",
+        "alt": "Flag of Egypt"
+      },
+      "region": "Africa",
+      "area": 1002450
+    },
+    {
+      "code": "ner",
+      "name": "Niger",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ner.svg",
+        "alt": "Flag of Niger"
+      },
+      "region": "Africa",
+      "area": 1267000
+    },
+    {
+      "code": "sdn",
+      "name": "Sudan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sdn.svg",
+        "alt": "Flag of Sudan"
+      },
+      "region": "Africa",
+      "area": 1886068
+    },
+    {
+      "code": "tcd",
+      "name": "Chad",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tcd.svg",
+        "alt": "Flag of Chad"
+      },
+      "region": "Africa",
+      "area": 1284000
+    },
+    {
+      "code": "tun",
+      "name": "Tunisia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tun.svg",
+        "alt": "Flag of Tunisia"
+      },
+      "region": "Africa",
+      "area": 163610
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": {
+    "code": "moz",
+    "name": "Mozambique",
+    "officialName": "Republic of Mozambique",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/moz.svg",
+      "alt": "Flag of Mozambique"
+    },
+    "capital": [
+      "Maputo"
+    ],
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "area": 801590,
+    "languages": [
+      "Portuguese"
+    ],
+    "currencies": [
+      {
+        "code": "MZN",
+        "name": "Mozambican metical"
+      }
+    ],
+    "borders": [
+      "mwi",
+      "swz",
+      "tza",
+      "zaf",
+      "zmb",
+      "zwe"
+    ]
+  }
+}

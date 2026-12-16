@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "body": {
+    "code": "shn",
+    "name": "Saint Helena, Ascension and Tristan da Cunha",
+    "officialName": "Saint Helena, Ascension and Tristan da Cunha",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/shn.svg",
+      "alt": "Flag of Saint Helena, Ascension and Tristan da Cunha"
+    },
+    "capital": [
+      "Jamestown"
+    ],
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "area": 394,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "GBP",
+        "name": "Pound sterling"
+      },
+      {
+        "code": "SHP",
+        "name": "Saint Helena pound"
+      }
+    ],
+    "borders": []
+  }
+}

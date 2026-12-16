@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "unk",
+    "name": "Kosovo",
+    "officialName": "Republic of Kosovo",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/unk.svg",
+      "alt": "Flag of Kosovo"
+    },
+    "capital": [
+      "Pristina"
+    ],
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "area": 10908,
+    "languages": [
+      "Albanian",
+      "Serbian"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "alb",
+      "mkd",
+      "mne",
+      "srb"
+    ]
+  }
+}

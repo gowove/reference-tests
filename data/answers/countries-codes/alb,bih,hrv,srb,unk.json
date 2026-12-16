@@ -1,0 +1,55 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "alb",
+      "name": "Albania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/alb.svg",
+        "alt": "Flag of Albania"
+      },
+      "region": "Europe",
+      "area": 28748
+    },
+    {
+      "code": "bih",
+      "name": "Bosnia and Herzegovina",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bih.svg",
+        "alt": "Flag of Bosnia and Herzegovina"
+      },
+      "region": "Europe",
+      "area": 51209
+    },
+    {
+      "code": "hrv",
+      "name": "Croatia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/hrv.svg",
+        "alt": "Flag of Croatia"
+      },
+      "region": "Europe",
+      "area": 56594
+    },
+    {
+      "code": "srb",
+      "name": "Serbia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/srb.svg",
+        "alt": "Flag of Serbia"
+      },
+      "region": "Europe",
+      "area": 88361
+    },
+    {
+      "code": "unk",
+      "name": "Kosovo",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/unk.svg",
+        "alt": "Flag of Kosovo"
+      },
+      "region": "Europe",
+      "area": 10908
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "jpn",
+    "name": "Japan",
+    "officialName": "Japan",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/jpn.svg",
+      "alt": "Flag of Japan"
+    },
+    "capital": [
+      "Tokyo"
+    ],
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "area": 377930,
+    "languages": [
+      "Japanese"
+    ],
+    "currencies": [
+      {
+        "code": "JPY",
+        "name": "Japanese yen"
+      }
+    ],
+    "borders": []
+  }
+}

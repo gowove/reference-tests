@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "twn",
+    "name": "Taiwan",
+    "officialName": "Republic of China (Taiwan)",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/twn.svg",
+      "alt": "Flag of Taiwan"
+    },
+    "capital": [
+      "Taipei"
+    ],
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "area": 36193,
+    "languages": [
+      "Chinese"
+    ],
+    "currencies": [
+      {
+        "code": "TWD",
+        "name": "New Taiwan dollar"
+      }
+    ],
+    "borders": []
+  }
+}

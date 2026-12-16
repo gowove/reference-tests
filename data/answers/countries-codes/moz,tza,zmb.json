@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "moz",
+      "name": "Mozambique",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/moz.svg",
+        "alt": "Flag of Mozambique"
+      },
+      "region": "Africa",
+      "area": 801590
+    },
+    {
+      "code": "tza",
+      "name": "Tanzania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tza.svg",
+        "alt": "Flag of Tanzania"
+      },
+      "region": "Africa",
+      "area": 945087
+    },
+    {
+      "code": "zmb",
+      "name": "Zambia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/zmb.svg",
+        "alt": "Flag of Zambia"
+      },
+      "region": "Africa",
+      "area": 752612
+    }
+  ]
+}

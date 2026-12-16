@@ -1,0 +1,40 @@
+{
+  "status": 200,
+  "body": {
+    "code": "pse",
+    "name": "Palestine",
+    "officialName": "State of Palestine",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/pse.svg",
+      "alt": "Flag of Palestine"
+    },
+    "capital": [
+      "Ramallah"
+    ],
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "area": 6220,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "EGP",
+        "name": "Egyptian pound"
+      },
+      {
+        "code": "ILS",
+        "name": "Israeli new shekel"
+      },
+      {
+        "code": "JOD",
+        "name": "Jordanian dinar"
+      }
+    ],
+    "borders": [
+      "egy",
+      "isr",
+      "jor"
+    ]
+  }
+}

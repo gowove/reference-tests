@@ -1,0 +1,29 @@
+{
+  "status": 200,
+  "body": {
+    "code": "mac",
+    "name": "Macau",
+    "officialName": "Macao Special Administrative Region of the People's Republic of China",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/mac.svg",
+      "alt": "Flag of Macau"
+    },
+    "capital": [],
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "area": 30,
+    "languages": [
+      "Chinese",
+      "Portuguese"
+    ],
+    "currencies": [
+      {
+        "code": "MOP",
+        "name": "Macanese pataca"
+      }
+    ],
+    "borders": [
+      "chn"
+    ]
+  }
+}

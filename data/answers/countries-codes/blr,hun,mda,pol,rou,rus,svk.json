@@ -1,0 +1,75 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "blr",
+      "name": "Belarus",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/blr.svg",
+        "alt": "Flag of Belarus"
+      },
+      "region": "Europe",
+      "area": 207600
+    },
+    {
+      "code": "hun",
+      "name": "Hungary",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/hun.svg",
+        "alt": "Flag of Hungary"
+      },
+      "region": "Europe",
+      "area": 93028
+    },
+    {
+      "code": "mda",
+      "name": "Moldova",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mda.svg",
+        "alt": "Flag of Moldova"
+      },
+      "region": "Europe",
+      "area": 33846
+    },
+    {
+      "code": "pol",
+      "name": "Poland",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/pol.svg",
+        "alt": "Flag of Poland"
+      },
+      "region": "Europe",
+      "area": 312679
+    },
+    {
+      "code": "rou",
+      "name": "Romania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/rou.svg",
+        "alt": "Flag of Romania"
+      },
+      "region": "Europe",
+      "area": 238391
+    },
+    {
+      "code": "rus",
+      "name": "Russia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/rus.svg",
+        "alt": "Flag of Russia"
+      },
+      "region": "Europe",
+      "area": 17098242
+    },
+    {
+      "code": "svk",
+      "name": "Slovakia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/svk.svg",
+        "alt": "Flag of Slovakia"
+      },
+      "region": "Europe",
+      "area": 49037
+    }
+  ]
+}

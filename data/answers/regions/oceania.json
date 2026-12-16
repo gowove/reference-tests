@@ -1,0 +1,278 @@
+{
+  "status": 200,
+  "body": {
+    "name": "Oceania",
+    "countries": [
+      {
+        "code": "asm",
+        "name": "American Samoa",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/asm.svg",
+          "alt": "Flag of American Samoa"
+        },
+        "region": "Oceania",
+        "area": 199
+      },
+      {
+        "code": "aus",
+        "name": "Australia",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/aus.svg",
+          "alt": "Flag of Australia"
+        },
+        "region": "Oceania",
+        "area": 7692024
+      },
+      {
+        "code": "cxr",
+        "name": "Christmas Island",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/cxr.svg",
+          "alt": "Flag of Christmas Island"
+        },
+        "region": "Oceania",
+        "area": 135
+      },
+      {
+        "code": "cck",
+        "name": "Cocos (Keeling) Islands",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/cck.svg",
+          "alt": "Flag of Cocos (Keeling) Islands"
+        },
+        "region": "Oceania",
+        "area": 14
+      },
+      {
+        "code": "cok",
+        "name": "Cook Islands",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/cok.svg",
+          "alt": "Flag of Cook Islands"
+        },
+        "region": "Oceania",
+        "area": 236
+      },
+      {
+        "code": "fji",
+        "name": "Fiji",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/fji.svg",
+          "alt": "Flag of Fiji"
+        },
+        "region": "Oceania",
+        "area": 18272
+      },
+      {
+        "code": "pyf",
+        "name": "French Polynesia",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/pyf.svg",
+          "alt": "Flag of French Polynesia"
+        },
+        "region": "Oceania",
+        "area": 4167
+      },
+      {
+        "code": "gum",
+        "name": "Guam",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/gum.svg",
+          "alt": "Flag of Guam"
+        },
+        "region": "Oceania",
+        "area": 549
+      },
+      {
+        "code": "kir",
+        "name": "Kiribati",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/kir.svg",
+          "alt": "Flag of Kiribati"
+        },
+        "region": "Oceania",
+        "area": 811
+      },
+      {
+        "code": "mhl",
+        "name": "Marshall Islands",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/mhl.svg",
+          "alt": "Flag of Marshall Islands"
+        },
+        "region": "Oceania",
+        "area": 181
+      },
+      {
+        "code": "fsm",
+        "name": "Micronesia",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/fsm.svg",
+          "alt": "Flag of Micronesia"
+        },
+        "region": "Oceania",
+        "area": 702
+      },
+      {
+        "code": "nru",
+        "name": "Nauru",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/nru.svg",
+          "alt": "Flag of Nauru"
+        },
+        "region": "Oceania",
+        "area": 21
+      },
+      {
+        "code": "ncl",
+        "name": "New Caledonia",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/ncl.svg",
+          "alt": "Flag of New Caledonia"
+        },
+        "region": "Oceania",
+        "area": 18575
+      },
+      {
+        "code": "nzl",
+        "name": "New Zealand",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/nzl.svg",
+          "alt": "Flag of New Zealand"
+        },
+        "region": "Oceania",
+        "area": 270467
+      },
+      {
+        "code": "niu",
+        "name": "Niue",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/niu.svg",
+          "alt": "Flag of Niue"
+        },
+        "region": "Oceania",
+        "area": 260
+      },
+      {
+        "code": "nfk",
+        "name": "Norfolk Island",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/nfk.svg",
+          "alt": "Flag of Norfolk Island"
+        },
+        "region": "Oceania",
+        "area": 36
+      },
+      {
+        "code": "mnp",
+        "name": "Northern Mariana Islands",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/mnp.svg",
+          "alt": "Flag of Northern Mariana Islands"
+        },
+        "region": "Oceania",
+        "area": 464
+      },
+      {
+        "code": "plw",
+        "name": "Palau",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/plw.svg",
+          "alt": "Flag of Palau"
+        },
+        "region": "Oceania",
+        "area": 459
+      },
+      {
+        "code": "png",
+        "name": "Papua New Guinea",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/png.svg",
+          "alt": "Flag of Papua New Guinea"
+        },
+        "region": "Oceania",
+        "area": 462840
+      },
+      {
+        "code": "pcn",
+        "name": "Pitcairn Islands",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/pcn.svg",
+          "alt": "Flag of Pitcairn Islands"
+        },
+        "region": "Oceania",
+        "area": 47
+      },
+      {
+        "code": "wsm",
+        "name": "Samoa",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/wsm.svg",
+          "alt": "Flag of Samoa"
+        },
+        "region": "Oceania",
+        "area": 2842
+      },
+      {
+        "code": "slb",
+        "name": "Solomon Islands",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/slb.svg",
+          "alt": "Flag of Solomon Islands"
+        },
+        "region": "Oceania",
+        "area": 28896
+      },
+      {
+        "code": "tkl",
+        "name": "Tokelau",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/tkl.svg",
+          "alt": "Flag of Tokelau"
+        },
+        "region": "Oceania",
+        "area": 12
+      },
+      {
+        "code": "ton",
+        "name": "Tonga",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/ton.svg",
+          "alt": "Flag of Tonga"
+        },
+        "region": "Oceania",
+        "area": 747
+      },
+      {
+        "code": "tuv",
+        "name": "Tuvalu",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/tuv.svg",
+          "alt": "Flag of Tuvalu"
+        },
+        "region": "Oceania",
+        "area": 26
+      },
+      {
+        "code": "vut",
+        "name": "Vanuatu",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/vut.svg",
+          "alt": "Flag of Vanuatu"
+        },
+        "region": "Oceania",
+        "area": 12189
+      },
+      {
+        "code": "wlf",
+        "name": "Wallis and Futuna",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/wlf.svg",
+          "alt": "Flag of Wallis and Futuna"
+        },
+        "region": "Oceania",
+        "area": 142
+      }
+    ]
+  }
+}

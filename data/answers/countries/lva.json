@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "lva",
+    "name": "Latvia",
+    "officialName": "Republic of Latvia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/lva.svg",
+      "alt": "Flag of Latvia"
+    },
+    "capital": [
+      "Riga"
+    ],
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "area": 64559,
+    "languages": [
+      "Latvian"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "blr",
+      "est",
+      "ltu",
+      "rus"
+    ]
+  }
+}

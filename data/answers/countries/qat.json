@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "code": "qat",
+    "name": "Qatar",
+    "officialName": "State of Qatar",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/qat.svg",
+      "alt": "Flag of Qatar"
+    },
+    "capital": [
+      "Doha"
+    ],
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "area": 11586,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "QAR",
+        "name": "Qatari riyal"
+      }
+    ],
+    "borders": [
+      "sau"
+    ]
+  }
+}

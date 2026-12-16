@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "code": "gum",
+    "name": "Guam",
+    "officialName": "Guam",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/gum.svg",
+      "alt": "Flag of Guam"
+    },
+    "capital": [
+      "Hagåtña"
+    ],
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "area": 549,
+    "languages": [
+      "Chamorro",
+      "English",
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar"
+      }
+    ],
+    "borders": []
+  }
+}

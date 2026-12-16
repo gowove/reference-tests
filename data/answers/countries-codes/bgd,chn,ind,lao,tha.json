@@ -1,0 +1,55 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "bgd",
+      "name": "Bangladesh",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bgd.svg",
+        "alt": "Flag of Bangladesh"
+      },
+      "region": "Asia",
+      "area": 147570
+    },
+    {
+      "code": "chn",
+      "name": "China",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/chn.svg",
+        "alt": "Flag of China"
+      },
+      "region": "Asia",
+      "area": 9706961
+    },
+    {
+      "code": "ind",
+      "name": "India",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ind.svg",
+        "alt": "Flag of India"
+      },
+      "region": "Asia",
+      "area": 3287590
+    },
+    {
+      "code": "lao",
+      "name": "Laos",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lao.svg",
+        "alt": "Flag of Laos"
+      },
+      "region": "Asia",
+      "area": 236800
+    },
+    {
+      "code": "tha",
+      "name": "Thailand",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tha.svg",
+        "alt": "Flag of Thailand"
+      },
+      "region": "Asia",
+      "area": 513120
+    }
+  ]
+}

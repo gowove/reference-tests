@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "lao",
+      "name": "Laos",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lao.svg",
+        "alt": "Flag of Laos"
+      },
+      "region": "Asia",
+      "area": 236800
+    },
+    {
+      "code": "tha",
+      "name": "Thailand",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tha.svg",
+        "alt": "Flag of Thailand"
+      },
+      "region": "Asia",
+      "area": 513120
+    },
+    {
+      "code": "vnm",
+      "name": "Vietnam",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/vnm.svg",
+        "alt": "Flag of Vietnam"
+      },
+      "region": "Asia",
+      "area": 331212
+    }
+  ]
+}

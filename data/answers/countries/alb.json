@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "alb",
+    "name": "Albania",
+    "officialName": "Republic of Albania",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/alb.svg",
+      "alt": "Flag of Albania"
+    },
+    "capital": [
+      "Tirana"
+    ],
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "area": 28748,
+    "languages": [
+      "Albanian"
+    ],
+    "currencies": [
+      {
+        "code": "ALL",
+        "name": "Albanian lek"
+      }
+    ],
+    "borders": [
+      "grc",
+      "mkd",
+      "mne",
+      "unk"
+    ]
+  }
+}

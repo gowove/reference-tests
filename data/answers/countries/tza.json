@@ -1,0 +1,38 @@
+{
+  "status": 200,
+  "body": {
+    "code": "tza",
+    "name": "Tanzania",
+    "officialName": "United Republic of Tanzania",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/tza.svg",
+      "alt": "Flag of Tanzania"
+    },
+    "capital": [
+      "Dodoma"
+    ],
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "area": 945087,
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "currencies": [
+      {
+        "code": "TZS",
+        "name": "Tanzanian shilling"
+      }
+    ],
+    "borders": [
+      "bdi",
+      "cod",
+      "ken",
+      "moz",
+      "mwi",
+      "rwa",
+      "uga",
+      "zmb"
+    ]
+  }
+}

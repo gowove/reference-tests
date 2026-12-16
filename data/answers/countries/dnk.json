@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "code": "dnk",
+    "name": "Denmark",
+    "officialName": "Kingdom of Denmark",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/dnk.svg",
+      "alt": "Flag of Denmark"
+    },
+    "capital": [
+      "Copenhagen"
+    ],
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "area": 43094,
+    "languages": [
+      "Danish"
+    ],
+    "currencies": [
+      {
+        "code": "DKK",
+        "name": "Danish krone"
+      }
+    ],
+    "borders": [
+      "deu"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "code": "syc",
+    "name": "Seychelles",
+    "officialName": "Republic of Seychelles",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/syc.svg",
+      "alt": "Flag of Seychelles"
+    },
+    "capital": [
+      "Victoria"
+    ],
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "area": 452,
+    "languages": [
+      "English",
+      "French",
+      "Seychellois Creole"
+    ],
+    "currencies": [
+      {
+        "code": "SCR",
+        "name": "Seychellois rupee"
+      }
+    ],
+    "borders": []
+  }
+}

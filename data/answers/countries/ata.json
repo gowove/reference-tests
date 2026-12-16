@@ -1,0 +1,19 @@
+{
+  "status": 200,
+  "body": {
+    "code": "ata",
+    "name": "Antarctica",
+    "officialName": "Antarctica",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/ata.svg",
+      "alt": "Flag of Antarctica"
+    },
+    "capital": [],
+    "region": "Antarctic",
+    "subregion": null,
+    "area": 14000000,
+    "languages": [],
+    "currencies": [],
+    "borders": []
+  }
+}

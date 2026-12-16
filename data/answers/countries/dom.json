@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "code": "dom",
+    "name": "Dominican Republic",
+    "officialName": "Dominican Republic",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/dom.svg",
+      "alt": "Flag of Dominican Republic"
+    },
+    "capital": [
+      "Santo Domingo"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 48671,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "DOP",
+        "name": "Dominican peso"
+      }
+    ],
+    "borders": [
+      "hti"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "bra",
+      "name": "Brazil",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bra.svg",
+        "alt": "Flag of Brazil"
+      },
+      "region": "Americas",
+      "area": 8515767
+    },
+    {
+      "code": "sur",
+      "name": "Suriname",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sur.svg",
+        "alt": "Flag of Suriname"
+      },
+      "region": "Americas",
+      "area": 163820
+    },
+    {
+      "code": "ven",
+      "name": "Venezuela",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ven.svg",
+        "alt": "Flag of Venezuela"
+      },
+      "region": "Americas",
+      "area": 916445
+    }
+  ]
+}

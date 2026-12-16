@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "aus",
+    "name": "Australia",
+    "officialName": "Commonwealth of Australia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/aus.svg",
+      "alt": "Flag of Australia"
+    },
+    "capital": [
+      "Canberra"
+    ],
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "area": 7692024,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "AUD",
+        "name": "Australian dollar"
+      }
+    ],
+    "borders": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "body": {
+    "code": "bes",
+    "name": "Caribbean Netherlands",
+    "officialName": "Bonaire, Sint Eustatius and Saba",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/bes.svg",
+      "alt": "Flag of Caribbean Netherlands"
+    },
+    "capital": [
+      "Kralendijk",
+      "Oranjestad",
+      "The Bottom"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 328,
+    "languages": [
+      "Dutch",
+      "English",
+      "Papiamento"
+    ],
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar"
+      }
+    ],
+    "borders": []
+  }
+}

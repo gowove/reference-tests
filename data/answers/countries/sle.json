@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "sle",
+    "name": "Sierra Leone",
+    "officialName": "Republic of Sierra Leone",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/sle.svg",
+      "alt": "Flag of Sierra Leone"
+    },
+    "capital": [
+      "Freetown"
+    ],
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "area": 71740,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "SLE",
+        "name": "Sierra Leonean leone"
+      }
+    ],
+    "borders": [
+      "gin",
+      "lbr"
+    ]
+  }
+}

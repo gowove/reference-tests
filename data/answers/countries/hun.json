@@ -1,0 +1,36 @@
+{
+  "status": 200,
+  "body": {
+    "code": "hun",
+    "name": "Hungary",
+    "officialName": "Hungary",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/hun.svg",
+      "alt": "Flag of Hungary"
+    },
+    "capital": [
+      "Budapest"
+    ],
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "area": 93028,
+    "languages": [
+      "Hungarian"
+    ],
+    "currencies": [
+      {
+        "code": "HUF",
+        "name": "Hungarian forint"
+      }
+    ],
+    "borders": [
+      "aut",
+      "hrv",
+      "rou",
+      "srb",
+      "svk",
+      "svn",
+      "ukr"
+    ]
+  }
+}

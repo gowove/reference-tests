@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "sau",
+      "name": "Saudi Arabia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sau.svg",
+        "alt": "Flag of Saudi Arabia"
+      },
+      "region": "Asia",
+      "area": 2149690
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "status": 200,
+  "body": {
+    "code": "plw",
+    "name": "Palau",
+    "officialName": "Republic of Palau",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/plw.svg",
+      "alt": "Flag of Palau"
+    },
+    "capital": [
+      "Ngerulmud"
+    ],
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "area": 459,
+    "languages": [
+      "English",
+      "Palauan"
+    ],
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar"
+      }
+    ],
+    "borders": []
+  }
+}

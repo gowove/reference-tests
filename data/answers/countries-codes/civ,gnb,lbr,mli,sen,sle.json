@@ -1,0 +1,65 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "civ",
+      "name": "Ivory Coast",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/civ.svg",
+        "alt": "Flag of Ivory Coast"
+      },
+      "region": "Africa",
+      "area": 322463
+    },
+    {
+      "code": "gnb",
+      "name": "Guinea-Bissau",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gnb.svg",
+        "alt": "Flag of Guinea-Bissau"
+      },
+      "region": "Africa",
+      "area": 36125
+    },
+    {
+      "code": "lbr",
+      "name": "Liberia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lbr.svg",
+        "alt": "Flag of Liberia"
+      },
+      "region": "Africa",
+      "area": 111369
+    },
+    {
+      "code": "mli",
+      "name": "Mali",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mli.svg",
+        "alt": "Flag of Mali"
+      },
+      "region": "Africa",
+      "area": 1240192
+    },
+    {
+      "code": "sen",
+      "name": "Senegal",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sen.svg",
+        "alt": "Flag of Senegal"
+      },
+      "region": "Africa",
+      "area": 196722
+    },
+    {
+      "code": "sle",
+      "name": "Sierra Leone",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sle.svg",
+        "alt": "Flag of Sierra Leone"
+      },
+      "region": "Africa",
+      "area": 71740
+    }
+  ]
+}

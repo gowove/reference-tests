@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "ecu",
+    "name": "Ecuador",
+    "officialName": "Republic of Ecuador",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/ecu.svg",
+      "alt": "Flag of Ecuador"
+    },
+    "capital": [
+      "Quito"
+    ],
+    "region": "Americas",
+    "subregion": "South America",
+    "area": 276841,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar"
+      }
+    ],
+    "borders": [
+      "col",
+      "per"
+    ]
+  }
+}

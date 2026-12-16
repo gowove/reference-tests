@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "hti",
+      "name": "Haiti",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/hti.svg",
+        "alt": "Flag of Haiti"
+      },
+      "region": "Americas",
+      "area": 27750
+    }
+  ]
+}

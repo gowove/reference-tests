@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "lva",
+      "name": "Latvia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lva.svg",
+        "alt": "Flag of Latvia"
+      },
+      "region": "Europe",
+      "area": 64559
+    },
+    {
+      "code": "rus",
+      "name": "Russia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/rus.svg",
+        "alt": "Flag of Russia"
+      },
+      "region": "Europe",
+      "area": 17098242
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "tha",
+    "name": "Thailand",
+    "officialName": "Kingdom of Thailand",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/tha.svg",
+      "alt": "Flag of Thailand"
+    },
+    "capital": [
+      "Bangkok"
+    ],
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "area": 513120,
+    "languages": [
+      "Thai"
+    ],
+    "currencies": [
+      {
+        "code": "THB",
+        "name": "Thai baht"
+      }
+    ],
+    "borders": [
+      "khm",
+      "lao",
+      "mmr",
+      "mys"
+    ]
+  }
+}

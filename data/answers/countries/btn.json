@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": {
+    "code": "btn",
+    "name": "Bhutan",
+    "officialName": "Kingdom of Bhutan",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/btn.svg",
+      "alt": "Flag of Bhutan"
+    },
+    "capital": [
+      "Thimphu"
+    ],
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "area": 38394,
+    "languages": [
+      "Dzongkha"
+    ],
+    "currencies": [
+      {
+        "code": "BTN",
+        "name": "Bhutanese ngultrum"
+      },
+      {
+        "code": "INR",
+        "name": "Indian rupee"
+      }
+    ],
+    "borders": [
+      "chn",
+      "ind"
+    ]
+  }
+}

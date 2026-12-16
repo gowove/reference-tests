@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "prk",
+      "name": "North Korea",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/prk.svg",
+        "alt": "Flag of North Korea"
+      },
+      "region": "Asia",
+      "area": 120538
+    }
+  ]
+}

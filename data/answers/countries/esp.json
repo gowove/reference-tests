@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "esp",
+    "name": "Spain",
+    "officialName": "Kingdom of Spain",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/esp.svg",
+      "alt": "Flag of Spain"
+    },
+    "capital": [
+      "Madrid"
+    ],
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "area": 505992,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "and",
+      "fra",
+      "gib",
+      "mar",
+      "prt"
+    ]
+  }
+}

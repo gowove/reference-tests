@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "nic",
+      "name": "Nicaragua",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/nic.svg",
+        "alt": "Flag of Nicaragua"
+      },
+      "region": "Americas",
+      "area": 130373
+    },
+    {
+      "code": "pan",
+      "name": "Panama",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/pan.svg",
+        "alt": "Flag of Panama"
+      },
+      "region": "Americas",
+      "area": 75417
+    }
+  ]
+}

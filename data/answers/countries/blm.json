@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "blm",
+    "name": "Saint Barthélemy",
+    "officialName": "Collectivity of Saint Barthélemy",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/blm.svg",
+      "alt": "Flag of Saint Barthélemy"
+    },
+    "capital": [
+      "Gustavia"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 21,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": []
+  }
+}

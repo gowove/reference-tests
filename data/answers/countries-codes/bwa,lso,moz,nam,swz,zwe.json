@@ -1,0 +1,65 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "bwa",
+      "name": "Botswana",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bwa.svg",
+        "alt": "Flag of Botswana"
+      },
+      "region": "Africa",
+      "area": 582000
+    },
+    {
+      "code": "lso",
+      "name": "Lesotho",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lso.svg",
+        "alt": "Flag of Lesotho"
+      },
+      "region": "Africa",
+      "area": 30355
+    },
+    {
+      "code": "moz",
+      "name": "Mozambique",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/moz.svg",
+        "alt": "Flag of Mozambique"
+      },
+      "region": "Africa",
+      "area": 801590
+    },
+    {
+      "code": "nam",
+      "name": "Namibia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/nam.svg",
+        "alt": "Flag of Namibia"
+      },
+      "region": "Africa",
+      "area": 825615
+    },
+    {
+      "code": "swz",
+      "name": "Eswatini",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/swz.svg",
+        "alt": "Flag of Eswatini"
+      },
+      "region": "Africa",
+      "area": 17364
+    },
+    {
+      "code": "zwe",
+      "name": "Zimbabwe",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/zwe.svg",
+        "alt": "Flag of Zimbabwe"
+      },
+      "region": "Africa",
+      "area": 390757
+    }
+  ]
+}

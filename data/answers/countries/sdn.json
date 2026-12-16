@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "body": {
+    "code": "sdn",
+    "name": "Sudan",
+    "officialName": "Republic of the Sudan",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/sdn.svg",
+      "alt": "Flag of Sudan"
+    },
+    "capital": [
+      "Khartoum"
+    ],
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "area": 1886068,
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "SDG",
+        "name": "Sudanese pound"
+      }
+    ],
+    "borders": [
+      "caf",
+      "egy",
+      "eri",
+      "eth",
+      "lby",
+      "ssd",
+      "tcd"
+    ]
+  }
+}

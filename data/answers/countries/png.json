@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "body": {
+    "code": "png",
+    "name": "Papua New Guinea",
+    "officialName": "Independent State of Papua New Guinea",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/png.svg",
+      "alt": "Flag of Papua New Guinea"
+    },
+    "capital": [
+      "Port Moresby"
+    ],
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "area": 462840,
+    "languages": [
+      "English",
+      "Hiri Motu",
+      "Tok Pisin"
+    ],
+    "currencies": [
+      {
+        "code": "PGK",
+        "name": "Papua New Guinean kina"
+      }
+    ],
+    "borders": [
+      "idn"
+    ]
+  }
+}

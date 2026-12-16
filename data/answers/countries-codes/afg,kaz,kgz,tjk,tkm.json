@@ -1,0 +1,55 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "afg",
+      "name": "Afghanistan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/afg.svg",
+        "alt": "Flag of Afghanistan"
+      },
+      "region": "Asia",
+      "area": 652230
+    },
+    {
+      "code": "kaz",
+      "name": "Kazakhstan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/kaz.svg",
+        "alt": "Flag of Kazakhstan"
+      },
+      "region": "Asia",
+      "area": 2724900
+    },
+    {
+      "code": "kgz",
+      "name": "Kyrgyzstan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/kgz.svg",
+        "alt": "Flag of Kyrgyzstan"
+      },
+      "region": "Asia",
+      "area": 199951
+    },
+    {
+      "code": "tjk",
+      "name": "Tajikistan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tjk.svg",
+        "alt": "Flag of Tajikistan"
+      },
+      "region": "Asia",
+      "area": 143100
+    },
+    {
+      "code": "tkm",
+      "name": "Turkmenistan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tkm.svg",
+        "alt": "Flag of Turkmenistan"
+      },
+      "region": "Asia",
+      "area": 488100
+    }
+  ]
+}

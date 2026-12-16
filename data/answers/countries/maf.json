@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "code": "maf",
+    "name": "Saint Martin",
+    "officialName": "Saint Martin",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/maf.svg",
+      "alt": "Flag of Saint Martin"
+    },
+    "capital": [
+      "Marigot"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 53,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "sxm"
+    ]
+  }
+}

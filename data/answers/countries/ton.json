@@ -1,0 +1,29 @@
+{
+  "status": 200,
+  "body": {
+    "code": "ton",
+    "name": "Tonga",
+    "officialName": "Kingdom of Tonga",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/ton.svg",
+      "alt": "Flag of Tonga"
+    },
+    "capital": [
+      "Nuku'alofa"
+    ],
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "area": 747,
+    "languages": [
+      "English",
+      "Tongan"
+    ],
+    "currencies": [
+      {
+        "code": "TOP",
+        "name": "Tongan paʻanga"
+      }
+    ],
+    "borders": []
+  }
+}

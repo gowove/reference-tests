@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "mne",
+    "name": "Montenegro",
+    "officialName": "Montenegro",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/mne.svg",
+      "alt": "Flag of Montenegro"
+    },
+    "capital": [
+      "Podgorica"
+    ],
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "area": 13812,
+    "languages": [
+      "Montenegrin"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "alb",
+      "bih",
+      "hrv",
+      "srb",
+      "unk"
+    ]
+  }
+}

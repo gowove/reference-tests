@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "body": {
+    "code": "zmb",
+    "name": "Zambia",
+    "officialName": "Republic of Zambia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/zmb.svg",
+      "alt": "Flag of Zambia"
+    },
+    "capital": [
+      "Lusaka"
+    ],
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "area": 752612,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "ZMW",
+        "name": "Zambian kwacha"
+      }
+    ],
+    "borders": [
+      "ago",
+      "bwa",
+      "cod",
+      "moz",
+      "mwi",
+      "nam",
+      "tza",
+      "zwe"
+    ]
+  }
+}

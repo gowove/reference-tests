@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "eri",
+    "name": "Eritrea",
+    "officialName": "State of Eritrea",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/eri.svg",
+      "alt": "Flag of Eritrea"
+    },
+    "capital": [
+      "Asmara"
+    ],
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "area": 117600,
+    "languages": [
+      "Arabic",
+      "English",
+      "Tigrinya"
+    ],
+    "currencies": [
+      {
+        "code": "ERN",
+        "name": "Eritrean nakfa"
+      }
+    ],
+    "borders": [
+      "dji",
+      "eth",
+      "sdn"
+    ]
+  }
+}

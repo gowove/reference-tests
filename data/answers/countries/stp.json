@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "stp",
+    "name": "São Tomé and Príncipe",
+    "officialName": "Democratic Republic of São Tomé and Príncipe",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/stp.svg",
+      "alt": "Flag of São Tomé and Príncipe"
+    },
+    "capital": [
+      "São Tomé"
+    ],
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "area": 964,
+    "languages": [
+      "Portuguese"
+    ],
+    "currencies": [
+      {
+        "code": "STN",
+        "name": "São Tomé and Príncipe dobra"
+      }
+    ],
+    "borders": []
+  }
+}

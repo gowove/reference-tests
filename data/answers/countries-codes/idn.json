@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "idn",
+      "name": "Indonesia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/idn.svg",
+        "alt": "Flag of Indonesia"
+      },
+      "region": "Asia",
+      "area": 1904569
+    }
+  ]
+}

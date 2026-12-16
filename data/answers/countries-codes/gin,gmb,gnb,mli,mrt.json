@@ -1,0 +1,55 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "gin",
+      "name": "Guinea",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gin.svg",
+        "alt": "Flag of Guinea"
+      },
+      "region": "Africa",
+      "area": 245857
+    },
+    {
+      "code": "gmb",
+      "name": "Gambia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gmb.svg",
+        "alt": "Flag of Gambia"
+      },
+      "region": "Africa",
+      "area": 10689
+    },
+    {
+      "code": "gnb",
+      "name": "Guinea-Bissau",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gnb.svg",
+        "alt": "Flag of Guinea-Bissau"
+      },
+      "region": "Africa",
+      "area": 36125
+    },
+    {
+      "code": "mli",
+      "name": "Mali",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mli.svg",
+        "alt": "Flag of Mali"
+      },
+      "region": "Africa",
+      "area": 1240192
+    },
+    {
+      "code": "mrt",
+      "name": "Mauritania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mrt.svg",
+        "alt": "Flag of Mauritania"
+      },
+      "region": "Africa",
+      "area": 1030700
+    }
+  ]
+}

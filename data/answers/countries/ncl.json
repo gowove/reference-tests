@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "ncl",
+    "name": "New Caledonia",
+    "officialName": "New Caledonia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/ncl.svg",
+      "alt": "Flag of New Caledonia"
+    },
+    "capital": [
+      "Nouméa"
+    ],
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "area": 18575,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "XPF",
+        "name": "CFP franc"
+      }
+    ],
+    "borders": []
+  }
+}

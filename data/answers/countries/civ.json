@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "civ",
+    "name": "Ivory Coast",
+    "officialName": "Republic of Côte d'Ivoire",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/civ.svg",
+      "alt": "Flag of Ivory Coast"
+    },
+    "capital": [
+      "Yamoussoukro"
+    ],
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "area": 322463,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "XOF",
+        "name": "West African CFA franc"
+      }
+    ],
+    "borders": [
+      "bfa",
+      "gha",
+      "gin",
+      "lbr",
+      "mli"
+    ]
+  }
+}

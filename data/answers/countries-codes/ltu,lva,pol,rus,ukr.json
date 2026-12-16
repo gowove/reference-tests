@@ -1,0 +1,55 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "ltu",
+      "name": "Lithuania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ltu.svg",
+        "alt": "Flag of Lithuania"
+      },
+      "region": "Europe",
+      "area": 65300
+    },
+    {
+      "code": "lva",
+      "name": "Latvia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lva.svg",
+        "alt": "Flag of Latvia"
+      },
+      "region": "Europe",
+      "area": 64559
+    },
+    {
+      "code": "pol",
+      "name": "Poland",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/pol.svg",
+        "alt": "Flag of Poland"
+      },
+      "region": "Europe",
+      "area": 312679
+    },
+    {
+      "code": "rus",
+      "name": "Russia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/rus.svg",
+        "alt": "Flag of Russia"
+      },
+      "region": "Europe",
+      "area": 17098242
+    },
+    {
+      "code": "ukr",
+      "name": "Ukraine",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ukr.svg",
+        "alt": "Flag of Ukraine"
+      },
+      "region": "Europe",
+      "area": 603500
+    }
+  ]
+}

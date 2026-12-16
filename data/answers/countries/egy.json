@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "egy",
+    "name": "Egypt",
+    "officialName": "Arab Republic of Egypt",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/egy.svg",
+      "alt": "Flag of Egypt"
+    },
+    "capital": [
+      "Cairo"
+    ],
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "area": 1002450,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "EGP",
+        "name": "Egyptian pound"
+      }
+    ],
+    "borders": [
+      "isr",
+      "lby",
+      "pse",
+      "sdn"
+    ]
+  }
+}

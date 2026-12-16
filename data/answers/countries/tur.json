@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "body": {
+    "code": "tur",
+    "name": "Türkiye",
+    "officialName": "Republic of Türkiye",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/tur.svg",
+      "alt": "Flag of Türkiye"
+    },
+    "capital": [
+      "Ankara"
+    ],
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "area": 783562,
+    "languages": [
+      "Turkish"
+    ],
+    "currencies": [
+      {
+        "code": "TRY",
+        "name": "Turkish lira"
+      }
+    ],
+    "borders": [
+      "arm",
+      "aze",
+      "bgr",
+      "geo",
+      "grc",
+      "irn",
+      "irq",
+      "syr"
+    ]
+  }
+}

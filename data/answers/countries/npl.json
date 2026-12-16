@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "npl",
+    "name": "Nepal",
+    "officialName": "Federal Democratic Republic of Nepal",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/npl.svg",
+      "alt": "Flag of Nepal"
+    },
+    "capital": [
+      "Kathmandu"
+    ],
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "area": 147181,
+    "languages": [
+      "Nepali"
+    ],
+    "currencies": [
+      {
+        "code": "NPR",
+        "name": "Nepalese rupee"
+      }
+    ],
+    "borders": [
+      "chn",
+      "ind"
+    ]
+  }
+}

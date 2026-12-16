@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "som",
+    "name": "Somalia",
+    "officialName": "Federal Republic of Somalia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/som.svg",
+      "alt": "Flag of Somalia"
+    },
+    "capital": [
+      "Mogadishu"
+    ],
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "area": 637657,
+    "languages": [
+      "Arabic",
+      "Somali"
+    ],
+    "currencies": [
+      {
+        "code": "SOS",
+        "name": "Somali shilling"
+      }
+    ],
+    "borders": [
+      "dji",
+      "eth",
+      "ken"
+    ]
+  }
+}

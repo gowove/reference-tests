@@ -1,0 +1,29 @@
+{
+  "status": 200,
+  "body": {
+    "code": "pri",
+    "name": "Puerto Rico",
+    "officialName": "Commonwealth of Puerto Rico",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/pri.svg",
+      "alt": "Flag of Puerto Rico"
+    },
+    "capital": [
+      "San Juan"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 8870,
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar"
+      }
+    ],
+    "borders": []
+  }
+}

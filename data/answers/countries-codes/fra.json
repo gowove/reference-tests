@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "fra",
+      "name": "France",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/fra.svg",
+        "alt": "Flag of France"
+      },
+      "region": "Europe",
+      "area": 551695
+    }
+  ]
+}

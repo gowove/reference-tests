@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "pry",
+    "name": "Paraguay",
+    "officialName": "Republic of Paraguay",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/pry.svg",
+      "alt": "Flag of Paraguay"
+    },
+    "capital": [
+      "Asunción"
+    ],
+    "region": "Americas",
+    "subregion": "South America",
+    "area": 406752,
+    "languages": [
+      "Guaraní",
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "PYG",
+        "name": "Paraguayan guaraní"
+      }
+    ],
+    "borders": [
+      "arg",
+      "bol",
+      "bra"
+    ]
+  }
+}

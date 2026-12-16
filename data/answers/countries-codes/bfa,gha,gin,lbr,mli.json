@@ -1,0 +1,55 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "bfa",
+      "name": "Burkina Faso",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bfa.svg",
+        "alt": "Flag of Burkina Faso"
+      },
+      "region": "Africa",
+      "area": 272967
+    },
+    {
+      "code": "gha",
+      "name": "Ghana",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gha.svg",
+        "alt": "Flag of Ghana"
+      },
+      "region": "Africa",
+      "area": 238533
+    },
+    {
+      "code": "gin",
+      "name": "Guinea",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gin.svg",
+        "alt": "Flag of Guinea"
+      },
+      "region": "Africa",
+      "area": 245857
+    },
+    {
+      "code": "lbr",
+      "name": "Liberia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lbr.svg",
+        "alt": "Flag of Liberia"
+      },
+      "region": "Africa",
+      "area": 111369
+    },
+    {
+      "code": "mli",
+      "name": "Mali",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mli.svg",
+        "alt": "Flag of Mali"
+      },
+      "region": "Africa",
+      "area": 1240192
+    }
+  ]
+}

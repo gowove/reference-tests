@@ -1,0 +1,508 @@
+{
+  "status": 200,
+  "body": {
+    "name": "Asia",
+    "countries": [
+      {
+        "code": "afg",
+        "name": "Afghanistan",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/afg.svg",
+          "alt": "Flag of Afghanistan"
+        },
+        "region": "Asia",
+        "area": 652230
+      },
+      {
+        "code": "arm",
+        "name": "Armenia",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/arm.svg",
+          "alt": "Flag of Armenia"
+        },
+        "region": "Asia",
+        "area": 29743
+      },
+      {
+        "code": "aze",
+        "name": "Azerbaijan",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/aze.svg",
+          "alt": "Flag of Azerbaijan"
+        },
+        "region": "Asia",
+        "area": 86600
+      },
+      {
+        "code": "bhr",
+        "name": "Bahrain",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/bhr.svg",
+          "alt": "Flag of Bahrain"
+        },
+        "region": "Asia",
+        "area": 765
+      },
+      {
+        "code": "bgd",
+        "name": "Bangladesh",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/bgd.svg",
+          "alt": "Flag of Bangladesh"
+        },
+        "region": "Asia",
+        "area": 147570
+      },
+      {
+        "code": "btn",
+        "name": "Bhutan",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/btn.svg",
+          "alt": "Flag of Bhutan"
+        },
+        "region": "Asia",
+        "area": 38394
+      },
+      {
+        "code": "brn",
+        "name": "Brunei",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/brn.svg",
+          "alt": "Flag of Brunei"
+        },
+        "region": "Asia",
+        "area": 5765
+      },
+      {
+        "code": "khm",
+        "name": "Cambodia",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/khm.svg",
+          "alt": "Flag of Cambodia"
+        },
+        "region": "Asia",
+        "area": 181035
+      },
+      {
+        "code": "chn",
+        "name": "China",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/chn.svg",
+          "alt": "Flag of China"
+        },
+        "region": "Asia",
+        "area": 9706961
+      },
+      {
+        "code": "geo",
+        "name": "Georgia",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/geo.svg",
+          "alt": "Flag of Georgia"
+        },
+        "region": "Asia",
+        "area": 69700
+      },
+      {
+        "code": "hkg",
+        "name": "Hong Kong",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/hkg.svg",
+          "alt": "Flag of Hong Kong"
+        },
+        "region": "Asia",
+        "area": 1104
+      },
+      {
+        "code": "ind",
+        "name": "India",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/ind.svg",
+          "alt": "Flag of India"
+        },
+        "region": "Asia",
+        "area": 3287590
+      },
+      {
+        "code": "idn",
+        "name": "Indonesia",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/idn.svg",
+          "alt": "Flag of Indonesia"
+        },
+        "region": "Asia",
+        "area": 1904569
+      },
+      {
+        "code": "irn",
+        "name": "Iran",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/irn.svg",
+          "alt": "Flag of Iran"
+        },
+        "region": "Asia",
+        "area": 1648195
+      },
+      {
+        "code": "irq",
+        "name": "Iraq",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/irq.svg",
+          "alt": "Flag of Iraq"
+        },
+        "region": "Asia",
+        "area": 438317
+      },
+      {
+        "code": "isr",
+        "name": "Israel",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/isr.svg",
+          "alt": "Flag of Israel"
+        },
+        "region": "Asia",
+        "area": 20770
+      },
+      {
+        "code": "jpn",
+        "name": "Japan",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/jpn.svg",
+          "alt": "Flag of Japan"
+        },
+        "region": "Asia",
+        "area": 377930
+      },
+      {
+        "code": "jor",
+        "name": "Jordan",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/jor.svg",
+          "alt": "Flag of Jordan"
+        },
+        "region": "Asia",
+        "area": 89342
+      },
+      {
+        "code": "kaz",
+        "name": "Kazakhstan",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/kaz.svg",
+          "alt": "Flag of Kazakhstan"
+        },
+        "region": "Asia",
+        "area": 2724900
+      },
+      {
+        "code": "kwt",
+        "name": "Kuwait",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/kwt.svg",
+          "alt": "Flag of Kuwait"
+        },
+        "region": "Asia",
+        "area": 17818
+      },
+      {
+        "code": "kgz",
+        "name": "Kyrgyzstan",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/kgz.svg",
+          "alt": "Flag of Kyrgyzstan"
+        },
+        "region": "Asia",
+        "area": 199951
+      },
+      {
+        "code": "lao",
+        "name": "Laos",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/lao.svg",
+          "alt": "Flag of Laos"
+        },
+        "region": "Asia",
+        "area": 236800
+      },
+      {
+        "code": "lbn",
+        "name": "Lebanon",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/lbn.svg",
+          "alt": "Flag of Lebanon"
+        },
+        "region": "Asia",
+        "area": 10452
+      },
+      {
+        "code": "mac",
+        "name": "Macau",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/mac.svg",
+          "alt": "Flag of Macau"
+        },
+        "region": "Asia",
+        "area": 30
+      },
+      {
+        "code": "mys",
+        "name": "Malaysia",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/mys.svg",
+          "alt": "Flag of Malaysia"
+        },
+        "region": "Asia",
+        "area": 330803
+      },
+      {
+        "code": "mdv",
+        "name": "Maldives",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/mdv.svg",
+          "alt": "Flag of Maldives"
+        },
+        "region": "Asia",
+        "area": 300
+      },
+      {
+        "code": "mng",
+        "name": "Mongolia",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/mng.svg",
+          "alt": "Flag of Mongolia"
+        },
+        "region": "Asia",
+        "area": 1564110
+      },
+      {
+        "code": "mmr",
+        "name": "Myanmar",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/mmr.svg",
+          "alt": "Flag of Myanmar"
+        },
+        "region": "Asia",
+        "area": 676578
+      },
+      {
+        "code": "npl",
+        "name": "Nepal",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/npl.svg",
+          "alt": "Flag of Nepal"
+        },
+        "region": "Asia",
+        "area": 147181
+      },
+      {
+        "code": "prk",
+        "name": "North Korea",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/prk.svg",
+          "alt": "Flag of North Korea"
+        },
+        "region": "Asia",
+        "area": 120538
+      },
+      {
+        "code": "omn",
+        "name": "Oman",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/omn.svg",
+          "alt": "Flag of Oman"
+        },
+        "region": "Asia",
+        "area": 309500
+      },
+      {
+        "code": "pak",
+        "name": "Pakistan",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/pak.svg",
+          "alt": "Flag of Pakistan"
+        },
+        "region": "Asia",
+        "area": 881912
+      },
+      {
+        "code": "pse",
+        "name": "Palestine",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/pse.svg",
+          "alt": "Flag of Palestine"
+        },
+        "region": "Asia",
+        "area": 6220
+      },
+      {
+        "code": "phl",
+        "name": "Philippines",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/phl.svg",
+          "alt": "Flag of Philippines"
+        },
+        "region": "Asia",
+        "area": 342353
+      },
+      {
+        "code": "qat",
+        "name": "Qatar",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/qat.svg",
+          "alt": "Flag of Qatar"
+        },
+        "region": "Asia",
+        "area": 11586
+      },
+      {
+        "code": "sau",
+        "name": "Saudi Arabia",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/sau.svg",
+          "alt": "Flag of Saudi Arabia"
+        },
+        "region": "Asia",
+        "area": 2149690
+      },
+      {
+        "code": "sgp",
+        "name": "Singapore",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/sgp.svg",
+          "alt": "Flag of Singapore"
+        },
+        "region": "Asia",
+        "area": 710
+      },
+      {
+        "code": "kor",
+        "name": "South Korea",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/kor.svg",
+          "alt": "Flag of South Korea"
+        },
+        "region": "Asia",
+        "area": 100210
+      },
+      {
+        "code": "lka",
+        "name": "Sri Lanka",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/lka.svg",
+          "alt": "Flag of Sri Lanka"
+        },
+        "region": "Asia",
+        "area": 65610
+      },
+      {
+        "code": "syr",
+        "name": "Syria",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/syr.svg",
+          "alt": "Flag of Syria"
+        },
+        "region": "Asia",
+        "area": 185180
+      },
+      {
+        "code": "twn",
+        "name": "Taiwan",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/twn.svg",
+          "alt": "Flag of Taiwan"
+        },
+        "region": "Asia",
+        "area": 36193
+      },
+      {
+        "code": "tjk",
+        "name": "Tajikistan",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/tjk.svg",
+          "alt": "Flag of Tajikistan"
+        },
+        "region": "Asia",
+        "area": 143100
+      },
+      {
+        "code": "tha",
+        "name": "Thailand",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/tha.svg",
+          "alt": "Flag of Thailand"
+        },
+        "region": "Asia",
+        "area": 513120
+      },
+      {
+        "code": "tls",
+        "name": "Timor-Leste",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/tls.svg",
+          "alt": "Flag of Timor-Leste"
+        },
+        "region": "Asia",
+        "area": 14874
+      },
+      {
+        "code": "tur",
+        "name": "Türkiye",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/tur.svg",
+          "alt": "Flag of Türkiye"
+        },
+        "region": "Asia",
+        "area": 783562
+      },
+      {
+        "code": "tkm",
+        "name": "Turkmenistan",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/tkm.svg",
+          "alt": "Flag of Turkmenistan"
+        },
+        "region": "Asia",
+        "area": 488100
+      },
+      {
+        "code": "are",
+        "name": "United Arab Emirates",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/are.svg",
+          "alt": "Flag of United Arab Emirates"
+        },
+        "region": "Asia",
+        "area": 83600
+      },
+      {
+        "code": "uzb",
+        "name": "Uzbekistan",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/uzb.svg",
+          "alt": "Flag of Uzbekistan"
+        },
+        "region": "Asia",
+        "area": 447400
+      },
+      {
+        "code": "vnm",
+        "name": "Vietnam",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/vnm.svg",
+          "alt": "Flag of Vietnam"
+        },
+        "region": "Asia",
+        "area": 331212
+      },
+      {
+        "code": "yem",
+        "name": "Yemen",
+        "flag": {
+          "url": "{{COUNTRIES_API_URL}}/flags/yem.svg",
+          "alt": "Flag of Yemen"
+        },
+        "region": "Asia",
+        "area": 527968
+      }
+    ]
+  }
+}

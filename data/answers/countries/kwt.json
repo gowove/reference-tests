@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "kwt",
+    "name": "Kuwait",
+    "officialName": "State of Kuwait",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/kwt.svg",
+      "alt": "Flag of Kuwait"
+    },
+    "capital": [
+      "Kuwait City"
+    ],
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "area": 17818,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "KWD",
+        "name": "Kuwaiti dinar"
+      }
+    ],
+    "borders": [
+      "irq",
+      "sau"
+    ]
+  }
+}

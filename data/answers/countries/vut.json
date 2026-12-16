@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "code": "vut",
+    "name": "Vanuatu",
+    "officialName": "Republic of Vanuatu",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/vut.svg",
+      "alt": "Flag of Vanuatu"
+    },
+    "capital": [
+      "Port Vila"
+    ],
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "area": 12189,
+    "languages": [
+      "Bislama",
+      "English",
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "VUV",
+        "name": "Vanuatu vatu"
+      }
+    ],
+    "borders": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "dma",
+    "name": "Dominica",
+    "officialName": "Commonwealth of Dominica",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/dma.svg",
+      "alt": "Flag of Dominica"
+    },
+    "capital": [
+      "Roseau"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 751,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "XCD",
+        "name": "Eastern Caribbean dollar"
+      }
+    ],
+    "borders": []
+  }
+}

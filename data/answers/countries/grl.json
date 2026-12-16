@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "grl",
+    "name": "Greenland",
+    "officialName": "Greenland",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/grl.svg",
+      "alt": "Flag of Greenland"
+    },
+    "capital": [
+      "Nuuk"
+    ],
+    "region": "Americas",
+    "subregion": "North America",
+    "area": 2166086,
+    "languages": [
+      "Greenlandic"
+    ],
+    "currencies": [
+      {
+        "code": "DKK",
+        "name": "krone"
+      }
+    ],
+    "borders": []
+  }
+}

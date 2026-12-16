@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "ltu",
+    "name": "Lithuania",
+    "officialName": "Republic of Lithuania",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/ltu.svg",
+      "alt": "Flag of Lithuania"
+    },
+    "capital": [
+      "Vilnius"
+    ],
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "area": 65300,
+    "languages": [
+      "Lithuanian"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "blr",
+      "lva",
+      "pol",
+      "rus"
+    ]
+  }
+}

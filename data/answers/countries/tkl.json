@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "code": "tkl",
+    "name": "Tokelau",
+    "officialName": "Tokelau",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/tkl.svg",
+      "alt": "Flag of Tokelau"
+    },
+    "capital": [
+      "Fakaofo"
+    ],
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "area": 12,
+    "languages": [
+      "English",
+      "Samoan",
+      "Tokelauan"
+    ],
+    "currencies": [
+      {
+        "code": "NZD",
+        "name": "New Zealand dollar"
+      }
+    ],
+    "borders": []
+  }
+}

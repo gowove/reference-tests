@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "mda",
+    "name": "Moldova",
+    "officialName": "Republic of Moldova",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/mda.svg",
+      "alt": "Flag of Moldova"
+    },
+    "capital": [
+      "Chișinău"
+    ],
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "area": 33846,
+    "languages": [
+      "Moldavian"
+    ],
+    "currencies": [
+      {
+        "code": "MDL",
+        "name": "Moldovan leu"
+      }
+    ],
+    "borders": [
+      "rou",
+      "ukr"
+    ]
+  }
+}

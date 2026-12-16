@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "iot",
+    "name": "British Indian Ocean Territory",
+    "officialName": "British Indian Ocean Territory",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/iot.svg",
+      "alt": "Flag of British Indian Ocean Territory"
+    },
+    "capital": [
+      "Diego Garcia"
+    ],
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "area": 60,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar"
+      }
+    ],
+    "borders": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "code": "mus",
+    "name": "Mauritius",
+    "officialName": "Republic of Mauritius",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/mus.svg",
+      "alt": "Flag of Mauritius"
+    },
+    "capital": [
+      "Port Louis"
+    ],
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "area": 2040,
+    "languages": [
+      "English",
+      "French",
+      "Mauritian Creole"
+    ],
+    "currencies": [
+      {
+        "code": "MUR",
+        "name": "Mauritian rupee"
+      }
+    ],
+    "borders": []
+  }
+}

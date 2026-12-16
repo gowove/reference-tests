@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "body": {
+    "code": "hnd",
+    "name": "Honduras",
+    "officialName": "Republic of Honduras",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/hnd.svg",
+      "alt": "Flag of Honduras"
+    },
+    "capital": [
+      "Tegucigalpa"
+    ],
+    "region": "Americas",
+    "subregion": "Central America",
+    "area": 112492,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "HNL",
+        "name": "Honduran lempira"
+      }
+    ],
+    "borders": [
+      "gtm",
+      "nic",
+      "slv"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "omn",
+      "name": "Oman",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/omn.svg",
+        "alt": "Flag of Oman"
+      },
+      "region": "Asia",
+      "area": 309500
+    },
+    {
+      "code": "sau",
+      "name": "Saudi Arabia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sau.svg",
+        "alt": "Flag of Saudi Arabia"
+      },
+      "region": "Asia",
+      "area": 2149690
+    }
+  ]
+}

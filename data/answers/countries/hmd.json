@@ -1,0 +1,21 @@
+{
+  "status": 200,
+  "body": {
+    "code": "hmd",
+    "name": "Heard Island and McDonald Islands",
+    "officialName": "Heard Island and McDonald Islands",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/hmd.svg",
+      "alt": "Flag of Heard Island and McDonald Islands"
+    },
+    "capital": [],
+    "region": "Antarctic",
+    "subregion": null,
+    "area": 412,
+    "languages": [
+      "English"
+    ],
+    "currencies": [],
+    "borders": []
+  }
+}

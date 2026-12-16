@@ -1,0 +1,45 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "ben",
+      "name": "Benin",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ben.svg",
+        "alt": "Flag of Benin"
+      },
+      "region": "Africa",
+      "area": 112622
+    },
+    {
+      "code": "cmr",
+      "name": "Cameroon",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cmr.svg",
+        "alt": "Flag of Cameroon"
+      },
+      "region": "Africa",
+      "area": 475442
+    },
+    {
+      "code": "ner",
+      "name": "Niger",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ner.svg",
+        "alt": "Flag of Niger"
+      },
+      "region": "Africa",
+      "area": 1267000
+    },
+    {
+      "code": "tcd",
+      "name": "Chad",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tcd.svg",
+        "alt": "Flag of Chad"
+      },
+      "region": "Africa",
+      "area": 1284000
+    }
+  ]
+}

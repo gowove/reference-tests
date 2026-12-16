@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "dom",
+      "name": "Dominican Republic",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/dom.svg",
+        "alt": "Flag of Dominican Republic"
+      },
+      "region": "Americas",
+      "area": 48671
+    }
+  ]
+}

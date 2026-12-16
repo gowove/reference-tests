@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "atg",
+    "name": "Antigua and Barbuda",
+    "officialName": "Antigua and Barbuda",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/atg.svg",
+      "alt": "Flag of Antigua and Barbuda"
+    },
+    "capital": [
+      "Saint John's"
+    ],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "area": 442,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "XCD",
+        "name": "Eastern Caribbean dollar"
+      }
+    ],
+    "borders": []
+  }
+}

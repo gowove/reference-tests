@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "usa",
+      "name": "United States",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/usa.svg",
+        "alt": "Flag of United States"
+      },
+      "region": "Americas",
+      "area": 9372610
+    }
+  ]
+}

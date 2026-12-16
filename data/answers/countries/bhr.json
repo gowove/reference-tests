@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "bhr",
+    "name": "Bahrain",
+    "officialName": "Kingdom of Bahrain",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/bhr.svg",
+      "alt": "Flag of Bahrain"
+    },
+    "capital": [
+      "Manama"
+    ],
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "area": 765,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "BHD",
+        "name": "Bahraini dinar"
+      }
+    ],
+    "borders": []
+  }
+}

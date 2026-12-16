@@ -1,0 +1,45 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "blz",
+      "name": "Belize",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/blz.svg",
+        "alt": "Flag of Belize"
+      },
+      "region": "Americas",
+      "area": 22966
+    },
+    {
+      "code": "hnd",
+      "name": "Honduras",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/hnd.svg",
+        "alt": "Flag of Honduras"
+      },
+      "region": "Americas",
+      "area": 112492
+    },
+    {
+      "code": "mex",
+      "name": "Mexico",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mex.svg",
+        "alt": "Flag of Mexico"
+      },
+      "region": "Americas",
+      "area": 1964375
+    },
+    {
+      "code": "slv",
+      "name": "El Salvador",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/slv.svg",
+        "alt": "Flag of El Salvador"
+      },
+      "region": "Americas",
+      "area": 21041
+    }
+  ]
+}

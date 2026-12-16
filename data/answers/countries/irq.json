@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "body": {
+    "code": "irq",
+    "name": "Iraq",
+    "officialName": "Republic of Iraq",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/irq.svg",
+      "alt": "Flag of Iraq"
+    },
+    "capital": [
+      "Baghdad"
+    ],
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "area": 438317,
+    "languages": [
+      "Arabic",
+      "Aramaic",
+      "Sorani"
+    ],
+    "currencies": [
+      {
+        "code": "IQD",
+        "name": "Iraqi dinar"
+      }
+    ],
+    "borders": [
+      "irn",
+      "jor",
+      "kwt",
+      "sau",
+      "syr",
+      "tur"
+    ]
+  }
+}

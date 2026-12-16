@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "body": {
+    "code": "vnm",
+    "name": "Vietnam",
+    "officialName": "Socialist Republic of Vietnam",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/vnm.svg",
+      "alt": "Flag of Vietnam"
+    },
+    "capital": [
+      "Hanoi"
+    ],
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "area": 331212,
+    "languages": [
+      "Vietnamese"
+    ],
+    "currencies": [
+      {
+        "code": "VND",
+        "name": "Vietnamese đồng"
+      }
+    ],
+    "borders": [
+      "chn",
+      "khm",
+      "lao"
+    ]
+  }
+}

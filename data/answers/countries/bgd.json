@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "bgd",
+    "name": "Bangladesh",
+    "officialName": "People's Republic of Bangladesh",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/bgd.svg",
+      "alt": "Flag of Bangladesh"
+    },
+    "capital": [
+      "Dhaka"
+    ],
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "area": 147570,
+    "languages": [
+      "Bengali"
+    ],
+    "currencies": [
+      {
+        "code": "BDT",
+        "name": "Bangladeshi taka"
+      }
+    ],
+    "borders": [
+      "ind",
+      "mmr"
+    ]
+  }
+}

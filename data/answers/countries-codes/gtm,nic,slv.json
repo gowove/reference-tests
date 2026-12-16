@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "gtm",
+      "name": "Guatemala",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gtm.svg",
+        "alt": "Flag of Guatemala"
+      },
+      "region": "Americas",
+      "area": 108889
+    },
+    {
+      "code": "nic",
+      "name": "Nicaragua",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/nic.svg",
+        "alt": "Flag of Nicaragua"
+      },
+      "region": "Americas",
+      "area": 130373
+    },
+    {
+      "code": "slv",
+      "name": "El Salvador",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/slv.svg",
+        "alt": "Flag of El Salvador"
+      },
+      "region": "Americas",
+      "area": 21041
+    }
+  ]
+}

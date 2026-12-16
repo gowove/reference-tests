@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "ben",
+    "name": "Benin",
+    "officialName": "Republic of Benin",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/ben.svg",
+      "alt": "Flag of Benin"
+    },
+    "capital": [
+      "Porto-Novo"
+    ],
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "area": 112622,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "XOF",
+        "name": "West African CFA franc"
+      }
+    ],
+    "borders": [
+      "bfa",
+      "ner",
+      "nga",
+      "tgo"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "jor",
+    "name": "Jordan",
+    "officialName": "Hashemite Kingdom of Jordan",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/jor.svg",
+      "alt": "Flag of Jordan"
+    },
+    "capital": [
+      "Amman"
+    ],
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "area": 89342,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "JOD",
+        "name": "Jordanian dinar"
+      }
+    ],
+    "borders": [
+      "irq",
+      "isr",
+      "pse",
+      "sau",
+      "syr"
+    ]
+  }
+}

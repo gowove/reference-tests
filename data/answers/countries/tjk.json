@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "tjk",
+    "name": "Tajikistan",
+    "officialName": "Republic of Tajikistan",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/tjk.svg",
+      "alt": "Flag of Tajikistan"
+    },
+    "capital": [
+      "Dushanbe"
+    ],
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "area": 143100,
+    "languages": [
+      "Russian",
+      "Tajik"
+    ],
+    "currencies": [
+      {
+        "code": "TJS",
+        "name": "Tajikistani somoni"
+      }
+    ],
+    "borders": [
+      "afg",
+      "chn",
+      "kgz",
+      "uzb"
+    ]
+  }
+}

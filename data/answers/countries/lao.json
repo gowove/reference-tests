@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "lao",
+    "name": "Laos",
+    "officialName": "Lao People's Democratic Republic",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/lao.svg",
+      "alt": "Flag of Laos"
+    },
+    "capital": [
+      "Vientiane"
+    ],
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "area": 236800,
+    "languages": [
+      "Lao"
+    ],
+    "currencies": [
+      {
+        "code": "LAK",
+        "name": "Lao kip"
+      }
+    ],
+    "borders": [
+      "chn",
+      "khm",
+      "mmr",
+      "tha",
+      "vnm"
+    ]
+  }
+}

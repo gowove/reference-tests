@@ -1,0 +1,55 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "cod",
+      "name": "DR Congo",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cod.svg",
+        "alt": "Flag of DR Congo"
+      },
+      "region": "Africa",
+      "area": 2344858
+    },
+    {
+      "code": "ken",
+      "name": "Kenya",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ken.svg",
+        "alt": "Flag of Kenya"
+      },
+      "region": "Africa",
+      "area": 580367
+    },
+    {
+      "code": "rwa",
+      "name": "Rwanda",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/rwa.svg",
+        "alt": "Flag of Rwanda"
+      },
+      "region": "Africa",
+      "area": 26338
+    },
+    {
+      "code": "ssd",
+      "name": "South Sudan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ssd.svg",
+        "alt": "Flag of South Sudan"
+      },
+      "region": "Africa",
+      "area": 619745
+    },
+    {
+      "code": "tza",
+      "name": "Tanzania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tza.svg",
+        "alt": "Flag of Tanzania"
+      },
+      "region": "Africa",
+      "area": 945087
+    }
+  ]
+}

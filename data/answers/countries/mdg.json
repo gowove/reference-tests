@@ -1,0 +1,29 @@
+{
+  "status": 200,
+  "body": {
+    "code": "mdg",
+    "name": "Madagascar",
+    "officialName": "Republic of Madagascar",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/mdg.svg",
+      "alt": "Flag of Madagascar"
+    },
+    "capital": [
+      "Antananarivo"
+    ],
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "area": 587041,
+    "languages": [
+      "French",
+      "Malagasy"
+    ],
+    "currencies": [
+      {
+        "code": "MGA",
+        "name": "Malagasy ariary"
+      }
+    ],
+    "borders": []
+  }
+}

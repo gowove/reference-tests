@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "body": {
+    "code": "guy",
+    "name": "Guyana",
+    "officialName": "Co-operative Republic of Guyana",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/guy.svg",
+      "alt": "Flag of Guyana"
+    },
+    "capital": [
+      "Georgetown"
+    ],
+    "region": "Americas",
+    "subregion": "South America",
+    "area": 214969,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "GYD",
+        "name": "Guyanese dollar"
+      }
+    ],
+    "borders": [
+      "bra",
+      "sur",
+      "ven"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "body": {
+    "code": "prk",
+    "name": "North Korea",
+    "officialName": "Democratic People's Republic of Korea",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/prk.svg",
+      "alt": "Flag of North Korea"
+    },
+    "capital": [
+      "Pyongyang"
+    ],
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "area": 120538,
+    "languages": [
+      "Korean"
+    ],
+    "currencies": [
+      {
+        "code": "KPW",
+        "name": "North Korean won"
+      }
+    ],
+    "borders": [
+      "chn",
+      "kor",
+      "rus"
+    ]
+  }
+}

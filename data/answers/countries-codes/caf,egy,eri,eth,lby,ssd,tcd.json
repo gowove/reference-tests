@@ -1,0 +1,75 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "caf",
+      "name": "Central African Republic",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/caf.svg",
+        "alt": "Flag of Central African Republic"
+      },
+      "region": "Africa",
+      "area": 622984
+    },
+    {
+      "code": "egy",
+      "name": "Egypt",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/egy.svg",
+        "alt": "Flag of Egypt"
+      },
+      "region": "Africa",
+      "area": 1002450
+    },
+    {
+      "code": "eri",
+      "name": "Eritrea",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/eri.svg",
+        "alt": "Flag of Eritrea"
+      },
+      "region": "Africa",
+      "area": 117600
+    },
+    {
+      "code": "eth",
+      "name": "Ethiopia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/eth.svg",
+        "alt": "Flag of Ethiopia"
+      },
+      "region": "Africa",
+      "area": 1104300
+    },
+    {
+      "code": "lby",
+      "name": "Libya",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lby.svg",
+        "alt": "Flag of Libya"
+      },
+      "region": "Africa",
+      "area": 1759540
+    },
+    {
+      "code": "ssd",
+      "name": "South Sudan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ssd.svg",
+        "alt": "Flag of South Sudan"
+      },
+      "region": "Africa",
+      "area": 619745
+    },
+    {
+      "code": "tcd",
+      "name": "Chad",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tcd.svg",
+        "alt": "Flag of Chad"
+      },
+      "region": "Africa",
+      "area": 1284000
+    }
+  ]
+}

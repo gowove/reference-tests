@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "brn",
+      "name": "Brunei",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/brn.svg",
+        "alt": "Flag of Brunei"
+      },
+      "region": "Asia",
+      "area": 5765
+    },
+    {
+      "code": "idn",
+      "name": "Indonesia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/idn.svg",
+        "alt": "Flag of Indonesia"
+      },
+      "region": "Asia",
+      "area": 1904569
+    },
+    {
+      "code": "tha",
+      "name": "Thailand",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tha.svg",
+        "alt": "Flag of Thailand"
+      },
+      "region": "Asia",
+      "area": 513120
+    }
+  ]
+}

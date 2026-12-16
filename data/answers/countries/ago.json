@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "ago",
+    "name": "Angola",
+    "officialName": "Republic of Angola",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/ago.svg",
+      "alt": "Flag of Angola"
+    },
+    "capital": [
+      "Luanda"
+    ],
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "area": 1246700,
+    "languages": [
+      "Portuguese"
+    ],
+    "currencies": [
+      {
+        "code": "AOA",
+        "name": "Angolan kwanza"
+      }
+    ],
+    "borders": [
+      "cod",
+      "cog",
+      "nam",
+      "zmb"
+    ]
+  }
+}

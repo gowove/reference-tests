@@ -1,0 +1,29 @@
+{
+  "status": 200,
+  "body": {
+    "code": "wsm",
+    "name": "Samoa",
+    "officialName": "Independent State of Samoa",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/wsm.svg",
+      "alt": "Flag of Samoa"
+    },
+    "capital": [
+      "Apia"
+    ],
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "area": 2842,
+    "languages": [
+      "English",
+      "Samoan"
+    ],
+    "currencies": [
+      {
+        "code": "WST",
+        "name": "Samoan tālā"
+      }
+    ],
+    "borders": []
+  }
+}

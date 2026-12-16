@@ -1,0 +1,29 @@
+{
+  "status": 200,
+  "body": {
+    "code": "nru",
+    "name": "Nauru",
+    "officialName": "Republic of Nauru",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/nru.svg",
+      "alt": "Flag of Nauru"
+    },
+    "capital": [
+      "Yaren"
+    ],
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "area": 21,
+    "languages": [
+      "English",
+      "Nauru"
+    ],
+    "currencies": [
+      {
+        "code": "AUD",
+        "name": "Australian dollar"
+      }
+    ],
+    "borders": []
+  }
+}

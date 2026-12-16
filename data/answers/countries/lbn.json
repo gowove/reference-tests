@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "body": {
+    "code": "lbn",
+    "name": "Lebanon",
+    "officialName": "Lebanese Republic",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/lbn.svg",
+      "alt": "Flag of Lebanon"
+    },
+    "capital": [
+      "Beirut"
+    ],
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "area": 10452,
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "LBP",
+        "name": "Lebanese pound"
+      }
+    ],
+    "borders": [
+      "isr",
+      "syr"
+    ]
+  }
+}

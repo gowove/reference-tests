@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "can",
+    "name": "Canada",
+    "officialName": "Canada",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/can.svg",
+      "alt": "Flag of Canada"
+    },
+    "capital": [
+      "Ottawa"
+    ],
+    "region": "Americas",
+    "subregion": "North America",
+    "area": 9984670,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "CAD",
+        "name": "Canadian dollar"
+      }
+    ],
+    "borders": [
+      "usa"
+    ]
+  }
+}

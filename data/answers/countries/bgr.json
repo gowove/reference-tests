@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "bgr",
+    "name": "Bulgaria",
+    "officialName": "Republic of Bulgaria",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/bgr.svg",
+      "alt": "Flag of Bulgaria"
+    },
+    "capital": [
+      "Sofia"
+    ],
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "area": 110879,
+    "languages": [
+      "Bulgarian"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "grc",
+      "mkd",
+      "rou",
+      "srb",
+      "tur"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": "mng",
+    "name": "Mongolia",
+    "officialName": "Mongolia",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/mng.svg",
+      "alt": "Flag of Mongolia"
+    },
+    "capital": [
+      "Ulan Bator"
+    ],
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "area": 1564110,
+    "languages": [
+      "Mongolian"
+    ],
+    "currencies": [
+      {
+        "code": "MNT",
+        "name": "Mongolian tögrög"
+      }
+    ],
+    "borders": [
+      "chn",
+      "rus"
+    ]
+  }
+}

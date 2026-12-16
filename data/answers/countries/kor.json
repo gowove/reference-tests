@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "code": "kor",
+    "name": "South Korea",
+    "officialName": "Republic of Korea",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/kor.svg",
+      "alt": "Flag of South Korea"
+    },
+    "capital": [
+      "Seoul"
+    ],
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "area": 100210,
+    "languages": [
+      "Korean"
+    ],
+    "currencies": [
+      {
+        "code": "KRW",
+        "name": "South Korean won"
+      }
+    ],
+    "borders": [
+      "prk"
+    ]
+  }
+}

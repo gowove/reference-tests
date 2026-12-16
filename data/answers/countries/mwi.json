@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "mwi",
+    "name": "Malawi",
+    "officialName": "Republic of Malawi",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/mwi.svg",
+      "alt": "Flag of Malawi"
+    },
+    "capital": [
+      "Lilongwe"
+    ],
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "area": 118484,
+    "languages": [
+      "Chewa",
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "MWK",
+        "name": "Malawian kwacha"
+      }
+    ],
+    "borders": [
+      "moz",
+      "tza",
+      "zmb"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "code": "pcn",
+    "name": "Pitcairn Islands",
+    "officialName": "Pitcairn Group of Islands",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/pcn.svg",
+      "alt": "Flag of Pitcairn Islands"
+    },
+    "capital": [
+      "Adamstown"
+    ],
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "area": 47,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "NZD",
+        "name": "New Zealand dollar"
+      }
+    ],
+    "borders": []
+  }
+}

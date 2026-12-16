@@ -1,0 +1,55 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "and",
+      "name": "Andorra",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/and.svg",
+        "alt": "Flag of Andorra"
+      },
+      "region": "Europe",
+      "area": 468
+    },
+    {
+      "code": "fra",
+      "name": "France",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/fra.svg",
+        "alt": "Flag of France"
+      },
+      "region": "Europe",
+      "area": 551695
+    },
+    {
+      "code": "gib",
+      "name": "Gibraltar",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gib.svg",
+        "alt": "Flag of Gibraltar"
+      },
+      "region": "Europe",
+      "area": 6
+    },
+    {
+      "code": "mar",
+      "name": "Morocco",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mar.svg",
+        "alt": "Flag of Morocco"
+      },
+      "region": "Africa",
+      "area": 446550
+    },
+    {
+      "code": "prt",
+      "name": "Portugal",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/prt.svg",
+        "alt": "Flag of Portugal"
+      },
+      "region": "Europe",
+      "area": 92090
+    }
+  ]
+}

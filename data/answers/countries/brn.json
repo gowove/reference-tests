@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "brn",
+    "name": "Brunei",
+    "officialName": "Nation of Brunei, Abode of Peace",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/brn.svg",
+      "alt": "Flag of Brunei"
+    },
+    "capital": [
+      "Bandar Seri Begawan"
+    ],
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "area": 5765,
+    "languages": [
+      "Malay"
+    ],
+    "currencies": [
+      {
+        "code": "BND",
+        "name": "Brunei dollar"
+      },
+      {
+        "code": "SGD",
+        "name": "Singapore dollar"
+      }
+    ],
+    "borders": [
+      "mys"
+    ]
+  }
+}

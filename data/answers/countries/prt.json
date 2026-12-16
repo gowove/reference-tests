@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "code": "prt",
+    "name": "Portugal",
+    "officialName": "Portuguese Republic",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/prt.svg",
+      "alt": "Flag of Portugal"
+    },
+    "capital": [
+      "Lisbon"
+    ],
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "area": 92090,
+    "languages": [
+      "Portuguese"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "esp"
+    ]
+  }
+}

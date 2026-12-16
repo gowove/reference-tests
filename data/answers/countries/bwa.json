@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "code": "bwa",
+    "name": "Botswana",
+    "officialName": "Republic of Botswana",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/bwa.svg",
+      "alt": "Flag of Botswana"
+    },
+    "capital": [
+      "Gaborone"
+    ],
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "area": 582000,
+    "languages": [
+      "English",
+      "Tswana"
+    ],
+    "currencies": [
+      {
+        "code": "BWP",
+        "name": "Botswana pula"
+      }
+    ],
+    "borders": [
+      "nam",
+      "zaf",
+      "zmb",
+      "zwe"
+    ]
+  }
+}

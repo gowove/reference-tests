@@ -1,0 +1,2505 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "afg",
+      "name": "Afghanistan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/afg.svg",
+        "alt": "Flag of Afghanistan"
+      },
+      "region": "Asia",
+      "area": 652230
+    },
+    {
+      "code": "ala",
+      "name": "Åland Islands",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ala.svg",
+        "alt": "Flag of Åland Islands"
+      },
+      "region": "Europe",
+      "area": 1580
+    },
+    {
+      "code": "alb",
+      "name": "Albania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/alb.svg",
+        "alt": "Flag of Albania"
+      },
+      "region": "Europe",
+      "area": 28748
+    },
+    {
+      "code": "dza",
+      "name": "Algeria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/dza.svg",
+        "alt": "Flag of Algeria"
+      },
+      "region": "Africa",
+      "area": 2381741
+    },
+    {
+      "code": "asm",
+      "name": "American Samoa",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/asm.svg",
+        "alt": "Flag of American Samoa"
+      },
+      "region": "Oceania",
+      "area": 199
+    },
+    {
+      "code": "and",
+      "name": "Andorra",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/and.svg",
+        "alt": "Flag of Andorra"
+      },
+      "region": "Europe",
+      "area": 468
+    },
+    {
+      "code": "ago",
+      "name": "Angola",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ago.svg",
+        "alt": "Flag of Angola"
+      },
+      "region": "Africa",
+      "area": 1246700
+    },
+    {
+      "code": "aia",
+      "name": "Anguilla",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/aia.svg",
+        "alt": "Flag of Anguilla"
+      },
+      "region": "Americas",
+      "area": 91
+    },
+    {
+      "code": "ata",
+      "name": "Antarctica",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ata.svg",
+        "alt": "Flag of Antarctica"
+      },
+      "region": "Antarctic",
+      "area": 14000000
+    },
+    {
+      "code": "atg",
+      "name": "Antigua and Barbuda",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/atg.svg",
+        "alt": "Flag of Antigua and Barbuda"
+      },
+      "region": "Americas",
+      "area": 442
+    },
+    {
+      "code": "arg",
+      "name": "Argentina",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/arg.svg",
+        "alt": "Flag of Argentina"
+      },
+      "region": "Americas",
+      "area": 2780400
+    },
+    {
+      "code": "arm",
+      "name": "Armenia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/arm.svg",
+        "alt": "Flag of Armenia"
+      },
+      "region": "Asia",
+      "area": 29743
+    },
+    {
+      "code": "abw",
+      "name": "Aruba",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/abw.svg",
+        "alt": "Flag of Aruba"
+      },
+      "region": "Americas",
+      "area": 180
+    },
+    {
+      "code": "aus",
+      "name": "Australia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/aus.svg",
+        "alt": "Flag of Australia"
+      },
+      "region": "Oceania",
+      "area": 7692024
+    },
+    {
+      "code": "aut",
+      "name": "Austria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/aut.svg",
+        "alt": "Flag of Austria"
+      },
+      "region": "Europe",
+      "area": 83871
+    },
+    {
+      "code": "aze",
+      "name": "Azerbaijan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/aze.svg",
+        "alt": "Flag of Azerbaijan"
+      },
+      "region": "Asia",
+      "area": 86600
+    },
+    {
+      "code": "bhs",
+      "name": "Bahamas",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bhs.svg",
+        "alt": "Flag of Bahamas"
+      },
+      "region": "Americas",
+      "area": 13943
+    },
+    {
+      "code": "bhr",
+      "name": "Bahrain",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bhr.svg",
+        "alt": "Flag of Bahrain"
+      },
+      "region": "Asia",
+      "area": 765
+    },
+    {
+      "code": "bgd",
+      "name": "Bangladesh",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bgd.svg",
+        "alt": "Flag of Bangladesh"
+      },
+      "region": "Asia",
+      "area": 147570
+    },
+    {
+      "code": "brb",
+      "name": "Barbados",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/brb.svg",
+        "alt": "Flag of Barbados"
+      },
+      "region": "Americas",
+      "area": 430
+    },
+    {
+      "code": "blr",
+      "name": "Belarus",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/blr.svg",
+        "alt": "Flag of Belarus"
+      },
+      "region": "Europe",
+      "area": 207600
+    },
+    {
+      "code": "bel",
+      "name": "Belgium",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bel.svg",
+        "alt": "Flag of Belgium"
+      },
+      "region": "Europe",
+      "area": 30528
+    },
+    {
+      "code": "blz",
+      "name": "Belize",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/blz.svg",
+        "alt": "Flag of Belize"
+      },
+      "region": "Americas",
+      "area": 22966
+    },
+    {
+      "code": "ben",
+      "name": "Benin",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ben.svg",
+        "alt": "Flag of Benin"
+      },
+      "region": "Africa",
+      "area": 112622
+    },
+    {
+      "code": "bmu",
+      "name": "Bermuda",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bmu.svg",
+        "alt": "Flag of Bermuda"
+      },
+      "region": "Americas",
+      "area": 54
+    },
+    {
+      "code": "btn",
+      "name": "Bhutan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/btn.svg",
+        "alt": "Flag of Bhutan"
+      },
+      "region": "Asia",
+      "area": 38394
+    },
+    {
+      "code": "bol",
+      "name": "Bolivia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bol.svg",
+        "alt": "Flag of Bolivia"
+      },
+      "region": "Americas",
+      "area": 1098581
+    },
+    {
+      "code": "bih",
+      "name": "Bosnia and Herzegovina",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bih.svg",
+        "alt": "Flag of Bosnia and Herzegovina"
+      },
+      "region": "Europe",
+      "area": 51209
+    },
+    {
+      "code": "bwa",
+      "name": "Botswana",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bwa.svg",
+        "alt": "Flag of Botswana"
+      },
+      "region": "Africa",
+      "area": 582000
+    },
+    {
+      "code": "bvt",
+      "name": "Bouvet Island",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bvt.svg",
+        "alt": "Flag of Bouvet Island"
+      },
+      "region": "Antarctic",
+      "area": 49
+    },
+    {
+      "code": "bra",
+      "name": "Brazil",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bra.svg",
+        "alt": "Flag of Brazil"
+      },
+      "region": "Americas",
+      "area": 8515767
+    },
+    {
+      "code": "iot",
+      "name": "British Indian Ocean Territory",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/iot.svg",
+        "alt": "Flag of British Indian Ocean Territory"
+      },
+      "region": "Africa",
+      "area": 60
+    },
+    {
+      "code": "vgb",
+      "name": "British Virgin Islands",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/vgb.svg",
+        "alt": "Flag of British Virgin Islands"
+      },
+      "region": "Americas",
+      "area": 151
+    },
+    {
+      "code": "brn",
+      "name": "Brunei",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/brn.svg",
+        "alt": "Flag of Brunei"
+      },
+      "region": "Asia",
+      "area": 5765
+    },
+    {
+      "code": "bgr",
+      "name": "Bulgaria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bgr.svg",
+        "alt": "Flag of Bulgaria"
+      },
+      "region": "Europe",
+      "area": 110879
+    },
+    {
+      "code": "bfa",
+      "name": "Burkina Faso",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bfa.svg",
+        "alt": "Flag of Burkina Faso"
+      },
+      "region": "Africa",
+      "area": 272967
+    },
+    {
+      "code": "bdi",
+      "name": "Burundi",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bdi.svg",
+        "alt": "Flag of Burundi"
+      },
+      "region": "Africa",
+      "area": 27834
+    },
+    {
+      "code": "khm",
+      "name": "Cambodia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/khm.svg",
+        "alt": "Flag of Cambodia"
+      },
+      "region": "Asia",
+      "area": 181035
+    },
+    {
+      "code": "cmr",
+      "name": "Cameroon",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cmr.svg",
+        "alt": "Flag of Cameroon"
+      },
+      "region": "Africa",
+      "area": 475442
+    },
+    {
+      "code": "can",
+      "name": "Canada",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/can.svg",
+        "alt": "Flag of Canada"
+      },
+      "region": "Americas",
+      "area": 9984670
+    },
+    {
+      "code": "cpv",
+      "name": "Cape Verde",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cpv.svg",
+        "alt": "Flag of Cape Verde"
+      },
+      "region": "Africa",
+      "area": 4033
+    },
+    {
+      "code": "bes",
+      "name": "Caribbean Netherlands",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bes.svg",
+        "alt": "Flag of Caribbean Netherlands"
+      },
+      "region": "Americas",
+      "area": 328
+    },
+    {
+      "code": "cym",
+      "name": "Cayman Islands",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cym.svg",
+        "alt": "Flag of Cayman Islands"
+      },
+      "region": "Americas",
+      "area": 264
+    },
+    {
+      "code": "caf",
+      "name": "Central African Republic",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/caf.svg",
+        "alt": "Flag of Central African Republic"
+      },
+      "region": "Africa",
+      "area": 622984
+    },
+    {
+      "code": "tcd",
+      "name": "Chad",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tcd.svg",
+        "alt": "Flag of Chad"
+      },
+      "region": "Africa",
+      "area": 1284000
+    },
+    {
+      "code": "chl",
+      "name": "Chile",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/chl.svg",
+        "alt": "Flag of Chile"
+      },
+      "region": "Americas",
+      "area": 756102
+    },
+    {
+      "code": "chn",
+      "name": "China",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/chn.svg",
+        "alt": "Flag of China"
+      },
+      "region": "Asia",
+      "area": 9706961
+    },
+    {
+      "code": "cxr",
+      "name": "Christmas Island",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cxr.svg",
+        "alt": "Flag of Christmas Island"
+      },
+      "region": "Oceania",
+      "area": 135
+    },
+    {
+      "code": "cck",
+      "name": "Cocos (Keeling) Islands",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cck.svg",
+        "alt": "Flag of Cocos (Keeling) Islands"
+      },
+      "region": "Oceania",
+      "area": 14
+    },
+    {
+      "code": "col",
+      "name": "Colombia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/col.svg",
+        "alt": "Flag of Colombia"
+      },
+      "region": "Americas",
+      "area": 1141748
+    },
+    {
+      "code": "com",
+      "name": "Comoros",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/com.svg",
+        "alt": "Flag of Comoros"
+      },
+      "region": "Africa",
+      "area": 1862
+    },
+    {
+      "code": "cog",
+      "name": "Congo",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cog.svg",
+        "alt": "Flag of Congo"
+      },
+      "region": "Africa",
+      "area": 342000
+    },
+    {
+      "code": "cok",
+      "name": "Cook Islands",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cok.svg",
+        "alt": "Flag of Cook Islands"
+      },
+      "region": "Oceania",
+      "area": 236
+    },
+    {
+      "code": "cri",
+      "name": "Costa Rica",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cri.svg",
+        "alt": "Flag of Costa Rica"
+      },
+      "region": "Americas",
+      "area": 51100
+    },
+    {
+      "code": "hrv",
+      "name": "Croatia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/hrv.svg",
+        "alt": "Flag of Croatia"
+      },
+      "region": "Europe",
+      "area": 56594
+    },
+    {
+      "code": "cub",
+      "name": "Cuba",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cub.svg",
+        "alt": "Flag of Cuba"
+      },
+      "region": "Americas",
+      "area": 109884
+    },
+    {
+      "code": "cuw",
+      "name": "Curaçao",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cuw.svg",
+        "alt": "Flag of Curaçao"
+      },
+      "region": "Americas",
+      "area": 444
+    },
+    {
+      "code": "cyp",
+      "name": "Cyprus",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cyp.svg",
+        "alt": "Flag of Cyprus"
+      },
+      "region": "Europe",
+      "area": 9251
+    },
+    {
+      "code": "cze",
+      "name": "Czechia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cze.svg",
+        "alt": "Flag of Czechia"
+      },
+      "region": "Europe",
+      "area": 78865
+    },
+    {
+      "code": "dnk",
+      "name": "Denmark",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/dnk.svg",
+        "alt": "Flag of Denmark"
+      },
+      "region": "Europe",
+      "area": 43094
+    },
+    {
+      "code": "dji",
+      "name": "Djibouti",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/dji.svg",
+        "alt": "Flag of Djibouti"
+      },
+      "region": "Africa",
+      "area": 23200
+    },
+    {
+      "code": "dma",
+      "name": "Dominica",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/dma.svg",
+        "alt": "Flag of Dominica"
+      },
+      "region": "Americas",
+      "area": 751
+    },
+    {
+      "code": "dom",
+      "name": "Dominican Republic",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/dom.svg",
+        "alt": "Flag of Dominican Republic"
+      },
+      "region": "Americas",
+      "area": 48671
+    },
+    {
+      "code": "cod",
+      "name": "DR Congo",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cod.svg",
+        "alt": "Flag of DR Congo"
+      },
+      "region": "Africa",
+      "area": 2344858
+    },
+    {
+      "code": "ecu",
+      "name": "Ecuador",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ecu.svg",
+        "alt": "Flag of Ecuador"
+      },
+      "region": "Americas",
+      "area": 276841
+    },
+    {
+      "code": "egy",
+      "name": "Egypt",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/egy.svg",
+        "alt": "Flag of Egypt"
+      },
+      "region": "Africa",
+      "area": 1002450
+    },
+    {
+      "code": "slv",
+      "name": "El Salvador",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/slv.svg",
+        "alt": "Flag of El Salvador"
+      },
+      "region": "Americas",
+      "area": 21041
+    },
+    {
+      "code": "gnq",
+      "name": "Equatorial Guinea",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gnq.svg",
+        "alt": "Flag of Equatorial Guinea"
+      },
+      "region": "Africa",
+      "area": 28051
+    },
+    {
+      "code": "eri",
+      "name": "Eritrea",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/eri.svg",
+        "alt": "Flag of Eritrea"
+      },
+      "region": "Africa",
+      "area": 117600
+    },
+    {
+      "code": "est",
+      "name": "Estonia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/est.svg",
+        "alt": "Flag of Estonia"
+      },
+      "region": "Europe",
+      "area": 45227
+    },
+    {
+      "code": "swz",
+      "name": "Eswatini",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/swz.svg",
+        "alt": "Flag of Eswatini"
+      },
+      "region": "Africa",
+      "area": 17364
+    },
+    {
+      "code": "eth",
+      "name": "Ethiopia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/eth.svg",
+        "alt": "Flag of Ethiopia"
+      },
+      "region": "Africa",
+      "area": 1104300
+    },
+    {
+      "code": "flk",
+      "name": "Falkland Islands",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/flk.svg",
+        "alt": "Flag of Falkland Islands"
+      },
+      "region": "Americas",
+      "area": 12173
+    },
+    {
+      "code": "fro",
+      "name": "Faroe Islands",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/fro.svg",
+        "alt": "Flag of Faroe Islands"
+      },
+      "region": "Europe",
+      "area": 1393
+    },
+    {
+      "code": "fji",
+      "name": "Fiji",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/fji.svg",
+        "alt": "Flag of Fiji"
+      },
+      "region": "Oceania",
+      "area": 18272
+    },
+    {
+      "code": "fin",
+      "name": "Finland",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/fin.svg",
+        "alt": "Flag of Finland"
+      },
+      "region": "Europe",
+      "area": 338424
+    },
+    {
+      "code": "fra",
+      "name": "France",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/fra.svg",
+        "alt": "Flag of France"
+      },
+      "region": "Europe",
+      "area": 551695
+    },
+    {
+      "code": "guf",
+      "name": "French Guiana",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/guf.svg",
+        "alt": "Flag of French Guiana"
+      },
+      "region": "Americas",
+      "area": 83534
+    },
+    {
+      "code": "pyf",
+      "name": "French Polynesia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/pyf.svg",
+        "alt": "Flag of French Polynesia"
+      },
+      "region": "Oceania",
+      "area": 4167
+    },
+    {
+      "code": "atf",
+      "name": "French Southern and Antarctic Lands",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/atf.svg",
+        "alt": "Flag of French Southern and Antarctic Lands"
+      },
+      "region": "Antarctic",
+      "area": 7747
+    },
+    {
+      "code": "gab",
+      "name": "Gabon",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gab.svg",
+        "alt": "Flag of Gabon"
+      },
+      "region": "Africa",
+      "area": 267668
+    },
+    {
+      "code": "gmb",
+      "name": "Gambia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gmb.svg",
+        "alt": "Flag of Gambia"
+      },
+      "region": "Africa",
+      "area": 10689
+    },
+    {
+      "code": "geo",
+      "name": "Georgia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/geo.svg",
+        "alt": "Flag of Georgia"
+      },
+      "region": "Asia",
+      "area": 69700
+    },
+    {
+      "code": "deu",
+      "name": "Germany",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/deu.svg",
+        "alt": "Flag of Germany"
+      },
+      "region": "Europe",
+      "area": 357114
+    },
+    {
+      "code": "gha",
+      "name": "Ghana",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gha.svg",
+        "alt": "Flag of Ghana"
+      },
+      "region": "Africa",
+      "area": 238533
+    },
+    {
+      "code": "gib",
+      "name": "Gibraltar",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gib.svg",
+        "alt": "Flag of Gibraltar"
+      },
+      "region": "Europe",
+      "area": 6
+    },
+    {
+      "code": "grc",
+      "name": "Greece",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/grc.svg",
+        "alt": "Flag of Greece"
+      },
+      "region": "Europe",
+      "area": 131990
+    },
+    {
+      "code": "grl",
+      "name": "Greenland",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/grl.svg",
+        "alt": "Flag of Greenland"
+      },
+      "region": "Americas",
+      "area": 2166086
+    },
+    {
+      "code": "grd",
+      "name": "Grenada",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/grd.svg",
+        "alt": "Flag of Grenada"
+      },
+      "region": "Americas",
+      "area": 344
+    },
+    {
+      "code": "glp",
+      "name": "Guadeloupe",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/glp.svg",
+        "alt": "Flag of Guadeloupe"
+      },
+      "region": "Americas",
+      "area": 1628
+    },
+    {
+      "code": "gum",
+      "name": "Guam",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gum.svg",
+        "alt": "Flag of Guam"
+      },
+      "region": "Oceania",
+      "area": 549
+    },
+    {
+      "code": "gtm",
+      "name": "Guatemala",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gtm.svg",
+        "alt": "Flag of Guatemala"
+      },
+      "region": "Americas",
+      "area": 108889
+    },
+    {
+      "code": "ggy",
+      "name": "Guernsey",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ggy.svg",
+        "alt": "Flag of Guernsey"
+      },
+      "region": "Europe",
+      "area": 78
+    },
+    {
+      "code": "gin",
+      "name": "Guinea",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gin.svg",
+        "alt": "Flag of Guinea"
+      },
+      "region": "Africa",
+      "area": 245857
+    },
+    {
+      "code": "gnb",
+      "name": "Guinea-Bissau",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gnb.svg",
+        "alt": "Flag of Guinea-Bissau"
+      },
+      "region": "Africa",
+      "area": 36125
+    },
+    {
+      "code": "guy",
+      "name": "Guyana",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/guy.svg",
+        "alt": "Flag of Guyana"
+      },
+      "region": "Americas",
+      "area": 214969
+    },
+    {
+      "code": "hti",
+      "name": "Haiti",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/hti.svg",
+        "alt": "Flag of Haiti"
+      },
+      "region": "Americas",
+      "area": 27750
+    },
+    {
+      "code": "hmd",
+      "name": "Heard Island and McDonald Islands",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/hmd.svg",
+        "alt": "Flag of Heard Island and McDonald Islands"
+      },
+      "region": "Antarctic",
+      "area": 412
+    },
+    {
+      "code": "hnd",
+      "name": "Honduras",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/hnd.svg",
+        "alt": "Flag of Honduras"
+      },
+      "region": "Americas",
+      "area": 112492
+    },
+    {
+      "code": "hkg",
+      "name": "Hong Kong",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/hkg.svg",
+        "alt": "Flag of Hong Kong"
+      },
+      "region": "Asia",
+      "area": 1104
+    },
+    {
+      "code": "hun",
+      "name": "Hungary",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/hun.svg",
+        "alt": "Flag of Hungary"
+      },
+      "region": "Europe",
+      "area": 93028
+    },
+    {
+      "code": "isl",
+      "name": "Iceland",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/isl.svg",
+        "alt": "Flag of Iceland"
+      },
+      "region": "Europe",
+      "area": 103000
+    },
+    {
+      "code": "ind",
+      "name": "India",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ind.svg",
+        "alt": "Flag of India"
+      },
+      "region": "Asia",
+      "area": 3287590
+    },
+    {
+      "code": "idn",
+      "name": "Indonesia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/idn.svg",
+        "alt": "Flag of Indonesia"
+      },
+      "region": "Asia",
+      "area": 1904569
+    },
+    {
+      "code": "irn",
+      "name": "Iran",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/irn.svg",
+        "alt": "Flag of Iran"
+      },
+      "region": "Asia",
+      "area": 1648195
+    },
+    {
+      "code": "irq",
+      "name": "Iraq",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/irq.svg",
+        "alt": "Flag of Iraq"
+      },
+      "region": "Asia",
+      "area": 438317
+    },
+    {
+      "code": "irl",
+      "name": "Ireland",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/irl.svg",
+        "alt": "Flag of Ireland"
+      },
+      "region": "Europe",
+      "area": 70273
+    },
+    {
+      "code": "imn",
+      "name": "Isle of Man",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/imn.svg",
+        "alt": "Flag of Isle of Man"
+      },
+      "region": "Europe",
+      "area": 572
+    },
+    {
+      "code": "isr",
+      "name": "Israel",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/isr.svg",
+        "alt": "Flag of Israel"
+      },
+      "region": "Asia",
+      "area": 20770
+    },
+    {
+      "code": "ita",
+      "name": "Italy",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ita.svg",
+        "alt": "Flag of Italy"
+      },
+      "region": "Europe",
+      "area": 301336
+    },
+    {
+      "code": "civ",
+      "name": "Ivory Coast",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/civ.svg",
+        "alt": "Flag of Ivory Coast"
+      },
+      "region": "Africa",
+      "area": 322463
+    },
+    {
+      "code": "jam",
+      "name": "Jamaica",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/jam.svg",
+        "alt": "Flag of Jamaica"
+      },
+      "region": "Americas",
+      "area": 10991
+    },
+    {
+      "code": "jpn",
+      "name": "Japan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/jpn.svg",
+        "alt": "Flag of Japan"
+      },
+      "region": "Asia",
+      "area": 377930
+    },
+    {
+      "code": "jey",
+      "name": "Jersey",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/jey.svg",
+        "alt": "Flag of Jersey"
+      },
+      "region": "Europe",
+      "area": 116
+    },
+    {
+      "code": "jor",
+      "name": "Jordan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/jor.svg",
+        "alt": "Flag of Jordan"
+      },
+      "region": "Asia",
+      "area": 89342
+    },
+    {
+      "code": "kaz",
+      "name": "Kazakhstan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/kaz.svg",
+        "alt": "Flag of Kazakhstan"
+      },
+      "region": "Asia",
+      "area": 2724900
+    },
+    {
+      "code": "ken",
+      "name": "Kenya",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ken.svg",
+        "alt": "Flag of Kenya"
+      },
+      "region": "Africa",
+      "area": 580367
+    },
+    {
+      "code": "kir",
+      "name": "Kiribati",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/kir.svg",
+        "alt": "Flag of Kiribati"
+      },
+      "region": "Oceania",
+      "area": 811
+    },
+    {
+      "code": "unk",
+      "name": "Kosovo",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/unk.svg",
+        "alt": "Flag of Kosovo"
+      },
+      "region": "Europe",
+      "area": 10908
+    },
+    {
+      "code": "kwt",
+      "name": "Kuwait",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/kwt.svg",
+        "alt": "Flag of Kuwait"
+      },
+      "region": "Asia",
+      "area": 17818
+    },
+    {
+      "code": "kgz",
+      "name": "Kyrgyzstan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/kgz.svg",
+        "alt": "Flag of Kyrgyzstan"
+      },
+      "region": "Asia",
+      "area": 199951
+    },
+    {
+      "code": "lao",
+      "name": "Laos",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lao.svg",
+        "alt": "Flag of Laos"
+      },
+      "region": "Asia",
+      "area": 236800
+    },
+    {
+      "code": "lva",
+      "name": "Latvia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lva.svg",
+        "alt": "Flag of Latvia"
+      },
+      "region": "Europe",
+      "area": 64559
+    },
+    {
+      "code": "lbn",
+      "name": "Lebanon",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lbn.svg",
+        "alt": "Flag of Lebanon"
+      },
+      "region": "Asia",
+      "area": 10452
+    },
+    {
+      "code": "lso",
+      "name": "Lesotho",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lso.svg",
+        "alt": "Flag of Lesotho"
+      },
+      "region": "Africa",
+      "area": 30355
+    },
+    {
+      "code": "lbr",
+      "name": "Liberia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lbr.svg",
+        "alt": "Flag of Liberia"
+      },
+      "region": "Africa",
+      "area": 111369
+    },
+    {
+      "code": "lby",
+      "name": "Libya",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lby.svg",
+        "alt": "Flag of Libya"
+      },
+      "region": "Africa",
+      "area": 1759540
+    },
+    {
+      "code": "lie",
+      "name": "Liechtenstein",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lie.svg",
+        "alt": "Flag of Liechtenstein"
+      },
+      "region": "Europe",
+      "area": 160
+    },
+    {
+      "code": "ltu",
+      "name": "Lithuania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ltu.svg",
+        "alt": "Flag of Lithuania"
+      },
+      "region": "Europe",
+      "area": 65300
+    },
+    {
+      "code": "lux",
+      "name": "Luxembourg",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lux.svg",
+        "alt": "Flag of Luxembourg"
+      },
+      "region": "Europe",
+      "area": 2586
+    },
+    {
+      "code": "mac",
+      "name": "Macau",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mac.svg",
+        "alt": "Flag of Macau"
+      },
+      "region": "Asia",
+      "area": 30
+    },
+    {
+      "code": "mdg",
+      "name": "Madagascar",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mdg.svg",
+        "alt": "Flag of Madagascar"
+      },
+      "region": "Africa",
+      "area": 587041
+    },
+    {
+      "code": "mwi",
+      "name": "Malawi",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mwi.svg",
+        "alt": "Flag of Malawi"
+      },
+      "region": "Africa",
+      "area": 118484
+    },
+    {
+      "code": "mys",
+      "name": "Malaysia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mys.svg",
+        "alt": "Flag of Malaysia"
+      },
+      "region": "Asia",
+      "area": 330803
+    },
+    {
+      "code": "mdv",
+      "name": "Maldives",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mdv.svg",
+        "alt": "Flag of Maldives"
+      },
+      "region": "Asia",
+      "area": 300
+    },
+    {
+      "code": "mli",
+      "name": "Mali",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mli.svg",
+        "alt": "Flag of Mali"
+      },
+      "region": "Africa",
+      "area": 1240192
+    },
+    {
+      "code": "mlt",
+      "name": "Malta",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mlt.svg",
+        "alt": "Flag of Malta"
+      },
+      "region": "Europe",
+      "area": 316
+    },
+    {
+      "code": "mhl",
+      "name": "Marshall Islands",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mhl.svg",
+        "alt": "Flag of Marshall Islands"
+      },
+      "region": "Oceania",
+      "area": 181
+    },
+    {
+      "code": "mtq",
+      "name": "Martinique",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mtq.svg",
+        "alt": "Flag of Martinique"
+      },
+      "region": "Americas",
+      "area": 1128
+    },
+    {
+      "code": "mrt",
+      "name": "Mauritania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mrt.svg",
+        "alt": "Flag of Mauritania"
+      },
+      "region": "Africa",
+      "area": 1030700
+    },
+    {
+      "code": "mus",
+      "name": "Mauritius",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mus.svg",
+        "alt": "Flag of Mauritius"
+      },
+      "region": "Africa",
+      "area": 2040
+    },
+    {
+      "code": "myt",
+      "name": "Mayotte",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/myt.svg",
+        "alt": "Flag of Mayotte"
+      },
+      "region": "Africa",
+      "area": 374
+    },
+    {
+      "code": "mex",
+      "name": "Mexico",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mex.svg",
+        "alt": "Flag of Mexico"
+      },
+      "region": "Americas",
+      "area": 1964375
+    },
+    {
+      "code": "fsm",
+      "name": "Micronesia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/fsm.svg",
+        "alt": "Flag of Micronesia"
+      },
+      "region": "Oceania",
+      "area": 702
+    },
+    {
+      "code": "mda",
+      "name": "Moldova",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mda.svg",
+        "alt": "Flag of Moldova"
+      },
+      "region": "Europe",
+      "area": 33846
+    },
+    {
+      "code": "mco",
+      "name": "Monaco",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mco.svg",
+        "alt": "Flag of Monaco"
+      },
+      "region": "Europe",
+      "area": 2.02
+    },
+    {
+      "code": "mng",
+      "name": "Mongolia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mng.svg",
+        "alt": "Flag of Mongolia"
+      },
+      "region": "Asia",
+      "area": 1564110
+    },
+    {
+      "code": "mne",
+      "name": "Montenegro",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mne.svg",
+        "alt": "Flag of Montenegro"
+      },
+      "region": "Europe",
+      "area": 13812
+    },
+    {
+      "code": "msr",
+      "name": "Montserrat",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/msr.svg",
+        "alt": "Flag of Montserrat"
+      },
+      "region": "Americas",
+      "area": 102
+    },
+    {
+      "code": "mar",
+      "name": "Morocco",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mar.svg",
+        "alt": "Flag of Morocco"
+      },
+      "region": "Africa",
+      "area": 446550
+    },
+    {
+      "code": "moz",
+      "name": "Mozambique",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/moz.svg",
+        "alt": "Flag of Mozambique"
+      },
+      "region": "Africa",
+      "area": 801590
+    },
+    {
+      "code": "mmr",
+      "name": "Myanmar",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mmr.svg",
+        "alt": "Flag of Myanmar"
+      },
+      "region": "Asia",
+      "area": 676578
+    },
+    {
+      "code": "nam",
+      "name": "Namibia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/nam.svg",
+        "alt": "Flag of Namibia"
+      },
+      "region": "Africa",
+      "area": 825615
+    },
+    {
+      "code": "nru",
+      "name": "Nauru",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/nru.svg",
+        "alt": "Flag of Nauru"
+      },
+      "region": "Oceania",
+      "area": 21
+    },
+    {
+      "code": "npl",
+      "name": "Nepal",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/npl.svg",
+        "alt": "Flag of Nepal"
+      },
+      "region": "Asia",
+      "area": 147181
+    },
+    {
+      "code": "nld",
+      "name": "Netherlands",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/nld.svg",
+        "alt": "Flag of Netherlands"
+      },
+      "region": "Europe",
+      "area": 41850
+    },
+    {
+      "code": "ncl",
+      "name": "New Caledonia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ncl.svg",
+        "alt": "Flag of New Caledonia"
+      },
+      "region": "Oceania",
+      "area": 18575
+    },
+    {
+      "code": "nzl",
+      "name": "New Zealand",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/nzl.svg",
+        "alt": "Flag of New Zealand"
+      },
+      "region": "Oceania",
+      "area": 270467
+    },
+    {
+      "code": "nic",
+      "name": "Nicaragua",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/nic.svg",
+        "alt": "Flag of Nicaragua"
+      },
+      "region": "Americas",
+      "area": 130373
+    },
+    {
+      "code": "ner",
+      "name": "Niger",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ner.svg",
+        "alt": "Flag of Niger"
+      },
+      "region": "Africa",
+      "area": 1267000
+    },
+    {
+      "code": "nga",
+      "name": "Nigeria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/nga.svg",
+        "alt": "Flag of Nigeria"
+      },
+      "region": "Africa",
+      "area": 923768
+    },
+    {
+      "code": "niu",
+      "name": "Niue",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/niu.svg",
+        "alt": "Flag of Niue"
+      },
+      "region": "Oceania",
+      "area": 260
+    },
+    {
+      "code": "nfk",
+      "name": "Norfolk Island",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/nfk.svg",
+        "alt": "Flag of Norfolk Island"
+      },
+      "region": "Oceania",
+      "area": 36
+    },
+    {
+      "code": "prk",
+      "name": "North Korea",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/prk.svg",
+        "alt": "Flag of North Korea"
+      },
+      "region": "Asia",
+      "area": 120538
+    },
+    {
+      "code": "mkd",
+      "name": "North Macedonia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mkd.svg",
+        "alt": "Flag of North Macedonia"
+      },
+      "region": "Europe",
+      "area": 25713
+    },
+    {
+      "code": "mnp",
+      "name": "Northern Mariana Islands",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mnp.svg",
+        "alt": "Flag of Northern Mariana Islands"
+      },
+      "region": "Oceania",
+      "area": 464
+    },
+    {
+      "code": "nor",
+      "name": "Norway",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/nor.svg",
+        "alt": "Flag of Norway"
+      },
+      "region": "Europe",
+      "area": 323802
+    },
+    {
+      "code": "omn",
+      "name": "Oman",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/omn.svg",
+        "alt": "Flag of Oman"
+      },
+      "region": "Asia",
+      "area": 309500
+    },
+    {
+      "code": "pak",
+      "name": "Pakistan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/pak.svg",
+        "alt": "Flag of Pakistan"
+      },
+      "region": "Asia",
+      "area": 881912
+    },
+    {
+      "code": "plw",
+      "name": "Palau",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/plw.svg",
+        "alt": "Flag of Palau"
+      },
+      "region": "Oceania",
+      "area": 459
+    },
+    {
+      "code": "pse",
+      "name": "Palestine",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/pse.svg",
+        "alt": "Flag of Palestine"
+      },
+      "region": "Asia",
+      "area": 6220
+    },
+    {
+      "code": "pan",
+      "name": "Panama",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/pan.svg",
+        "alt": "Flag of Panama"
+      },
+      "region": "Americas",
+      "area": 75417
+    },
+    {
+      "code": "png",
+      "name": "Papua New Guinea",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/png.svg",
+        "alt": "Flag of Papua New Guinea"
+      },
+      "region": "Oceania",
+      "area": 462840
+    },
+    {
+      "code": "pry",
+      "name": "Paraguay",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/pry.svg",
+        "alt": "Flag of Paraguay"
+      },
+      "region": "Americas",
+      "area": 406752
+    },
+    {
+      "code": "per",
+      "name": "Peru",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/per.svg",
+        "alt": "Flag of Peru"
+      },
+      "region": "Americas",
+      "area": 1285216
+    },
+    {
+      "code": "phl",
+      "name": "Philippines",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/phl.svg",
+        "alt": "Flag of Philippines"
+      },
+      "region": "Asia",
+      "area": 342353
+    },
+    {
+      "code": "pcn",
+      "name": "Pitcairn Islands",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/pcn.svg",
+        "alt": "Flag of Pitcairn Islands"
+      },
+      "region": "Oceania",
+      "area": 47
+    },
+    {
+      "code": "pol",
+      "name": "Poland",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/pol.svg",
+        "alt": "Flag of Poland"
+      },
+      "region": "Europe",
+      "area": 312679
+    },
+    {
+      "code": "prt",
+      "name": "Portugal",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/prt.svg",
+        "alt": "Flag of Portugal"
+      },
+      "region": "Europe",
+      "area": 92090
+    },
+    {
+      "code": "pri",
+      "name": "Puerto Rico",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/pri.svg",
+        "alt": "Flag of Puerto Rico"
+      },
+      "region": "Americas",
+      "area": 8870
+    },
+    {
+      "code": "qat",
+      "name": "Qatar",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/qat.svg",
+        "alt": "Flag of Qatar"
+      },
+      "region": "Asia",
+      "area": 11586
+    },
+    {
+      "code": "reu",
+      "name": "Réunion",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/reu.svg",
+        "alt": "Flag of Réunion"
+      },
+      "region": "Africa",
+      "area": 2511
+    },
+    {
+      "code": "rou",
+      "name": "Romania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/rou.svg",
+        "alt": "Flag of Romania"
+      },
+      "region": "Europe",
+      "area": 238391
+    },
+    {
+      "code": "rus",
+      "name": "Russia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/rus.svg",
+        "alt": "Flag of Russia"
+      },
+      "region": "Europe",
+      "area": 17098242
+    },
+    {
+      "code": "rwa",
+      "name": "Rwanda",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/rwa.svg",
+        "alt": "Flag of Rwanda"
+      },
+      "region": "Africa",
+      "area": 26338
+    },
+    {
+      "code": "blm",
+      "name": "Saint Barthélemy",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/blm.svg",
+        "alt": "Flag of Saint Barthélemy"
+      },
+      "region": "Americas",
+      "area": 21
+    },
+    {
+      "code": "shn",
+      "name": "Saint Helena, Ascension and Tristan da Cunha",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/shn.svg",
+        "alt": "Flag of Saint Helena, Ascension and Tristan da Cunha"
+      },
+      "region": "Africa",
+      "area": 394
+    },
+    {
+      "code": "kna",
+      "name": "Saint Kitts and Nevis",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/kna.svg",
+        "alt": "Flag of Saint Kitts and Nevis"
+      },
+      "region": "Americas",
+      "area": 261
+    },
+    {
+      "code": "lca",
+      "name": "Saint Lucia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lca.svg",
+        "alt": "Flag of Saint Lucia"
+      },
+      "region": "Americas",
+      "area": 616
+    },
+    {
+      "code": "maf",
+      "name": "Saint Martin",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/maf.svg",
+        "alt": "Flag of Saint Martin"
+      },
+      "region": "Americas",
+      "area": 53
+    },
+    {
+      "code": "spm",
+      "name": "Saint Pierre and Miquelon",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/spm.svg",
+        "alt": "Flag of Saint Pierre and Miquelon"
+      },
+      "region": "Americas",
+      "area": 242
+    },
+    {
+      "code": "vct",
+      "name": "Saint Vincent and the Grenadines",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/vct.svg",
+        "alt": "Flag of Saint Vincent and the Grenadines"
+      },
+      "region": "Americas",
+      "area": 389
+    },
+    {
+      "code": "wsm",
+      "name": "Samoa",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/wsm.svg",
+        "alt": "Flag of Samoa"
+      },
+      "region": "Oceania",
+      "area": 2842
+    },
+    {
+      "code": "smr",
+      "name": "San Marino",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/smr.svg",
+        "alt": "Flag of San Marino"
+      },
+      "region": "Europe",
+      "area": 61
+    },
+    {
+      "code": "stp",
+      "name": "São Tomé and Príncipe",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/stp.svg",
+        "alt": "Flag of São Tomé and Príncipe"
+      },
+      "region": "Africa",
+      "area": 964
+    },
+    {
+      "code": "sau",
+      "name": "Saudi Arabia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sau.svg",
+        "alt": "Flag of Saudi Arabia"
+      },
+      "region": "Asia",
+      "area": 2149690
+    },
+    {
+      "code": "sen",
+      "name": "Senegal",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sen.svg",
+        "alt": "Flag of Senegal"
+      },
+      "region": "Africa",
+      "area": 196722
+    },
+    {
+      "code": "srb",
+      "name": "Serbia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/srb.svg",
+        "alt": "Flag of Serbia"
+      },
+      "region": "Europe",
+      "area": 88361
+    },
+    {
+      "code": "syc",
+      "name": "Seychelles",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/syc.svg",
+        "alt": "Flag of Seychelles"
+      },
+      "region": "Africa",
+      "area": 452
+    },
+    {
+      "code": "sle",
+      "name": "Sierra Leone",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sle.svg",
+        "alt": "Flag of Sierra Leone"
+      },
+      "region": "Africa",
+      "area": 71740
+    },
+    {
+      "code": "sgp",
+      "name": "Singapore",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sgp.svg",
+        "alt": "Flag of Singapore"
+      },
+      "region": "Asia",
+      "area": 710
+    },
+    {
+      "code": "sxm",
+      "name": "Sint Maarten",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sxm.svg",
+        "alt": "Flag of Sint Maarten"
+      },
+      "region": "Americas",
+      "area": 34
+    },
+    {
+      "code": "svk",
+      "name": "Slovakia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/svk.svg",
+        "alt": "Flag of Slovakia"
+      },
+      "region": "Europe",
+      "area": 49037
+    },
+    {
+      "code": "svn",
+      "name": "Slovenia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/svn.svg",
+        "alt": "Flag of Slovenia"
+      },
+      "region": "Europe",
+      "area": 20273
+    },
+    {
+      "code": "slb",
+      "name": "Solomon Islands",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/slb.svg",
+        "alt": "Flag of Solomon Islands"
+      },
+      "region": "Oceania",
+      "area": 28896
+    },
+    {
+      "code": "som",
+      "name": "Somalia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/som.svg",
+        "alt": "Flag of Somalia"
+      },
+      "region": "Africa",
+      "area": 637657
+    },
+    {
+      "code": "zaf",
+      "name": "South Africa",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/zaf.svg",
+        "alt": "Flag of South Africa"
+      },
+      "region": "Africa",
+      "area": 1221037
+    },
+    {
+      "code": "sgs",
+      "name": "South Georgia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sgs.svg",
+        "alt": "Flag of South Georgia"
+      },
+      "region": "Antarctic",
+      "area": 3903
+    },
+    {
+      "code": "kor",
+      "name": "South Korea",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/kor.svg",
+        "alt": "Flag of South Korea"
+      },
+      "region": "Asia",
+      "area": 100210
+    },
+    {
+      "code": "ssd",
+      "name": "South Sudan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ssd.svg",
+        "alt": "Flag of South Sudan"
+      },
+      "region": "Africa",
+      "area": 619745
+    },
+    {
+      "code": "esp",
+      "name": "Spain",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/esp.svg",
+        "alt": "Flag of Spain"
+      },
+      "region": "Europe",
+      "area": 505992
+    },
+    {
+      "code": "lka",
+      "name": "Sri Lanka",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/lka.svg",
+        "alt": "Flag of Sri Lanka"
+      },
+      "region": "Asia",
+      "area": 65610
+    },
+    {
+      "code": "sdn",
+      "name": "Sudan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sdn.svg",
+        "alt": "Flag of Sudan"
+      },
+      "region": "Africa",
+      "area": 1886068
+    },
+    {
+      "code": "sur",
+      "name": "Suriname",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sur.svg",
+        "alt": "Flag of Suriname"
+      },
+      "region": "Americas",
+      "area": 163820
+    },
+    {
+      "code": "sjm",
+      "name": "Svalbard and Jan Mayen",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sjm.svg",
+        "alt": "Flag of Svalbard and Jan Mayen"
+      },
+      "region": "Europe",
+      "area": -1
+    },
+    {
+      "code": "swe",
+      "name": "Sweden",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/swe.svg",
+        "alt": "Flag of Sweden"
+      },
+      "region": "Europe",
+      "area": 450295
+    },
+    {
+      "code": "che",
+      "name": "Switzerland",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/che.svg",
+        "alt": "Flag of Switzerland"
+      },
+      "region": "Europe",
+      "area": 41284
+    },
+    {
+      "code": "syr",
+      "name": "Syria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/syr.svg",
+        "alt": "Flag of Syria"
+      },
+      "region": "Asia",
+      "area": 185180
+    },
+    {
+      "code": "twn",
+      "name": "Taiwan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/twn.svg",
+        "alt": "Flag of Taiwan"
+      },
+      "region": "Asia",
+      "area": 36193
+    },
+    {
+      "code": "tjk",
+      "name": "Tajikistan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tjk.svg",
+        "alt": "Flag of Tajikistan"
+      },
+      "region": "Asia",
+      "area": 143100
+    },
+    {
+      "code": "tza",
+      "name": "Tanzania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tza.svg",
+        "alt": "Flag of Tanzania"
+      },
+      "region": "Africa",
+      "area": 945087
+    },
+    {
+      "code": "tha",
+      "name": "Thailand",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tha.svg",
+        "alt": "Flag of Thailand"
+      },
+      "region": "Asia",
+      "area": 513120
+    },
+    {
+      "code": "tls",
+      "name": "Timor-Leste",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tls.svg",
+        "alt": "Flag of Timor-Leste"
+      },
+      "region": "Asia",
+      "area": 14874
+    },
+    {
+      "code": "tgo",
+      "name": "Togo",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tgo.svg",
+        "alt": "Flag of Togo"
+      },
+      "region": "Africa",
+      "area": 56785
+    },
+    {
+      "code": "tkl",
+      "name": "Tokelau",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tkl.svg",
+        "alt": "Flag of Tokelau"
+      },
+      "region": "Oceania",
+      "area": 12
+    },
+    {
+      "code": "ton",
+      "name": "Tonga",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ton.svg",
+        "alt": "Flag of Tonga"
+      },
+      "region": "Oceania",
+      "area": 747
+    },
+    {
+      "code": "tto",
+      "name": "Trinidad and Tobago",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tto.svg",
+        "alt": "Flag of Trinidad and Tobago"
+      },
+      "region": "Americas",
+      "area": 5130
+    },
+    {
+      "code": "tun",
+      "name": "Tunisia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tun.svg",
+        "alt": "Flag of Tunisia"
+      },
+      "region": "Africa",
+      "area": 163610
+    },
+    {
+      "code": "tur",
+      "name": "Türkiye",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tur.svg",
+        "alt": "Flag of Türkiye"
+      },
+      "region": "Asia",
+      "area": 783562
+    },
+    {
+      "code": "tkm",
+      "name": "Turkmenistan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tkm.svg",
+        "alt": "Flag of Turkmenistan"
+      },
+      "region": "Asia",
+      "area": 488100
+    },
+    {
+      "code": "tca",
+      "name": "Turks and Caicos Islands",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tca.svg",
+        "alt": "Flag of Turks and Caicos Islands"
+      },
+      "region": "Americas",
+      "area": 948
+    },
+    {
+      "code": "tuv",
+      "name": "Tuvalu",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tuv.svg",
+        "alt": "Flag of Tuvalu"
+      },
+      "region": "Oceania",
+      "area": 26
+    },
+    {
+      "code": "uga",
+      "name": "Uganda",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/uga.svg",
+        "alt": "Flag of Uganda"
+      },
+      "region": "Africa",
+      "area": 241550
+    },
+    {
+      "code": "ukr",
+      "name": "Ukraine",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ukr.svg",
+        "alt": "Flag of Ukraine"
+      },
+      "region": "Europe",
+      "area": 603500
+    },
+    {
+      "code": "are",
+      "name": "United Arab Emirates",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/are.svg",
+        "alt": "Flag of United Arab Emirates"
+      },
+      "region": "Asia",
+      "area": 83600
+    },
+    {
+      "code": "gbr",
+      "name": "United Kingdom",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gbr.svg",
+        "alt": "Flag of United Kingdom"
+      },
+      "region": "Europe",
+      "area": 242900
+    },
+    {
+      "code": "usa",
+      "name": "United States",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/usa.svg",
+        "alt": "Flag of United States"
+      },
+      "region": "Americas",
+      "area": 9372610
+    },
+    {
+      "code": "umi",
+      "name": "United States Minor Outlying Islands",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/umi.svg",
+        "alt": "Flag of United States Minor Outlying Islands"
+      },
+      "region": "Americas",
+      "area": 34.2
+    },
+    {
+      "code": "vir",
+      "name": "United States Virgin Islands",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/vir.svg",
+        "alt": "Flag of United States Virgin Islands"
+      },
+      "region": "Americas",
+      "area": 347
+    },
+    {
+      "code": "ury",
+      "name": "Uruguay",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ury.svg",
+        "alt": "Flag of Uruguay"
+      },
+      "region": "Americas",
+      "area": 181034
+    },
+    {
+      "code": "uzb",
+      "name": "Uzbekistan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/uzb.svg",
+        "alt": "Flag of Uzbekistan"
+      },
+      "region": "Asia",
+      "area": 447400
+    },
+    {
+      "code": "vut",
+      "name": "Vanuatu",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/vut.svg",
+        "alt": "Flag of Vanuatu"
+      },
+      "region": "Oceania",
+      "area": 12189
+    },
+    {
+      "code": "vat",
+      "name": "Vatican City",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/vat.svg",
+        "alt": "Flag of Vatican City"
+      },
+      "region": "Europe",
+      "area": 0.44
+    },
+    {
+      "code": "ven",
+      "name": "Venezuela",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ven.svg",
+        "alt": "Flag of Venezuela"
+      },
+      "region": "Americas",
+      "area": 916445
+    },
+    {
+      "code": "vnm",
+      "name": "Vietnam",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/vnm.svg",
+        "alt": "Flag of Vietnam"
+      },
+      "region": "Asia",
+      "area": 331212
+    },
+    {
+      "code": "wlf",
+      "name": "Wallis and Futuna",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/wlf.svg",
+        "alt": "Flag of Wallis and Futuna"
+      },
+      "region": "Oceania",
+      "area": 142
+    },
+    {
+      "code": "esh",
+      "name": "Western Sahara",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/esh.svg",
+        "alt": "Flag of Western Sahara"
+      },
+      "region": "Africa",
+      "area": 266000
+    },
+    {
+      "code": "yem",
+      "name": "Yemen",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/yem.svg",
+        "alt": "Flag of Yemen"
+      },
+      "region": "Asia",
+      "area": 527968
+    },
+    {
+      "code": "zmb",
+      "name": "Zambia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/zmb.svg",
+        "alt": "Flag of Zambia"
+      },
+      "region": "Africa",
+      "area": 752612
+    },
+    {
+      "code": "zwe",
+      "name": "Zimbabwe",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/zwe.svg",
+        "alt": "Flag of Zimbabwe"
+      },
+      "region": "Africa",
+      "area": 390757
+    }
+  ]
+}

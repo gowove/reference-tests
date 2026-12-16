@@ -1,0 +1,45 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "cod",
+      "name": "DR Congo",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cod.svg",
+        "alt": "Flag of DR Congo"
+      },
+      "region": "Africa",
+      "area": 2344858
+    },
+    {
+      "code": "cog",
+      "name": "Congo",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/cog.svg",
+        "alt": "Flag of Congo"
+      },
+      "region": "Africa",
+      "area": 342000
+    },
+    {
+      "code": "nam",
+      "name": "Namibia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/nam.svg",
+        "alt": "Flag of Namibia"
+      },
+      "region": "Africa",
+      "area": 825615
+    },
+    {
+      "code": "zmb",
+      "name": "Zambia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/zmb.svg",
+        "alt": "Flag of Zambia"
+      },
+      "region": "Africa",
+      "area": 752612
+    }
+  ]
+}

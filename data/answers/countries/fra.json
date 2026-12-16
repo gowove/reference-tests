@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "body": {
+    "code": "fra",
+    "name": "France",
+    "officialName": "French Republic",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/fra.svg",
+      "alt": "Flag of France"
+    },
+    "capital": [
+      "Paris"
+    ],
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "area": 551695,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "and",
+      "bel",
+      "che",
+      "deu",
+      "esp",
+      "ita",
+      "lux",
+      "mco"
+    ]
+  }
+}

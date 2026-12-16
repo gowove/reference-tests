@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "bdi",
+    "name": "Burundi",
+    "officialName": "Republic of Burundi",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/bdi.svg",
+      "alt": "Flag of Burundi"
+    },
+    "capital": [
+      "Gitega"
+    ],
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "area": 27834,
+    "languages": [
+      "French",
+      "Kirundi"
+    ],
+    "currencies": [
+      {
+        "code": "BIF",
+        "name": "Burundian franc"
+      }
+    ],
+    "borders": [
+      "cod",
+      "rwa",
+      "tza"
+    ]
+  }
+}

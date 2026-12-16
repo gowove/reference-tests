@@ -1,0 +1,38 @@
+{
+  "status": 200,
+  "body": {
+    "code": "deu",
+    "name": "Germany",
+    "officialName": "Federal Republic of Germany",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/deu.svg",
+      "alt": "Flag of Germany"
+    },
+    "capital": [
+      "Berlin"
+    ],
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "area": 357114,
+    "languages": [
+      "German"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro"
+      }
+    ],
+    "borders": [
+      "aut",
+      "bel",
+      "che",
+      "cze",
+      "dnk",
+      "fra",
+      "lux",
+      "nld",
+      "pol"
+    ]
+  }
+}

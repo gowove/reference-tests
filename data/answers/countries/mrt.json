@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "body": {
+    "code": "mrt",
+    "name": "Mauritania",
+    "officialName": "Islamic Republic of Mauritania",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/mrt.svg",
+      "alt": "Flag of Mauritania"
+    },
+    "capital": [
+      "Nouakchott"
+    ],
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "area": 1030700,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "MRU",
+        "name": "Mauritanian ouguiya"
+      }
+    ],
+    "borders": [
+      "dza",
+      "esh",
+      "mli",
+      "sen"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "ben",
+      "name": "Benin",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ben.svg",
+        "alt": "Flag of Benin"
+      },
+      "region": "Africa",
+      "area": 112622
+    },
+    {
+      "code": "bfa",
+      "name": "Burkina Faso",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bfa.svg",
+        "alt": "Flag of Burkina Faso"
+      },
+      "region": "Africa",
+      "area": 272967
+    },
+    {
+      "code": "gha",
+      "name": "Ghana",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/gha.svg",
+        "alt": "Flag of Ghana"
+      },
+      "region": "Africa",
+      "area": 238533
+    }
+  ]
+}

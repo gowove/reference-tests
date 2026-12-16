@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "fin",
+      "name": "Finland",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/fin.svg",
+        "alt": "Flag of Finland"
+      },
+      "region": "Europe",
+      "area": 338424
+    },
+    {
+      "code": "nor",
+      "name": "Norway",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/nor.svg",
+        "alt": "Flag of Norway"
+      },
+      "region": "Europe",
+      "area": 323802
+    }
+  ]
+}

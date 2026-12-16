@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "code": "mys",
+      "name": "Malaysia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mys.svg",
+        "alt": "Flag of Malaysia"
+      },
+      "region": "Asia",
+      "area": 330803
+    }
+  ]
+}
