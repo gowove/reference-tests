@@ -2,16 +2,6 @@
   "status": 200,
   "body": [
     {
-      "code": "bgr",
-      "name": "Bulgaria",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/bgr.svg",
-        "alt": "Flag of Bulgaria"
-      },
-      "region": "Europe",
-      "area": 110879
-    },
-    {
       "code": "bih",
       "name": "Bosnia and Herzegovina",
       "flag": {
@@ -20,6 +10,16 @@
       },
       "region": "Europe",
       "area": 51209
+    },
+    {
+      "code": "bgr",
+      "name": "Bulgaria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bgr.svg",
+        "alt": "Flag of Bulgaria"
+      },
+      "region": "Europe",
+      "area": 110879
     },
     {
       "code": "hrv",
@@ -42,14 +42,14 @@
       "area": 93028
     },
     {
-      "code": "mkd",
-      "name": "North Macedonia",
+      "code": "unk",
+      "name": "Kosovo",
       "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/mkd.svg",
-        "alt": "Flag of North Macedonia"
+        "url": "{{COUNTRIES_API_URL}}/flags/unk.svg",
+        "alt": "Flag of Kosovo"
       },
       "region": "Europe",
-      "area": 25713
+      "area": 10908
     },
     {
       "code": "mne",
@@ -62,6 +62,16 @@
       "area": 13812
     },
     {
+      "code": "mkd",
+      "name": "North Macedonia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mkd.svg",
+        "alt": "Flag of North Macedonia"
+      },
+      "region": "Europe",
+      "area": 25713
+    },
+    {
       "code": "rou",
       "name": "Romania",
       "flag": {
@@ -70,16 +80,6 @@
       },
       "region": "Europe",
       "area": 238391
-    },
-    {
-      "code": "unk",
-      "name": "Kosovo",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/unk.svg",
-        "alt": "Flag of Kosovo"
-      },
-      "region": "Europe",
-      "area": 10908
     }
   ]
 }

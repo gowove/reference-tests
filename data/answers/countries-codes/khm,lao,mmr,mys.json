@@ -22,16 +22,6 @@
       "area": 236800
     },
     {
-      "code": "mmr",
-      "name": "Myanmar",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/mmr.svg",
-        "alt": "Flag of Myanmar"
-      },
-      "region": "Asia",
-      "area": 676578
-    },
-    {
       "code": "mys",
       "name": "Malaysia",
       "flag": {
@@ -40,6 +30,16 @@
       },
       "region": "Asia",
       "area": 330803
+    },
+    {
+      "code": "mmr",
+      "name": "Myanmar",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mmr.svg",
+        "alt": "Flag of Myanmar"
+      },
+      "region": "Asia",
+      "area": 676578
     }
   ]
 }

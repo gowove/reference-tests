@@ -12,6 +12,16 @@
       "area": 622984
     },
     {
+      "code": "tcd",
+      "name": "Chad",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tcd.svg",
+        "alt": "Flag of Chad"
+      },
+      "region": "Africa",
+      "area": 1284000
+    },
+    {
       "code": "egy",
       "name": "Egypt",
       "flag": {
@@ -60,16 +70,6 @@
       },
       "region": "Africa",
       "area": 619745
-    },
-    {
-      "code": "tcd",
-      "name": "Chad",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/tcd.svg",
-        "alt": "Flag of Chad"
-      },
-      "region": "Africa",
-      "area": 1284000
     }
   ]
 }

@@ -2,26 +2,6 @@
   "status": 200,
   "body": [
     {
-      "code": "bfa",
-      "name": "Burkina Faso",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/bfa.svg",
-        "alt": "Flag of Burkina Faso"
-      },
-      "region": "Africa",
-      "area": 272967
-    },
-    {
-      "code": "civ",
-      "name": "Ivory Coast",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/civ.svg",
-        "alt": "Flag of Ivory Coast"
-      },
-      "region": "Africa",
-      "area": 322463
-    },
-    {
       "code": "dza",
       "name": "Algeria",
       "flag": {
@@ -32,6 +12,16 @@
       "area": 2381741
     },
     {
+      "code": "bfa",
+      "name": "Burkina Faso",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/bfa.svg",
+        "alt": "Flag of Burkina Faso"
+      },
+      "region": "Africa",
+      "area": 272967
+    },
+    {
       "code": "gin",
       "name": "Guinea",
       "flag": {
@@ -40,6 +30,16 @@
       },
       "region": "Africa",
       "area": 245857
+    },
+    {
+      "code": "civ",
+      "name": "Ivory Coast",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/civ.svg",
+        "alt": "Flag of Ivory Coast"
+      },
+      "region": "Africa",
+      "area": 322463
     },
     {
       "code": "mrt",

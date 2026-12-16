@@ -2,16 +2,6 @@
   "status": 200,
   "body": [
     {
-      "code": "mwi",
-      "name": "Malawi",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/mwi.svg",
-        "alt": "Flag of Malawi"
-      },
-      "region": "Africa",
-      "area": 118484
-    },
-    {
       "code": "swz",
       "name": "Eswatini",
       "flag": {
@@ -22,14 +12,14 @@
       "area": 17364
     },
     {
-      "code": "tza",
-      "name": "Tanzania",
+      "code": "mwi",
+      "name": "Malawi",
       "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/tza.svg",
-        "alt": "Flag of Tanzania"
+        "url": "{{COUNTRIES_API_URL}}/flags/mwi.svg",
+        "alt": "Flag of Malawi"
       },
       "region": "Africa",
-      "area": 945087
+      "area": 118484
     },
     {
       "code": "zaf",
@@ -40,6 +30,16 @@
       },
       "region": "Africa",
       "area": 1221037
+    },
+    {
+      "code": "tza",
+      "name": "Tanzania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tza.svg",
+        "alt": "Flag of Tanzania"
+      },
+      "region": "Africa",
+      "area": 945087
     },
     {
       "code": "zmb",

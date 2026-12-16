@@ -8,7 +8,7 @@ What each page of the reference app shows. Both apps, [`gowove/reference-nuxt`](
 - **Numbers:** formatted as en-US, with comma separators. Area is shown in km² (`450,295 km²`).
 - **Title:** every page has a `<title>`, given below. Pages end it with ` – Countries` (an en dash).
 - **Markup:** the suite finds elements by accessible role and visible text, so headings, links, tables and lists must be real HTML elements (`h1`, `a`, `table`, `ul`). `data-testid` is used only where this spec names one.
-- **Data:** pages get their data from the countries API, through the API base URL setting. It only answers the requests listed under each page; see [The countries API](#the-countries-api) ([decision 0049](https://github.com/gowove/framework-design/blob/main/decisions/0049-countries-data-and-api.md)).
+- **Data:** pages get their data from the countries API, at the address in the `COUNTRIES_API_URL` setting ([decision 0050](https://github.com/gowove/framework-design/blob/main/decisions/0050-run-suite-action.md)). It only answers the requests listed under each page; see [The countries API](#the-countries-api) ([decision 0049](https://github.com/gowove/framework-design/blob/main/decisions/0049-countries-data-and-api.md)).
 - **Country codes:** URLs use the lowercase three-letter code (`cca3`), for example `/countries/swe`. The countries API is called with the same code.
 - **Sorting:** the countries API answers lists already sorted (countries by common name, languages by name, currencies by code). Pages keep that order.
 

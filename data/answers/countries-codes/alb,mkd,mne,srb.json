@@ -12,16 +12,6 @@
       "area": 28748
     },
     {
-      "code": "mkd",
-      "name": "North Macedonia",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/mkd.svg",
-        "alt": "Flag of North Macedonia"
-      },
-      "region": "Europe",
-      "area": 25713
-    },
-    {
       "code": "mne",
       "name": "Montenegro",
       "flag": {
@@ -30,6 +20,16 @@
       },
       "region": "Europe",
       "area": 13812
+    },
+    {
+      "code": "mkd",
+      "name": "North Macedonia",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mkd.svg",
+        "alt": "Flag of North Macedonia"
+      },
+      "region": "Europe",
+      "area": 25713
     },
     {
       "code": "srb",

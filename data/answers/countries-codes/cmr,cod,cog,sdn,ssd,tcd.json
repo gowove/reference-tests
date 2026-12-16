@@ -12,14 +12,14 @@
       "area": 475442
     },
     {
-      "code": "cod",
-      "name": "DR Congo",
+      "code": "tcd",
+      "name": "Chad",
       "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/cod.svg",
-        "alt": "Flag of DR Congo"
+        "url": "{{COUNTRIES_API_URL}}/flags/tcd.svg",
+        "alt": "Flag of Chad"
       },
       "region": "Africa",
-      "area": 2344858
+      "area": 1284000
     },
     {
       "code": "cog",
@@ -32,14 +32,14 @@
       "area": 342000
     },
     {
-      "code": "sdn",
-      "name": "Sudan",
+      "code": "cod",
+      "name": "DR Congo",
       "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/sdn.svg",
-        "alt": "Flag of Sudan"
+        "url": "{{COUNTRIES_API_URL}}/flags/cod.svg",
+        "alt": "Flag of DR Congo"
       },
       "region": "Africa",
-      "area": 1886068
+      "area": 2344858
     },
     {
       "code": "ssd",
@@ -52,14 +52,14 @@
       "area": 619745
     },
     {
-      "code": "tcd",
-      "name": "Chad",
+      "code": "sdn",
+      "name": "Sudan",
       "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/tcd.svg",
-        "alt": "Flag of Chad"
+        "url": "{{COUNTRIES_API_URL}}/flags/sdn.svg",
+        "alt": "Flag of Sudan"
       },
       "region": "Africa",
-      "area": 1284000
+      "area": 1886068
     }
   ]
 }

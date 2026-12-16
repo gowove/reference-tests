@@ -12,6 +12,16 @@
       "area": 582000
     },
     {
+      "code": "swz",
+      "name": "Eswatini",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/swz.svg",
+        "alt": "Flag of Eswatini"
+      },
+      "region": "Africa",
+      "area": 17364
+    },
+    {
       "code": "lso",
       "name": "Lesotho",
       "flag": {
@@ -40,16 +50,6 @@
       },
       "region": "Africa",
       "area": 825615
-    },
-    {
-      "code": "swz",
-      "name": "Eswatini",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/swz.svg",
-        "alt": "Flag of Eswatini"
-      },
-      "region": "Africa",
-      "area": 17364
     },
     {
       "code": "zwe",

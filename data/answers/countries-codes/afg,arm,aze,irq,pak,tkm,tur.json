@@ -52,16 +52,6 @@
       "area": 881912
     },
     {
-      "code": "tkm",
-      "name": "Turkmenistan",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/tkm.svg",
-        "alt": "Flag of Turkmenistan"
-      },
-      "region": "Asia",
-      "area": 488100
-    },
-    {
       "code": "tur",
       "name": "Türkiye",
       "flag": {
@@ -70,6 +60,16 @@
       },
       "region": "Asia",
       "area": 783562
+    },
+    {
+      "code": "tkm",
+      "name": "Turkmenistan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/tkm.svg",
+        "alt": "Flag of Turkmenistan"
+      },
+      "region": "Asia",
+      "area": 488100
     }
   ]
 }

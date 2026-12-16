@@ -2,6 +2,16 @@
   "status": 200,
   "body": [
     {
+      "code": "dza",
+      "name": "Algeria",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/dza.svg",
+        "alt": "Flag of Algeria"
+      },
+      "region": "Africa",
+      "area": 2381741
+    },
+    {
       "code": "ben",
       "name": "Benin",
       "flag": {
@@ -22,14 +32,14 @@
       "area": 272967
     },
     {
-      "code": "dza",
-      "name": "Algeria",
+      "code": "tcd",
+      "name": "Chad",
       "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/dza.svg",
-        "alt": "Flag of Algeria"
+        "url": "{{COUNTRIES_API_URL}}/flags/tcd.svg",
+        "alt": "Flag of Chad"
       },
       "region": "Africa",
-      "area": 2381741
+      "area": 1284000
     },
     {
       "code": "lby",
@@ -60,16 +70,6 @@
       },
       "region": "Africa",
       "area": 923768
-    },
-    {
-      "code": "tcd",
-      "name": "Chad",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/tcd.svg",
-        "alt": "Flag of Chad"
-      },
-      "region": "Africa",
-      "area": 1284000
     }
   ]
 }

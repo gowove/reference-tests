@@ -12,16 +12,6 @@
       "area": 112622
     },
     {
-      "code": "civ",
-      "name": "Ivory Coast",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/civ.svg",
-        "alt": "Flag of Ivory Coast"
-      },
-      "region": "Africa",
-      "area": 322463
-    },
-    {
       "code": "gha",
       "name": "Ghana",
       "flag": {
@@ -30,6 +20,16 @@
       },
       "region": "Africa",
       "area": 238533
+    },
+    {
+      "code": "civ",
+      "name": "Ivory Coast",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/civ.svg",
+        "alt": "Flag of Ivory Coast"
+      },
+      "region": "Africa",
+      "area": 322463
     },
     {
       "code": "mli",

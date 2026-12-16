@@ -32,16 +32,6 @@
       "area": 580367
     },
     {
-      "code": "sdn",
-      "name": "Sudan",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/sdn.svg",
-        "alt": "Flag of Sudan"
-      },
-      "region": "Africa",
-      "area": 1886068
-    },
-    {
       "code": "som",
       "name": "Somalia",
       "flag": {
@@ -60,6 +50,16 @@
       },
       "region": "Africa",
       "area": 619745
+    },
+    {
+      "code": "sdn",
+      "name": "Sudan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/sdn.svg",
+        "alt": "Flag of Sudan"
+      },
+      "region": "Africa",
+      "area": 1886068
     }
   ]
 }

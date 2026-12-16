@@ -1,0 +1,106 @@
+name: Run the shared reference-app suite
+description: >
+  Starts the countries API and the app, waits for both, and runs the shared
+  end-to-end suite against the app (decision 0050). Call it after the app is
+  set up and built.
+
+inputs:
+  start-command:
+    description: The command that starts the app. It runs in the app's repository, with COUNTRIES_API_URL set.
+    required: true
+  app-url:
+    description: The address the app listens on once started.
+    default: http://localhost:3000
+  phase:
+    description: Run every test tagged @phase1 up to this phase. Empty runs the whole suite.
+    default: ''
+  browsers:
+    description: Space-separated Playwright projects to run.
+    default: chromium
+  countries-api-port:
+    description: The port the countries API listens on.
+    default: '4000'
+  wait-seconds:
+    description: How long to wait for the app to answer before failing.
+    default: '120'
+
+runs:
+  using: composite
+  steps:
+    - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      with:
+        package_json_file: ${{ github.action_path }}/../../../package.json
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      with:
+        node-version-file: ${{ github.action_path }}/../../../.nvmrc
+
+    - name: Install the suite
+      shell: bash
+      working-directory: ${{ github.action_path }}/../../..
+      env:
+        BROWSERS: ${{ inputs.browsers }}
+      run: |
+        pnpm install --frozen-lockfile
+        # shellcheck disable=SC2086
+        pnpm exec playwright install --with-deps $BROWSERS
+
+    - name: Start the countries API
+      shell: bash
+      working-directory: ${{ github.action_path }}/../../..
+      env:
+        PORT: ${{ inputs.countries-api-port }}
+        COUNTRIES_API_URL: http://localhost:${{ inputs.countries-api-port }}
+      run: |
+        nohup pnpm countries-api > "$RUNNER_TEMP/countries-api.log" 2>&1 &
+        for _ in $(seq 1 30); do
+          curl -fsS "$COUNTRIES_API_URL/countries/swe" > /dev/null && exit 0
+          sleep 1
+        done
+        cat "$RUNNER_TEMP/countries-api.log"
+        echo "::error::The countries API didn't start"
+        exit 1
+
+    - name: Start the app
+      shell: bash
+      env:
+        START_COMMAND: ${{ inputs.start-command }}
+        APP_URL: ${{ inputs.app-url }}
+        WAIT_SECONDS: ${{ inputs.wait-seconds }}
+        COUNTRIES_API_URL: http://localhost:${{ inputs.countries-api-port }}
+      run: |
+        nohup bash -c "$START_COMMAND" > "$RUNNER_TEMP/app.log" 2>&1 &
+        for _ in $(seq 1 "$WAIT_SECONDS"); do
+          # Any answer counts, even 404: the app is up.
+          curl -sS -o /dev/null "$APP_URL/" && exit 0
+          sleep 1
+        done
+        cat "$RUNNER_TEMP/app.log"
+        echo "::error::The app didn't answer at $APP_URL within $WAIT_SECONDS seconds"
+        exit 1
+
+    - name: Run the suite
+      shell: bash
+      working-directory: ${{ github.action_path }}/../../..
+      env:
+        REFERENCE_APP_URL: ${{ inputs.app-url }}
+        PHASE: ${{ inputs.phase }}
+        BROWSERS: ${{ inputs.browsers }}
+      run: |
+        projects=()
+        for browser in $BROWSERS; do projects+=("--project=$browser"); done
+        pnpm exec playwright test "${projects[@]}"
+
+    - name: Show the logs
+      if: failure()
+      shell: bash
+      run: |
+        echo "::group::countries API log"; cat "$RUNNER_TEMP/countries-api.log" || true; echo "::endgroup::"
+        echo "::group::app log"; cat "$RUNNER_TEMP/app.log" || true; echo "::endgroup::"
+
+    - name: Upload the report
+      if: failure()
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      with:
+        name: reference-tests-report
+        path: ${{ github.action_path }}/../../../playwright-report
+        retention-days: 14

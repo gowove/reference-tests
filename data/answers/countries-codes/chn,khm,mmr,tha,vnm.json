@@ -2,16 +2,6 @@
   "status": 200,
   "body": [
     {
-      "code": "chn",
-      "name": "China",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/chn.svg",
-        "alt": "Flag of China"
-      },
-      "region": "Asia",
-      "area": 9706961
-    },
-    {
       "code": "khm",
       "name": "Cambodia",
       "flag": {
@@ -20,6 +10,16 @@
       },
       "region": "Asia",
       "area": 181035
+    },
+    {
+      "code": "chn",
+      "name": "China",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/chn.svg",
+        "alt": "Flag of China"
+      },
+      "region": "Asia",
+      "area": 9706961
     },
     {
       "code": "mmr",

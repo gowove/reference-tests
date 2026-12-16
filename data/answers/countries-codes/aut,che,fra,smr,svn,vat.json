@@ -12,16 +12,6 @@
       "area": 83871
     },
     {
-      "code": "che",
-      "name": "Switzerland",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/che.svg",
-        "alt": "Flag of Switzerland"
-      },
-      "region": "Europe",
-      "area": 41284
-    },
-    {
       "code": "fra",
       "name": "France",
       "flag": {
@@ -50,6 +40,16 @@
       },
       "region": "Europe",
       "area": 20273
+    },
+    {
+      "code": "che",
+      "name": "Switzerland",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/che.svg",
+        "alt": "Flag of Switzerland"
+      },
+      "region": "Europe",
+      "area": 41284
     },
     {
       "code": "vat",

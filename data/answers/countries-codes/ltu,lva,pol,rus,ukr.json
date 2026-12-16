@@ -2,16 +2,6 @@
   "status": 200,
   "body": [
     {
-      "code": "ltu",
-      "name": "Lithuania",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/ltu.svg",
-        "alt": "Flag of Lithuania"
-      },
-      "region": "Europe",
-      "area": 65300
-    },
-    {
       "code": "lva",
       "name": "Latvia",
       "flag": {
@@ -20,6 +10,16 @@
       },
       "region": "Europe",
       "area": 64559
+    },
+    {
+      "code": "ltu",
+      "name": "Lithuania",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/ltu.svg",
+        "alt": "Flag of Lithuania"
+      },
+      "region": "Europe",
+      "area": 65300
     },
     {
       "code": "pol",

@@ -82,16 +82,6 @@
       "area": 30
     },
     {
-      "code": "mmr",
-      "name": "Myanmar",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/mmr.svg",
-        "alt": "Flag of Myanmar"
-      },
-      "region": "Asia",
-      "area": 676578
-    },
-    {
       "code": "mng",
       "name": "Mongolia",
       "flag": {
@@ -100,6 +90,16 @@
       },
       "region": "Asia",
       "area": 1564110
+    },
+    {
+      "code": "mmr",
+      "name": "Myanmar",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/mmr.svg",
+        "alt": "Flag of Myanmar"
+      },
+      "region": "Asia",
+      "area": 676578
     },
     {
       "code": "npl",
@@ -112,16 +112,6 @@
       "area": 147181
     },
     {
-      "code": "pak",
-      "name": "Pakistan",
-      "flag": {
-        "url": "{{COUNTRIES_API_URL}}/flags/pak.svg",
-        "alt": "Flag of Pakistan"
-      },
-      "region": "Asia",
-      "area": 881912
-    },
-    {
       "code": "prk",
       "name": "North Korea",
       "flag": {
@@ -130,6 +120,16 @@
       },
       "region": "Asia",
       "area": 120538
+    },
+    {
+      "code": "pak",
+      "name": "Pakistan",
+      "flag": {
+        "url": "{{COUNTRIES_API_URL}}/flags/pak.svg",
+        "alt": "Flag of Pakistan"
+      },
+      "region": "Asia",
+      "area": 881912
     },
     {
       "code": "rus",
