@@ -28,7 +28,7 @@ What each page of the reference app shows. Both apps, [`gowove/reference-nuxt`](
 
 ## The countries API
 
-Served by `gowove/reference-tests` from the pinned mledoze/countries dataset. Every answer is JSON. A flag is always `{ "url": "<absolute URL of /flags/<code>.svg>", "alt": "Flag of <common name>" }`.
+Served by `gowove/reference-tests` from the pinned mledoze/countries dataset. Every answer is JSON, and allows calls from any origin, so apps can also call it from the browser. A flag is always `{ "url": "<absolute URL of /flags/<code>.svg>", "alt": "Flag of <common name>" }`.
 
 **A country in a list:**
 
