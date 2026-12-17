@@ -6,6 +6,7 @@ This repository holds:
 
 - the shared end-to-end suite, tagged by phase and feature
 - the [page spec](docs/page-spec.md) both apps are built from
+- the [shared stylesheet](styles/styles.css) both apps serve
 - the countries API and its data, built from the open dataset [mledoze/countries](https://github.com/mledoze/countries)
 - the k6 load-test scripts
 
