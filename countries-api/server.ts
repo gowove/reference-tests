@@ -51,9 +51,21 @@ export const startCountriesApi = async (options: {
   const { answers, flags } = await load(baseUrl);
 
   const server = createServer((request, response) => {
+    // Apps can call the countries API from the browser, for example on
+    // client-side navigation. The data is public and read-only.
+    response.setHeader('access-control-allow-origin', '*');
     const url = new URL(request.url ?? '/', 'http://localhost');
+    if (request.method === 'OPTIONS') {
+      response
+        .writeHead(204, {
+          'access-control-allow-methods': 'GET, HEAD',
+          'access-control-max-age': '86400',
+        })
+        .end();
+      return;
+    }
     if (request.method !== 'GET' && request.method !== 'HEAD') {
-      response.writeHead(405, { allow: 'GET, HEAD' }).end();
+      response.writeHead(405, { allow: 'GET, HEAD, OPTIONS' }).end();
       return;
     }
     const flag = flags.get(url.pathname);

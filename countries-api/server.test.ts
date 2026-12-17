@@ -60,6 +60,13 @@ test('serves flag images', async () => {
   assert.equal(response.headers.get('content-type'), 'image/svg+xml');
 });
 
+test('allows calls from any origin', async () => {
+  const response = await get('/countries/swe');
+  assert.equal(response.headers.get('access-control-allow-origin'), '*');
+  const preflight = await fetch(`${url}/countries/swe`, { method: 'OPTIONS' });
+  assert.equal(preflight.status, 204);
+});
+
 test('refuses other methods', async () => {
   assert.equal((await fetch(`${url}/countries`, { method: 'POST' })).status, 405);
 });
