@@ -8,3 +8,5 @@ playwright/.cache/
 .env.*
 !.env.example
 .DS_Store
+.k6/
+load-results/

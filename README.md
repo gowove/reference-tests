@@ -35,6 +35,23 @@ To run the suite locally, start the countries API with `COUNTRIES_API_STATS=1` (
 REFERENCE_APP_URL=http://localhost:3000 COUNTRIES_API_URL=http://localhost:4000 PHASE=1 pnpm test --project=chromium
 ```
 
+## Load tests
+
+The same [k6 script](load/pages.js) runs against both apps (decision 0013). [`load/run.ts`](load/run.ts) starts the countries API and one or two apps on the same machine, warms them up, and alternates rounds A, B, A, B (decision 0016). It reports requests per second, p50, p95 and p99 response times and peak memory, as medians with their spread, and the ratios of B against A that the load-test budgets use (decision 0036). Budgets only fail the run with `LOAD_ENFORCE_BUDGETS=1`.
+
+k6 itself is downloaded at a pinned version and checked against its published SHA-256 (decision 0048):
+
+```sh
+pnpm load:install   # k6 into .k6/
+LOAD_A_NAME=nuxt LOAD_A_CWD=../reference-nuxt LOAD_A_URL=http://localhost:3000 \
+LOAD_A_START='NUXT_PUBLIC_COUNTRIES_API_URL=$COUNTRIES_API_URL exec node .output/server/index.mjs' \
+pnpm load
+```
+
+Add the same variables with `LOAD_B_` for a second app. `LOAD_ROUNDS`, `LOAD_VUS`, `LOAD_DURATION` and `PHASE` change the load. Start each server directly (with `exec`, not through `pnpm start`), so its memory isn't mixed with a wrapper's. Results go to `load-results/`.
+
+In CI, the [`load-test` action](.github/actions/load-test/action.yml) does the same and uploads the results. Absolute numbers from shared runners are indicative only; the same app measured against itself varies by about 5%.
+
 ## The countries API
 
 The reference apps get their data from the countries API, served from the pre-built files in [`data/`](data/):

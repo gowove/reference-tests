@@ -1,0 +1,100 @@
+name: Run the reference-app load test
+description: >
+  Starts the countries API and one or two apps on this machine, and runs the
+  k6 load test against them, alternating rounds A, B, A, B (decisions 0013 and
+  0016). Reports medians, spread and ratios of B against A, and uploads the raw
+  results. Call it after the apps are built.
+
+inputs:
+  a-name:
+    description: A short name for app A, for example nuxt.
+    required: true
+  a-start:
+    description: The command that starts app A, in the caller's repository, with COUNTRIES_API_URL set. Start the server directly (for example with exec), so its memory isn't mixed with a wrapper's.
+    required: true
+  a-url:
+    description: The address app A listens on.
+    default: http://localhost:3000
+  a-working-directory:
+    description: Where app A's start command runs, relative to the workspace.
+    default: .
+  b-name:
+    description: A short name for app B. Leave b-start empty to measure app A alone.
+    default: ''
+  b-start:
+    description: The command that starts app B.
+    default: ''
+  b-url:
+    description: The address app B listens on.
+    default: http://localhost:3001
+  b-working-directory:
+    description: Where app B's start command runs, relative to the workspace.
+    default: .
+  rounds:
+    description: Rounds per app.
+    default: '5'
+  vus:
+    description: Virtual users.
+    default: '20'
+  duration:
+    description: Length of each round.
+    default: 30s
+  phase:
+    description: Which phase's pages to visit (1 to 3).
+    default: '3'
+  enforce-budgets:
+    description: Fail when B misses a load-test budget against A (decision 0036).
+    default: 'false'
+
+runs:
+  using: composite
+  steps:
+    - name: Find the suite
+      id: suite
+      shell: bash
+      run: |
+        root="$(realpath "$GITHUB_ACTION_PATH/../../..")"
+        echo "root=$root" >> "$GITHUB_OUTPUT"
+        echo "relative=$(realpath --relative-to="$GITHUB_WORKSPACE" "$root")" >> "$GITHUB_OUTPUT"
+
+    - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      with:
+        package_json_file: ${{ steps.suite.outputs.relative }}/package.json
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      with:
+        node-version-file: ${{ steps.suite.outputs.relative }}/.nvmrc
+
+    - name: Install the load test
+      shell: bash
+      working-directory: ${{ steps.suite.outputs.root }}
+      run: |
+        pnpm install --frozen-lockfile
+        pnpm load:install
+
+    - name: Run the load test
+      shell: bash
+      working-directory: ${{ steps.suite.outputs.root }}
+      env:
+        LOAD_A_NAME: ${{ inputs.a-name }}
+        LOAD_A_START: ${{ inputs.a-start }}
+        LOAD_A_URL: ${{ inputs.a-url }}
+        LOAD_A_CWD: ${{ github.workspace }}/${{ inputs.a-working-directory }}
+        LOAD_B_NAME: ${{ inputs.b-name }}
+        LOAD_B_START: ${{ inputs.b-start }}
+        LOAD_B_URL: ${{ inputs.b-url }}
+        LOAD_B_CWD: ${{ github.workspace }}/${{ inputs.b-working-directory }}
+        LOAD_ROUNDS: ${{ inputs.rounds }}
+        LOAD_VUS: ${{ inputs.vus }}
+        LOAD_DURATION: ${{ inputs.duration }}
+        PHASE: ${{ inputs.phase }}
+        LOAD_ENFORCE_BUDGETS: ${{ inputs.enforce-budgets == 'true' && '1' || '0' }}
+        LOAD_RESULTS_DIR: ${{ runner.temp }}/load-results
+      run: pnpm load
+
+    - name: Upload the results
+      if: always()
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      with:
+        name: load-test-results
+        path: ${{ runner.temp }}/load-results
+        retention-days: 90
