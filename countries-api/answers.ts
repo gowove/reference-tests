@@ -111,6 +111,26 @@ export const buildAnswers = (source: SourceCountry[]): Map<string, Answer> => {
   // The reserved code that makes the Error page testable (docs/page-spec.md).
   answers.set('/countries/err', { status: 500, body: { error: 'Internal server error' } });
 
+  // The reserved code whose neighbours can't be loaded (docs/page-spec.md): a
+  // made-up country whose only border is err, and whose neighbours request fails.
+  answers.set('/countries/nbr', {
+    status: 200,
+    body: {
+      code: 'nbr',
+      name: 'Testland',
+      officialName: 'Republic of Testland',
+      flag: { url: `${BASE_URL_TOKEN}/flags/swe.svg`, alt: 'Flag of Testland' },
+      capital: [],
+      region: 'Europe',
+      subregion: null,
+      area: 1,
+      languages: [],
+      currencies: [],
+      borders: ['err'],
+    } satisfies CountryDetails,
+  });
+  answers.set(`/countries?codes=err`, { status: 500, body: { error: 'Internal server error' } });
+
   const regions = [...new Set(countries.map((c) => c.region))].sort(byText);
   for (const region of regions) {
     answers.set(`/regions/${region.toLowerCase()}`, {

@@ -1,0 +1,21 @@
+{
+  "status": 200,
+  "body": {
+    "code": "nbr",
+    "name": "Testland",
+    "officialName": "Republic of Testland",
+    "flag": {
+      "url": "{{COUNTRIES_API_URL}}/flags/swe.svg",
+      "alt": "Flag of Testland"
+    },
+    "capital": [],
+    "region": "Europe",
+    "subregion": null,
+    "area": 1,
+    "languages": [],
+    "currencies": [],
+    "borders": [
+      "err"
+    ]
+  }
+}

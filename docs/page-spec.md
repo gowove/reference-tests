@@ -126,6 +126,7 @@ Used by All countries, One region and Search.
     - **Neighbours couldn't be loaded.** when the neighbours loader fails. The rest of the page still shows.
 - **Unknown code:** when the countries API answers 404, the Not found page.
 - **The code `err`:** the countries API answers 500, and the app shows the Error page.
+- **The code `nbr`:** the countries API answers a made-up country, Testland, whose only border is `err`; its neighbours request answers 500, so the page shows **Neighbours couldn't be loaded.** Testland is in no list.
 
 ## Not found
 
