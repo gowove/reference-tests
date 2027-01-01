@@ -43,3 +43,17 @@ export const formatArea = (value: number): string => `${formatNumber(value)} kmÂ
 // swe: two neighbours; isl: no neighbours; ata: no capital, subregion,
 // languages or currencies; zaf: two capitals, many languages and currencies.
 export const DETAIL_COUNTRIES = ['swe', 'isl', 'ata', 'zaf'] as const;
+
+export const regionAnswer = (region: string): { name: string; countries: CountrySummary[] } =>
+  answer(`regions/${region}`) as { name: string; countries: CountrySummary[] };
+
+// The countries API, for the route-rule tests (set by the run-suite action).
+export const countriesApiUrl = process.env.COUNTRIES_API_URL ?? 'http://localhost:4000';
+
+// How often the app has asked the countries API for each answer (COUNTRIES_API_STATS=1).
+export const apiRequestCount = async (key: string): Promise<number> => {
+  const response = await fetch(`${countriesApiUrl}/_stats`);
+  if (!response.ok) throw new Error('Start the countries API with COUNTRIES_API_STATS=1');
+  const stats = (await response.json()) as Record<string, number>;
+  return stats[key] ?? 0;
+};

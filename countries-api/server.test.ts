@@ -7,7 +7,11 @@ let url = '';
 let close: () => void = () => undefined;
 
 before(async () => {
-  const started = await startCountriesApi({ port: 0, baseUrl: 'http://countries.test' });
+  const started = await startCountriesApi({
+    port: 0,
+    baseUrl: 'http://countries.test',
+    stats: true,
+  });
   url = started.url;
   close = () => started.server.close();
 });
@@ -65,6 +69,14 @@ test('allows calls from any origin', async () => {
   assert.equal(response.headers.get('access-control-allow-origin'), '*');
   const preflight = await fetch(`${url}/countries/swe`, { method: 'OPTIONS' });
   assert.equal(preflight.status, 204);
+});
+
+test('counts requests per answer', async () => {
+  const before = (await (await get('/_stats')).json()) as Record<string, number>;
+  await get('/regions/oceania');
+  await get('/regions/oceania');
+  const after = (await (await get('/_stats')).json()) as Record<string, number>;
+  assert.equal((after['/regions/oceania'] ?? 0) - (before['/regions/oceania'] ?? 0), 2);
 });
 
 test('refuses other methods', async () => {
