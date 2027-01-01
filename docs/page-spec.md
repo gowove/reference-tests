@@ -100,7 +100,7 @@ Used by All countries, One region and Search.
 - **Shows:**
   - `h1`: **All countries**
   - The country table, with every country.
-- **Route rule (phase 3):** cached, stale-while-revalidate.
+- **Route rule (phase 3):** cached, stale-while-revalidate, for 60 seconds: within that time, repeated requests don't reach the countries API.
 
 ## One country
 
@@ -171,7 +171,7 @@ Used by All countries, One region and Search.
 - **Data:** none. Each page's text comes from a Markdown file in the app, with exactly the text above.
 - **Shows:** the `h1`, then the text as a paragraph. `/about` also links to **About the data**, and `/about/data` links to **Sources**.
 - **Unknown slug:** the Not found page.
-- **Route rule (phase 3):** static.
+- **Route rule (phase 3):** static: rendered during the build, and served the same on every request.
 
 ## Search
 
@@ -197,4 +197,4 @@ Used by All countries, One region and Search.
   - As the user types, the country table, filtered to countries whose common name contains the text, ignoring case. The URL's `?q=` follows the text, and loading `/search?q=swe` fills in the box and shows the results.
   - **No countries match.** when nothing matches.
   - With an empty box, the table with every country.
-- **Route rule (phase 3):** client-only.
+- **Route rule (phase 3):** client-only: the HTML from the server holds no results; the browser renders them.

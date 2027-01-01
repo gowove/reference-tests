@@ -5,6 +5,11 @@ const notFoundUrls = [
   ['an unknown country code', '/countries/xyz'],
 ] as const;
 
+const phase2Urls = [
+  ['an unknown region', '/regions/atlantis'],
+  ['an unknown about page', '/about/nope'],
+] as const;
+
 test.describe('Not found', { tag: ['@phase1', '@errors'] }, () => {
   for (const [what, url] of notFoundUrls) {
     test(`shows the not found page for ${what}`, async ({ page }) => {
@@ -17,6 +22,16 @@ test.describe('Not found', { tag: ['@phase1', '@errors'] }, () => {
         'href',
         '/',
       );
+    });
+  }
+});
+
+test.describe('Not found, phase 2 routes', { tag: ['@phase2', '@errors'] }, () => {
+  for (const [what, url] of phase2Urls) {
+    test(`shows the not found page for ${what}`, async ({ page }) => {
+      const response = await page.goto(url);
+      expect(response?.status()).toBe(404);
+      await expect(page.getByRole('heading', { level: 1 })).toHaveText('Page not found');
     });
   }
 });

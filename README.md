@@ -29,10 +29,10 @@ Each reference app sets itself up and builds itself in its own workflow, then ru
 
 The action starts the countries API and the app, with `COUNTRIES_API_URL` set, waits for both, and runs every test tagged `@phase1` up to the given phase. Without `phase`, it runs the whole suite. `browsers` takes `chromium`, `firefox` and `webkit`, separated by spaces.
 
-To run the suite locally, start the countries API and your app, then:
+To run the suite locally, start the countries API with `COUNTRIES_API_STATS=1` (the route-rule tests read its request counts) and your app, then:
 
 ```sh
-REFERENCE_APP_URL=http://localhost:3000 PHASE=1 pnpm test --project=chromium
+REFERENCE_APP_URL=http://localhost:3000 COUNTRIES_API_URL=http://localhost:4000 PHASE=1 pnpm test --project=chromium
 ```
 
 ## The countries API

@@ -46,9 +46,12 @@ const requestKey = (url: URL): string => {
 export const startCountriesApi = async (options: {
   port: number;
   baseUrl?: string;
+  // Counts requests per answer at GET /_stats, for the route-rule tests.
+  stats?: boolean;
 }): Promise<{ server: Server; url: string }> => {
   const baseUrl = options.baseUrl ?? `http://localhost:${String(options.port)}`;
   const { answers, flags } = await load(baseUrl);
+  const counts = new Map<string, number>();
 
   const server = createServer((request, response) => {
     // Apps can call the countries API from the browser, for example on
@@ -68,12 +71,19 @@ export const startCountriesApi = async (options: {
       response.writeHead(405, { allow: 'GET, HEAD, OPTIONS' }).end();
       return;
     }
+    if (options.stats && url.pathname === '/_stats') {
+      response
+        .writeHead(200, { 'content-type': 'application/json' })
+        .end(JSON.stringify(Object.fromEntries(counts)));
+      return;
+    }
     const flag = flags.get(url.pathname);
     if (flag) {
       response.writeHead(200, { 'content-type': 'image/svg+xml' }).end(flag);
       return;
     }
     const key = requestKey(url);
+    counts.set(key, (counts.get(key) ?? 0) + 1);
     const answer = answers.get(key);
     if (!answer) {
       // Loud on purpose: an unknown request usually means an app asks for
@@ -95,6 +105,10 @@ export const startCountriesApi = async (options: {
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const port = Number(process.env.PORT ?? 4000);
-  const { url } = await startCountriesApi({ port, baseUrl: process.env.COUNTRIES_API_URL });
+  const { url } = await startCountriesApi({
+    port,
+    baseUrl: process.env.COUNTRIES_API_URL,
+    stats: process.env.COUNTRIES_API_STATS === '1',
+  });
   console.log(`countries API listening on ${url}`);
 }

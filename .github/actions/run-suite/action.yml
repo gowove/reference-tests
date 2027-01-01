@@ -60,6 +60,7 @@ runs:
       env:
         PORT: ${{ inputs.countries-api-port }}
         COUNTRIES_API_URL: http://localhost:${{ inputs.countries-api-port }}
+        COUNTRIES_API_STATS: '1'
       run: |
         nohup pnpm countries-api > "$RUNNER_TEMP/countries-api.log" 2>&1 &
         for _ in $(seq 1 30); do
@@ -93,6 +94,7 @@ runs:
       working-directory: ${{ steps.suite.outputs.root }}
       env:
         REFERENCE_APP_URL: ${{ inputs.app-url }}
+        COUNTRIES_API_URL: http://localhost:${{ inputs.countries-api-port }}
         PHASE: ${{ inputs.phase }}
         BROWSERS: ${{ inputs.browsers }}
       run: |
