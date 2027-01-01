@@ -77,6 +77,16 @@ test.describe('One country', { tag: ['@phase1', '@loaders'] }, () => {
     }
   }
 
+  test("says when the neighbours couldn't be loaded, and still shows the page", async ({
+    page,
+  }) => {
+    const response = await page.goto('/countries/nbr');
+    expect(response?.status()).toBe(200);
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Testland');
+    await expect(page.getByRole('heading', { level: 2, name: 'Neighbours' })).toBeVisible();
+    await expect(page.getByText("Neighbours couldn't be loaded.", { exact: true })).toBeVisible();
+  });
+
   test('numbers use en-US formatting', async ({ page }) => {
     const c = country('ata');
     await page.goto('/countries/ata');

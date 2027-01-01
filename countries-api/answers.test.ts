@@ -88,6 +88,18 @@ test('sorts a neighbours list by name, not by code', () => {
   );
 });
 
+test('answers Testland (nbr), whose neighbours request fails', () => {
+  const body = answers.get('/countries/nbr')?.body as { name: string; borders: string[] };
+  assert.equal(body.name, 'Testland');
+  assert.deepEqual(body.borders, ['err']);
+  assert.equal(answers.get('/countries?codes=err')?.status, 500);
+  const list = answers.get('/countries')?.body as { code: string }[];
+  assert.equal(
+    list.some((c) => c.code === 'nbr'),
+    false,
+  );
+});
+
 test('answers 500 for the reserved code err', () => {
   assert.equal(answers.get('/countries/err')?.status, 500);
 });
