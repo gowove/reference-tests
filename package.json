@@ -16,7 +16,9 @@
     "format:check": "prettier --check .",
     "countries-api": "node countries-api/server.ts",
     "build:data": "node countries-api/build.ts",
-    "test:api": "node --test \"countries-api/*.test.ts\""
+    "test:api": "node --test \"countries-api/*.test.ts\"",
+    "load:install": "node load/install-k6.ts",
+    "load": "node load/run.ts"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",

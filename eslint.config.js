@@ -16,6 +16,11 @@ export default tseslint.config(
   },
   { files: ['**/*.js'], ...tseslint.configs.disableTypeChecked },
   { files: ['tests/**/*.ts'], ...playwright.configs['flat/recommended'] },
+  // k6 scripts run in k6's own JavaScript runtime.
+  {
+    files: ['load/**/*.js'],
+    languageOptions: { globals: { __ENV: 'readonly', open: 'readonly' } },
+  },
   // node:test's test() returns a promise that the runner awaits itself.
   {
     files: ['countries-api/*.test.ts'],

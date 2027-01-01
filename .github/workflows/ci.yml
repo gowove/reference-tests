@@ -29,3 +29,6 @@ jobs:
       # data/ must be exactly what the pinned dataset builds.
       - run: pnpm build:data
       - run: git diff --exit-code --stat -- data
+      # The load test: the pinned k6 installs and can read the script.
+      - run: pnpm load:install
+      - run: .k6/k6 inspect load/pages.js > /dev/null
