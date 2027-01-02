@@ -37,7 +37,7 @@ REFERENCE_APP_URL=http://localhost:3000 COUNTRIES_API_URL=http://localhost:4000 
 
 ## Load tests
 
-The same [k6 script](load/pages.js) runs against both apps (decision 0013). [`load/run.ts`](load/run.ts) starts the countries API and one or two apps on the same machine, warms them up, and alternates rounds A, B, A, B (decision 0016). It reports requests per second, p50, p95 and p99 response times and peak memory, as medians with their spread, and the ratios of B against A that the load-test budgets use (decision 0036). Budgets only fail the run with `LOAD_ENFORCE_BUDGETS=1`.
+The same [k6 script](load/pages.js) runs against both apps (decision 0013). [`load/run.ts`](load/run.ts) starts the countries API and one or two apps on the same machine, warms them up, and alternates rounds A, B, A, B (decision 0016). It reports requests per second, p50, p95 and p99 response times and peak memory, as medians with their spread, and the ratios of B against A that the load-test budgets use: throughput at least 0.95×, p95 at most 1.05× and memory at most 0.9× (decisions 0036 and 0053). Budgets only fail the run with `LOAD_ENFORCE_BUDGETS=1`.
 
 k6 itself is downloaded at a pinned version and checked against its published SHA-256 (decision 0048):
 
