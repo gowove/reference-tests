@@ -232,12 +232,14 @@ const ratios =
         memory: b.peakRssBytes.median / a.peakRssBytes.median,
       }
     : undefined;
-// Decision 0036: B (Wove) must match A (Nuxt) on throughput and p95, and use less memory.
+// Decisions 0036 and 0053: B (Wove) must reach parity with A (Nuxt), within a
+// margin for the ~5% noise of shared runners.
+export const BUDGETS = { throughput: 0.95, p95: 1.05, memory: 0.9 };
 const budgets = ratios
   ? {
-      throughput: ratios.throughput >= 1,
-      p95: ratios.p95 <= 1,
-      memory: ratios.memory < 1,
+      throughput: ratios.throughput >= BUDGETS.throughput,
+      p95: ratios.p95 <= BUDGETS.p95,
+      memory: ratios.memory <= BUDGETS.memory,
     }
   : undefined;
 
@@ -270,7 +272,7 @@ const lines = [
   '',
   ...(ratios && budgets && a && b
     ? [
-        `**${b.name} against ${a.name}:** throughput ${ratios.throughput.toFixed(2)}× (${budgets.throughput ? 'meets' : 'misses'} the budget), p95 ${ratios.p95.toFixed(2)}× (${budgets.p95 ? 'meets' : 'misses'}), memory ${ratios.memory.toFixed(2)}× (${budgets.memory ? 'meets' : 'misses'}).`,
+        `**${b.name} against ${a.name}:** throughput ${ratios.throughput.toFixed(2)}× (budget at least ${String(BUDGETS.throughput)}×: ${budgets.throughput ? 'meets' : 'misses'}), p95 ${ratios.p95.toFixed(2)}× (at most ${String(BUDGETS.p95)}×: ${budgets.p95 ? 'meets' : 'misses'}), memory ${ratios.memory.toFixed(2)}× (at most ${String(BUDGETS.memory)}×: ${budgets.memory ? 'meets' : 'misses'}).`,
         '',
       ]
     : []),
@@ -280,6 +282,6 @@ if (env.GITHUB_STEP_SUMMARY) await appendFile(env.GITHUB_STEP_SUMMARY, `${lines.
 console.log(lines.join('\n'));
 
 if (enforceBudgets && budgets && !Object.values(budgets).every(Boolean)) {
-  console.error('A load-test budget was missed (decision 0036).');
+  console.error('A load-test budget was missed (decisions 0036 and 0053).');
   process.exitCode = 1;
 }

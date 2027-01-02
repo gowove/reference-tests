@@ -43,7 +43,7 @@ inputs:
     description: Which phase's pages to visit (1 to 3).
     default: '3'
   enforce-budgets:
-    description: Fail when B misses a load-test budget against A (decision 0036).
+    description: Fail when B misses a load-test budget against A (decisions 0036 and 0053).
     default: 'false'
 
 runs:
